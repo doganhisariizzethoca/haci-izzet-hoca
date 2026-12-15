@@ -642,7 +642,7 @@ function kitapDosyalari(k){
   k.parcalar.forEach(function(p){ var u = tamUrl(p.ses); if(d.indexOf(u) < 0) d.push(u); });
   return d;
 }
-var BOYUTLAR = { mevlid: '31 MB', ilahiler: '37 MB' };
+var BOYUTLAR = { mevlid: '23 MB', ilahiler: '37 MB' };
 function kayitDurumlariniCiz(){
   if(!('caches' in window) || !('serviceWorker' in navigator)){ $('kayitKart').classList.add('gizli'); return; }
   var h = '';
