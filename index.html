@@ -1,4 +1,6 @@
-<!doctype html>\n<html lang="tr"><head></head><body>
+<!doctype html>
+<html lang="tr">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hacı İzzed Hoca — Doğanhisarlı Hacı İzzed Efendi</title>
@@ -1143,38 +1145,322 @@ body{
   .menu-logo span{display:none;}
   .menu-baglantilar a{font-size:10px;padding:5px 5px;}
 }
+
+/* ══════════ YENİ DÜZEN (2026-12) ══════════ */
+.hero-dua{
+  font-family:'Amiri',serif;
+  font-size:18px;
+  color:rgba(201,162,74,0.65);
+  margin-bottom:14px;
+}
+.hero-kisa{
+  max-width:640px;
+  margin:0 auto 28px;
+  color:var(--parca-ko);
+  font-size:15.5px;
+  line-height:1.85;
+}
+.hero-butonlar{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:18px;
+}
+.buton-ana,.buton-ikincil{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  text-decoration:none;
+  font-family:'Lora',serif;
+  font-size:15px;
+  font-weight:600;
+  padding:14px 26px;
+  border-radius:6px;
+  transition:all 0.2s;
+  cursor:pointer;
+  border:none;
+}
+.buton-ana{background:var(--altin);color:var(--koyu);}
+.buton-ana:hover{background:var(--altin-ac);}
+.buton-ikincil{background:transparent;color:var(--altin-ac);border:1px solid rgba(201,162,74,0.6);}
+.buton-ikincil:hover{background:rgba(201,162,74,0.15);}
+.hero-alt-link{
+  display:inline-block;
+  color:rgba(232,201,122,0.7);
+  font-size:13px;
+  text-decoration:none;
+  border-bottom:1px dotted rgba(232,201,122,0.5);
+  margin-bottom:22px;
+}
+.hero-alt-link:hover{color:var(--altin-ac);}
+
+/* Mevlid-i Efdal bölümü */
+.mevlid-giris{
+  max-width:720px;
+  margin:0 auto 30px;
+  text-align:center;
+  font-size:16px;
+  line-height:1.9;
+}
+.sekme-cubugu{
+  display:flex;
+  justify-content:center;
+  gap:6px;
+  flex-wrap:wrap;
+  margin:0 auto 22px;
+}
+.sekme{
+  font-family:'Lora',serif;
+  font-size:15px;
+  padding:11px 22px;
+  border-radius:6px;
+  border:1px solid var(--parca-ko);
+  background:var(--parca);
+  color:var(--yesil);
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.sekme:hover{border-color:var(--altin);}
+.sekme.aktif{background:var(--yesil);color:var(--parca);border-color:var(--yesil);}
+.sekme-panel{display:none;}
+.sekme-panel.aktif{display:block;}
+
+.kutu{
+  max-width:860px;
+  margin:0 auto;
+  background:var(--parca);
+  border:1px solid var(--parca-ko);
+  border-radius:8px;
+  padding:22px;
+  box-shadow:0 4px 20px rgba(28,20,16,0.08);
+}
+.secim-cubugu{
+  display:flex;
+  gap:6px;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin-bottom:16px;
+}
+.secim{
+  font-family:'Lora',serif;
+  font-size:13.5px;
+  padding:8px 16px;
+  border-radius:20px;
+  border:1px solid var(--altin-ko);
+  background:transparent;
+  color:var(--altin-ko);
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.secim:hover{background:rgba(201,162,74,0.12);}
+.secim.aktif{background:var(--altin-ko);color:var(--parca);}
+.cerceve{
+  background:#fff;
+  border:1px solid var(--parca-ko);
+  border-radius:4px;
+  overflow:hidden;
+}
+.cerceve iframe{display:block;width:100%;border:none;}
+.cerceve-ses iframe{height:330px;background:#000;}
+.cerceve-kitap iframe{height:600px;background:#0d0a04;}
+.kutu-not{
+  font-size:13.5px;
+  color:#6a5030;
+  text-align:center;
+  margin-top:14px;
+  line-height:1.7;
+}
+.kutu-not a{color:var(--yesil);}
+
+.indirme-izgara{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:12px;
+  max-width:860px;
+  margin:0 auto;
+}
+.indirme-kart{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  text-decoration:none;
+  background:var(--parca);
+  border:1px solid var(--parca-ko);
+  border-radius:8px;
+  padding:16px;
+  color:var(--metin);
+  transition:all 0.2s;
+}
+.indirme-kart:hover{border-color:var(--altin);background:#fff;}
+.indirme-kart .ik{font-size:24px;line-height:1;}
+.indirme-kart b{display:block;color:var(--yesil);font-size:14.5px;margin-bottom:3px;}
+.indirme-kart small{font-size:12.5px;color:#6a5030;line-height:1.5;}
+.ara-baslik{
+  max-width:860px;
+  margin:26px auto 12px;
+  font-family:'Amiri',serif;
+  font-size:20px;
+  color:var(--yesil);
+}
+
+/* Hayatı — devamını oku */
+.devami{max-width:720px;margin:0 auto 36px;}
+.devami summary{
+  list-style:none;
+  cursor:pointer;
+  text-align:center;
+  color:var(--yesil);
+  font-weight:600;
+  font-size:15px;
+  padding:12px;
+  border:1px solid var(--parca-ko);
+  border-radius:6px;
+  background:var(--parca);
+}
+.devami summary::-webkit-details-marker{display:none;}
+.devami summary:hover{border-color:var(--altin);}
+.devami[open] summary{margin-bottom:22px;}
+.devami .ac-metin{display:inline;}
+.devami .kapa-metin{display:none;}
+.devami[open] .ac-metin{display:none;}
+.devami[open] .kapa-metin{display:inline;}
+.devami .hayat-ozet{margin-bottom:0;}
+.devami .hayat-ozet p:first-child::first-letter{all:unset;}
+
+/* Külliyat listesi içi bağlantılar */
+.belge-oge-linkler{display:flex;gap:10px;margin-top:5px;}
+.belge-oge-linkler a{
+  font-size:10.5px;
+  color:#8a6b3a;
+  text-decoration:none;
+  border-bottom:1px dotted #5a4020;
+}
+.belge-oge-linkler a:hover{color:var(--altin-ac);}
+.belge-uyari{
+  flex:1;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  text-align:center;
+  padding:30px;
+  color:#c8a96e;
+}
+.belge-uyari p{font-size:14px;line-height:1.7;max-width:380px;}
+.belge-uyari a{
+  color:var(--koyu);
+  background:var(--altin);
+  text-decoration:none;
+  padding:9px 18px;
+  border-radius:5px;
+  font-size:13px;
+  font-weight:600;
+}
+.ust-linkler{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:0 auto 22px;
+}
+
+/* Resim büyütme penceresi */
+.resim-pencere{
+  position:fixed;inset:0;z-index:200;
+  background:rgba(10,8,4,0.92);
+  display:none;align-items:center;justify-content:center;
+  padding:20px;cursor:zoom-out;
+}
+.resim-pencere.acik{display:flex;}
+.resim-pencere img{max-width:100%;max-height:100%;border-radius:4px;}
+.resim-pencere button{
+  position:absolute;top:14px;right:18px;
+  background:none;border:none;color:#fff;font-size:34px;cursor:pointer;
+}
+
+@media(max-width:620px){
+  .hero-kisa{font-size:14.5px;}
+  .buton-ana,.buton-ikincil{width:100%;justify-content:center;}
+  .sekme{flex:1 1 40%;padding:11px 10px;}
+  .kutu{padding:12px;}
+  .cerceve-ses iframe{height:520px;}
+  .cerceve-kitap iframe{height:480px;}
+}
+
+.hero-telefon{display:inline-block;margin-top:14px;color:var(--altin-ac);font-size:15px;text-decoration:none;border:1px solid rgba(232,201,122,0.5);border-radius:30px;padding:9px 18px;background:rgba(0,0,0,0.15);}
+.hero-telefon:hover{background:rgba(0,0,0,0.3);}
+.uygulama-serit{display:flex;align-items:center;gap:16px;max-width:860px;margin:0 auto 26px;padding:16px 20px;border-radius:10px;text-decoration:none;background:linear-gradient(90deg,var(--yesil) 0%,var(--yesil-ac) 100%);color:#FFF6DC;border:2px solid var(--altin);box-shadow:0 4px 18px rgba(27,74,53,0.25);}
+.uygulama-serit:hover{filter:brightness(1.08);}
+.uygulama-serit .us-ikon{font-size:34px;}
+.uygulama-serit .us-metin{flex:1;}
+.uygulama-serit b{display:block;font-size:18px;color:var(--altin-ac);margin-bottom:3px;}
+.uygulama-serit small{font-size:14px;line-height:1.5;opacity:0.92;}
+.uygulama-serit .us-ok{font-size:16px;font-weight:bold;background:var(--altin);color:#1F1A12;border-radius:6px;padding:8px 14px;white-space:nowrap;}
+@media(max-width:600px){.uygulama-serit{flex-wrap:wrap;margin-left:12px;margin-right:12px;}.uygulama-serit .us-ok{width:100%;text-align:center;}}
+/* Medya */
+.medya-suzgec{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 22px;}
+.medya-suzgec button{font-family:inherit;font-size:14px;padding:8px 16px;border-radius:20px;border:1px solid var(--parca-ko);background:var(--parca);color:var(--yesil);cursor:pointer;}
+.medya-suzgec button.aktif{background:var(--yesil);color:#FFF6DC;border-color:var(--yesil);}
+.medya-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;max-width:960px;margin:0 auto;}
+.medya-kart{background:var(--parca);border:1px solid var(--parca-ko);border-radius:8px;overflow:hidden;box-shadow:0 3px 14px rgba(28,20,16,0.08);display:flex;flex-direction:column;}
+.medya-gorsel{position:relative;aspect-ratio:16/9;background:#1c1410;cursor:pointer;border:none;padding:0;width:100%;display:block;}
+.medya-gorsel img{width:100%;height:100%;object-fit:cover;display:block;opacity:0.9;transition:opacity 0.2s;}
+.medya-gorsel:hover img{opacity:1;}
+.medya-gorsel .oynat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(27,74,53,0.92);border:2px solid var(--altin);display:flex;align-items:center;justify-content:center;}
+.medya-gorsel .oynat::after{content:"";border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #FFF6DC;margin-left:5px;}
+.medya-gorsel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.medya-gorsel.baglanti{aspect-ratio:auto;height:64px;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;background:linear-gradient(135deg,var(--yesil) 0%,var(--yesil-ac) 100%);}
+.medya-bilgi{padding:12px 14px 14px;}
+.medya-bilgi .etiket{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--altin-ko);}
+.medya-bilgi b{display:block;color:var(--yesil);font-size:15.5px;line-height:1.35;margin:3px 0 4px;}
+.medya-bilgi small{display:block;font-size:13px;color:#6a5030;line-height:1.5;}
+.medya-bilgi a{font-size:12.5px;color:var(--altin-ko);}
+@media(max-width:600px){.medya-izgara{grid-template-columns:1fr;}}
 </style>
-
-
+</head>
+<body>
 
 <!-- SABİT MENÜ -->
 <nav class="menu-ust">
-  <div class="menu-logo">
+  <a href="#" class="menu-logo" style="text-decoration:none;">
     Hacı İzzed Hoca
     <span>Doğanhisarlı Hacı İzzed Efendi</span>
-  </div>
+  </a>
   <div class="menu-baglantilar" id="menuBaglantilar">
+    <a href="#mevlid" onclick="menuKapat()">Mevlid-i Efdal</a>
     <a href="#hayati" onclick="menuKapat()">Hayatı</a>
     <a href="#kulliyati" onclick="menuKapat()">Külliyatı</a>
-    <a href="#medya" onclick="menuKapat()">Medya</a>
-    <a href="#indirmeler" onclick="menuKapat()">İndirmeler</a>
+    <a href="#medya" onclick="menuKapat()" class="medya-menu">Medya</a>
     <a href="#yarisma" onclick="menuKapat()">Yarışma</a>
-    <a href="#haberler" onclick="menuKapat()">Haberler</a>
   </div>
   <button class="hamburger" id="hamburger" onclick="menuToggle()" aria-label="Menü">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
-<!-- HERO -->
+<!-- GİRİŞ -->
 <header class="hero">
   <div class="hero-desen"></div>
   <div class="hero-cerceve"></div>
-  <div class="hero-ayet">ﷺ</div>
+  <div class="hero-dua">رحمة الله عليه</div>
   <div class="hero-tam-ad">Muhammed İzzeddin Ebû Sa'îd İbn-i Muhammed ed-Doğanhisârî el-Ezherî</div>
   <h1 class="hero-isim">Hacı İzzed Hoca</h1>
   <div class="hero-lakap">Doğanhisarlı Hacı İzzed Efendi</div>
   <div class="hero-tarih">1869 — 1939</div>
+  <p class="hero-kisa">
+    Doğanhisar'da doğdu; Konya, İstanbul, Şam ve Kahire'de (El-Ezher) okudu.
+    1917'de memleketine dönerek Hisar Medresesi'nde müderrislik yaptı. Dinî eğitimin
+    yasaklandığı yıllarda yazıp bestelediği mevlid ve kasidelerle halka ulaştı.
+    Besteli mevlidi <strong>Mevlid-i Efdal</strong>, yaklaşık bir asırdır Doğanhisar'da okunmaktadır.
+  </p>
+  <div class="hero-butonlar">
+    <a href="#mevlid" class="buton-ana" onclick="sekmeAc('dinle')">▶ Mevlid-i Efdal'i Dinle</a>
+    <a href="#mevlid" class="buton-ikincil" onclick="sekmeAc('oku')">📖 Mevlid-i Efdal'i Oku</a>
+  </div>
+  <a href="mevlid/" class="hero-telefon">📱 Telefonda sözleriyle dinleyin — internetsiz de çalışır</a>
+  <a href="#hayati" class="hero-alt-link">Hayatının tamamını okuyun ↓</a>
   <div class="hero-unvanlar">
     <span class="hero-unvan-rozet">Şeyhü'l-Arab</span>
     <span class="hero-unvan-rozet">Muhaddis</span>
@@ -1182,6 +1468,112 @@ body{
     <span class="hero-unvan-rozet">Müderris</span>
   </div>
 </header>
+
+<!-- MEVLİD-İ EFDAL -->
+<section class="bolum" id="mevlid">
+  <div class="bolum-ust">
+    <div class="bolum-sut">Besteli Mevlid</div>
+    <h2 class="bolum-baslik">Mevlid-i Efdal</h2>
+    <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
+  </div>
+
+  <p class="mevlid-giris">
+    <strong>Mevlid-i Efdal</strong>, Muhammed İzzeddin Doğanhisarî'nin yazıp bestelediği Türkçe mevlid manzumesidir.
+    Hocanın talebelerine okuyup öğrettiği şekliyle günümüze ulaşmış; Doğanhisar'da yaklaşık bir asırdır okunmaktadır.
+  </p>
+
+  <a class="uygulama-serit" href="mevlid/">
+    <span class="us-ikon">📱</span>
+    <span class="us-metin"><b>Mevlid-i Efdal uygulaması</b>
+      <small>Sözleri okunan satırla birlikte ilerler. Bir kere telefona kaydedin, sonra internetsiz dinleyin. Ana ekrana eklenebilir; bir şey kurmak gerekmez.</small></span>
+    <span class="us-ok">Aç →</span>
+  </a>
+
+  <div class="sekme-cubugu" role="tablist">
+    <button class="sekme aktif" data-sekme="dinle" onclick="sekmeAc('dinle')">▶ Dinle</button>
+    <button class="sekme" data-sekme="izle" onclick="sekmeAc('izle')">🎬 İzle</button>
+    <button class="sekme" data-sekme="oku" onclick="sekmeAc('oku')">📖 Oku</button>
+    <button class="sekme" data-sekme="indir" onclick="sekmeAc('indir')">⬇ İndir</button>
+  </div>
+
+  <!-- DİNLE -->
+  <div class="sekme-panel aktif" id="panel-dinle">
+    <div class="kutu">
+      <div class="secim-cubugu">
+        <button class="secim aktif" onclick="sesDegistir('mevlid-ve-ilahileri-enstrumansiz', this)">Enstrümansız</button>
+        <button class="secim" onclick="sesDegistir('enstruman-muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri', this)">Enstrüman eşliğinde</button>
+      </div>
+      <div class="cerceve cerceve-ses">
+        <iframe id="sesCercevesi" data-src="https://archive.org/embed/mevlid-ve-ilahileri-enstrumansiz?playlist=1" title="Mevlid ve İlahiler ses albümü" allow="autoplay" loading="lazy"></iframe>
+      </div>
+      <p class="kutu-not">
+        Listeden bir parça seçip dinleyebilirsiniz. Albümde Mevlid-i Efdal'in <em>Mevlide Giriş</em> bölümü ile
+        Hocanın ilahileri yer alır (derleme ve icra: Prof. Dr. Hüseyin Akpınar).
+        <br><a href="https://archive.org/details/mevlid-ve-ilahileri-enstrumansiz" target="_blank" rel="noopener">Albümün tamamını archive.org'da açın ve indirin ↗</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- İZLE -->
+  <div class="sekme-panel" id="panel-izle">
+    <div class="secim-cubugu" style="margin-bottom:14px;">
+      <button class="secim aktif" onclick="videoListesi('enstrumansiz', this)">Enstrümansız</button>
+      <button class="secim" onclick="videoListesi('enstrumanli', this)">Enstrüman eşliğinde</button>
+    </div>
+    <div class="galeri-konteynir" style="margin-top:0;">
+      <div class="video-liste" id="videoListe">
+        <h4>VİDEOLAR</h4>
+      </div>
+      <div class="ana-oynatici">
+        <iframe id="anaVideoFrame" data-src="https://www.youtube.com/embed/k1qvqZeWAI0" title="Video oynatıcı" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- OKU -->
+  <div class="sekme-panel" id="panel-oku">
+    <div class="kutu">
+      <div class="secim-cubugu">
+        <button class="secim aktif" onclick="kitapDegistir(0, this)">Kitap — yeni harflerle</button>
+        <button class="secim" onclick="kitapDegistir(1, this)">Orijinal nüsha</button>
+        <button class="secim" onclick="kitapDegistir(2, this)">Tıpkı basım</button>
+      </div>
+      <div class="cerceve cerceve-kitap">
+        <iframe id="kitapCercevesi" title="Mevlid-i Efdal" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <p class="kutu-not" id="kitapNot"></p>
+    </div>
+  </div>
+
+  <!-- İNDİR -->
+  <div class="sekme-panel" id="panel-indir">
+    <div class="indirme-izgara">
+      <a class="indirme-kart" href="mevlid/">
+        <span class="ik">📱</span><span><b>Mevlid-i Efdal ve İlahiler uygulaması</b><small>Telefonda açın, "telefona kaydet"e basın; sonra internetsiz çalışır.</small></span>
+      </a>
+      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1yORva1urqPbZ2AvnDM-ToNLDhSqiBhWr?usp=sharing" target="_blank" rel="noopener">
+        <span class="ik">📕</span><span><b>Mevlid-i Efdal kitapları (PDF)</b><small>Kitap, orijinal nüsha ve tıpkı basım — Google Drive.</small></span>
+      </a>
+    </div>
+
+    <h3 class="ara-baslik">Ses ve video dosyaları</h3>
+    <div class="indirme-izgara">
+      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1lSoRLne0AY7uVwxzt_Djg9qH358m-ENt?usp=sharing" target="_blank" rel="noopener">
+        <span class="ik">🔊</span><span><b>Ses — enstrümansız</b><small>MP3 klasörü, Google Drive</small></span>
+      </a>
+      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1xDpIYHPxO1caL-rrcS5ZA4nNL2F6XIiN?usp=sharing" target="_blank" rel="noopener">
+        <span class="ik">🔊</span><span><b>Ses — enstrüman eşliğinde</b><small>MP3 klasörü, Google Drive</small></span>
+      </a>
+      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1Cr7_IJtKEnvumFT9AjMP_oZ7CljcYHCL?usp=sharing" target="_blank" rel="noopener">
+        <span class="ik">🎬</span><span><b>Video — enstrümansız</b><small>MP4 klasörü, Google Drive</small></span>
+      </a>
+      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1LXp84aeDhu0Y--bwGN8x4PlAP8yNA2xV?usp=sharing" target="_blank" rel="noopener">
+        <span class="ik">🎬</span><span><b>Video — enstrüman eşliğinde</b><small>MP4 klasörü, Google Drive</small></span>
+      </a>
+    </div>
+    <p class="kutu-not">Drive'da dosyayı açın → sağ üstteki <strong>⋮</strong> menüsünden <strong>İndir</strong>'e basın.</p>
+  </div>
+</section>
 
 <!-- HAYATI -->
 <section class="bolum" id="hayati">
@@ -1222,118 +1614,40 @@ body{
     <p>
       Muhammed İzzeddin Doğanhisârî'nin (ö. 1939) tam künyesi, Muhammed İzzeddin Ebû Sa'îd İbn-i Muhammed ed-Doğanhisârî el-Ezherî'dir. Doğanhisar'da Hacı İzzet Hoca olarak tanınır. 1869 yılında Konya'nın kuzeybatısında yer alan Doğanhisar ilçesinde dünyaya gelmiştir. Hacı Feyzullah oğullarındandır. Hacı Feyzullah Efendi aslen Seydişehirli olup Konya'da tapu memurluğu yaparken Doğanhisar'a gelmiş ve oraya yerleşmiştir.
     </p>
+
     <p>
       Muhammed İzzeddîn Doğanhisârî'nin babası İzzet Efendi, annesi Nazife Hanım'dır. İzzet Efendi, İstanbul'da seneler süren tahsil hayatından sonra hem hatiplik icazeti hem de memuriyet beratı alır. Doğanhisar'a dönerek Ulu Cami'de hatiplik görevine başlar. Hamzalar sülalesinden Nazife Hanım'la evlenir. Bu evlilikten Feyzullah, Muhammed İzzeddin ve Hüsniye (Melek) adlarında üç çocuğu olur.
     </p>
+  </div>
+
+  <details class="devami">
+    <summary><span class="ac-metin">Hayatının devamını oku ▾</span><span class="kapa-metin">Kısalt ▴</span></summary>
+    <div class="hayat-ozet">
     <p>
       Muhammed İzzeddin'in çocukluğu doğum yeri olan Doğanhisar'da geçmiştir. Yaşıtlarıyla oyun oynamaktan pek hoşlanmayan, yalnızlığı seven, çok zeki, büyük hayalleri olan bir çocuktur. Henüz çocuk yaşlardayken Saray Yakası'ndan (Hüsnü Tepesi) kanat takıp uçmayı bile denediği söylenir. İlk eğitimini babasından almış, beş yaşındayken hafızlığını ikmal etmiş; sonra da Doğanhisar'da Tokluoğlu Medresesi'nde, zamanın büyük âlimlerinden Âkif Hoca'dan ders okumuştur.
     </p>
+
     <p>
       Babası Konya'ya gittiğinde henüz erken dönem ergenlik yaşlarındayken ve hatiplik icazeti olmadan babasına vekâleten Ulu Cami'de hatiplik görevine başlar. Ancak yaşı küçük olduğu için Doğanhisar halkı onu kabullenmek istemez. Sık sık hutbeleri eleştirilir; söylediklerine "Olmadı İzzet!" derler. Bunun üzerine mahalle muhtarı onu minberden indirir. Muhammed İzzet bu hadiseye içerler ama azmini kaybetmez. Osmanlı'nın çeşitli ilim ve kültür beldelerinde uzun sürecek yeni bir tahsil hayatına başlar.
     </p>
+
     <p>
       Önce Konya'da Zaferiye (Aladağ) Medresesi'nde tefsir, hadis ve fıkıh okur; sonra İstanbul'da Âtıf Efendi Medresesi'nde dersler alır. Bu tahsilleri neticesinde hatiplik beratı ile Doğanhisar Ulu Cami'ye resmen hatip olarak tayin edilir. Bir Kurban Bayramı vaazı sırasında küçük bir fetva hatasının ardından "Bu da olmadı İzzet!" denilmesi üzerine çok üzülür ve ilim tahsili için Şam'a gider.
     </p>
+
     <p>
-      Otuz iki yaşında iken 1901'de Şam'da El-Nahda Medresesi'ne başlar; 1908 yılında üstün başarıyla mezun olur. Suriyeli bir vakfın temin ettiği bursla Kahire'de El-Ezher Üniversitesi İslâm'a Davet Fakültesi'nde öğrenimine devam eder. Kırk dört yaşında iken 1913'te mezun olur. Ayrıca Ezher Üniversitesi Kurra Fakültesi'nde bir yıl makam dersi okuyarak mûsıkînin temel kurallarını da öğrenir. 1916 yılına kadar kaldığı Ezher'de Türkiye, Suriye, Irak, Özbekistan ve Balkanlardan gelen öğrencilere Arapça, fıkıh ve hadis dersleri verir.
+      Otuz iki yaşında iken 1901'de Şam'da El-Nahda Medresesi'ne başlar; 1908 yılında üstün başarıyla mezun olur. Suriyeli bir vakfın temin ettiği bursla Kahire'de El-Ezher Üniversitesi İslâm'a Davet Fakültesi'nde öğrenimine devam eder. Kırk dört yaşında iken 1913'te mezun olur. Ayrıca Ezher Üniversitesi Kurra Fakültesi'nde bir yıl makam dersi okuyarak mûsıkînin temel kurallarını da öğrenir. 1917 yılına kadar kaldığı Ezher'de Türkiye, Suriye, Irak, Özbekistan ve Balkanlardan gelen öğrencilere Arapça, fıkıh ve hadis dersleri verir.
     </p>
+
     <p>
       Doğanhisar'a döndüğünde yaşı da ilmi de kemale ermiştir. Halk kendisine <strong>Şeyhü'l-Arab</strong> lakabını vermiştir. Kendi adıyla anılan Hisar Medresesi'ni kurarak burada müderrislik, aynı zamanda Ulu Cami'de fahri hatiplik yapmıştır. Medrese ve tekkelerin kapatıldığı, dinî eğitimin yasaklandığı dönemde İzzet Hoca, yazmış olduğu mevlid ve kasidelerle İslâmî mesajları halka iletmiştir. Kırk beş civarındaki kız öğrencisine kendi el yazısıyla yazdığı mevlid manzumelerini vermiş ve okunuşunu öğretmiştir.
     </p>
+
     <p>
       Muhammed İzzeddîn Doğanhisârî, 1939 yılında kuşpalazı hastalığına yakalanır. Konya'nın gönül sultanlarından Hacı Veyiszâde Mustafa Efendi'nin daveti üzerine Konya'ya gelir. Hacı Veyiszâde Mustafa Kurucu Efendi'nin kucağında son nefesini verir. Kabri, Üçler Mezarlığı'nda Veyis Efendi'nin hemen yanı başında ve Hacı Veyiszâde Mustafa Kurucu Efendi'nin kabrinin doğusunda, ayak ucundadır.
     </p>
-  </div>
-
-  <!-- Zaman çizelgesi -->
-  <div class="zaman-cetveli">
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">1869</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Doğanhisar — Dünyaya Geliş</div>
-        <div class="zaman-aciklama">Hacı Feyzullah oğullarından, 5 yaşında hafızlığını tamamladı</div>
-      </div>
     </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">~1885</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Konya — Zaferiye (Aladağ) Medresesi</div>
-        <div class="zaman-aciklama">Tefsir, hadis ve fıkıh tahsili</div>
-      </div>
-    </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">~1890</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">İstanbul — Âtıf Efendi Medresesi</div>
-        <div class="zaman-aciklama">Hadis ve tefsir; Gümüşhânevî'den dersler; hatiplik beratı</div>
-      </div>
-    </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">1901</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Şam — El-Nahda Medresesi</div>
-        <div class="zaman-aciklama">Arap diline tam hâkimiyet; 1908'de üstün başarıyla mezuniyet</div>
-      </div>
-    </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">1908</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Kahire — El-Ezher Üniversitesi</div>
-        <div class="zaman-aciklama">İslâm'a Davet Fakültesi; Kurra Fakültesi'nde makam ve mûsıkî dersleri; 1913'te mezuniyet</div>
-      </div>
-    </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">1916</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Doğanhisar — Şeyhü'l-Arab Olarak Dönüş</div>
-        <div class="zaman-aciklama">Hisar Medresesi'nin kurulması; müderrislik ve fahri hatiplik</div>
-      </div>
-    </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">1916–1939</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Mevlid ve Kasidelerle Tebliğ</div>
-        <div class="zaman-aciklama">Yasaklı dönemde İslâm'ı mevlid ve kasidelerle yaşattı; kız ve erkek öğrencilere el yazısıyla nüshalar dağıttı</div>
-      </div>
-    </div>
-    <div class="zaman-ogesi">
-      <div class="zaman-yil">1939</div>
-      <div class="zaman-nokta"></div>
-      <div class="zaman-icerik">
-        <div class="zaman-yer">Konya — Hakka Yürüyüş</div>
-        <div class="zaman-aciklama">Hacı Veyiszâde Mustafa Efendi'nin kucağında son nefes; Üçler Mezarlığı'na defin</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Ayraç -->
-  <div class="bolum-ici-ayrac">
-    <span></span>
-    <em>✦ İnfografikler ✦</em>
-    <span></span>
-  </div>
-
-  <div class="infografik-baslik">
-    <h3>Azim ve İlimle Geçen Bir Ömür</h3>
-  </div>
-
-  <div class="drive-infografik">
-    <img src="https://drive.google.com/thumbnail?id=1srPLEM3mNcGINbflWHEO-APSMvpX_qP9&amp;sz=w800" alt="Muhammed İzzeddin Doğanhisârî hayatı infografiği" loading="lazy">
-  </div>
-
-  <!-- Ayraç -->
-  <div class="bolum-ici-ayrac">
-    <span></span>
-    <em>✦ Hayat Yolculuğu ✦</em>
-    <span></span>
-  </div>
+  </details>
 
   <!-- HTML İnfografiği -->
   <div class="html-infografik">
@@ -1410,7 +1724,7 @@ body{
       <div class="inf-bolum">
         <div class="inf-serit">
           <span class="inf-serit-metin">Hicret ve İlimde Zirve</span>
-          <span class="inf-serit-yil">1901 — 1916</span>
+          <span class="inf-serit-yil">1901 — 1917</span>
         </div>
         <div class="inf-kartlar">
           <div class="inf-kart">
@@ -1426,7 +1740,7 @@ body{
             <div class="inf-kart-metin">Ezher Kurra Fakültesi'nde bir yıl makam dersi gördü. Sabah namazından gün doğumuna kadar Kur'ân ezberi, akşam saatlerinde ses terbiyesi ve özel ses eğitimi aldı.</div>
           </div>
           <div class="inf-kart">
-            <div class="inf-kart-baslik"><span class="inf-kart-ikon">👨‍🏫</span> Ezher'de Asistanlık (1913–1916)</div>
+            <div class="inf-kart-baslik"><span class="inf-kart-ikon">👨‍🏫</span> Ezher'de Asistanlık (1913–1917)</div>
             <div class="inf-kart-metin">Ana dili Arapça olmayan Türk, Suriyeli, Iraklı, Özbek ve Balkan öğrencilerine Arapça, fıkıh ve hadis dersleri verdi.</div>
           </div>
         </div>
@@ -1435,7 +1749,7 @@ body{
       <div class="inf-bolum">
         <div class="inf-serit">
           <span class="inf-serit-metin">Şeyhü'l-Arab Olarak Dönüş</span>
-          <span class="inf-serit-yil">1916 — 1939</span>
+          <span class="inf-serit-yil">1917 — 1939</span>
         </div>
         <div class="inf-kartlar">
           <div class="inf-kart">
@@ -1471,296 +1785,126 @@ body{
     <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
   </div>
 
-  <!-- İNDİRME TABLOSU -->
-  <div class="indirme-tablo-sarg">
-
-    <div class="indirme-tablo-baslik">
-      <span class="indirme-tablo-ikon">📂</span>
-      Eserler &amp; Belgeler — İndirme Bağlantıları
-    </div>
-
-    <table class="indirme-tablo">
-      <thead>
-        <tr>
-          <th>Eser / Belge</th>
-          <th>Google Drive</th>
-          <th>Archive.org</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr class="indirme-tablo-ozel">
-          <td>Külliyat Tümü</td>
-          <td><a href="https://drive.google.com/drive/folders/10WsfK4u2H04vmqF5aErofk4ltOJ-SgvB?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/@do_anhisari_izzet_hoca/uploads" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Yağmur Duası</td>
-          <td><a href="https://drive.google.com/drive/folders/1FUfwPLuq4ljRGAupfqCl-4iRRNLJtgKV?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/yagmur-duasi" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Resuliye Kasidesi</td>
-          <td><a href="https://drive.google.com/drive/folders/1BKT_KwIm9npYRL86gCRssA1GDToJJ3Uz?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/rasuliye-kasidesi" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Nefsi Miftahil Cinan</td>
-          <td><a href="https://drive.google.com/drive/folders/1Hj95F4yIlSXsi76xqSTH52iI3fedPt38?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/nefsi-miftahil-cinan" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Miraciye</td>
-          <td><a href="https://drive.google.com/drive/folders/1cDvClcGCzyP3ePPcbadZur6xrxnm_TiZ?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/miraciye-kitabi" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Mezar Resimleri</td>
-          <td><a href="https://drive.google.com/drive/folders/1hXFD7Xh291j_T-JeB9BCRM4lKYcE4QQQ?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/mezartasi-foto-3" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Mevlit ve Kasideleri</td>
-          <td><a href="https://drive.google.com/drive/folders/1p_Oi-33BHXgVkmDEUcxCmzcLOZ6zU1zD?usp=drive_link" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Mevlid-i Efdal</td>
-          <td><a href="https://drive.google.com/drive/folders/1yORva1urqPbZ2AvnDM-ToNLDhSqiBhWr?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/mevli-di-efdal-tipki-basim" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Künyeleri Notları</td>
-          <td><a href="https://drive.google.com/drive/folders/1MhMvDblFm2s8uyj-drYlwa7Uq3wgv5rq?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/KunyeKitap" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Hayriye-i Muhammediye Kasidesi</td>
-          <td><a href="https://drive.google.com/drive/folders/1S8rYfRzc-nepv1JdZav6N6jWrzyPmYyL?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/hayriye-i-muhammediye-kasidesi-" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-        <tr>
-          <td>Biyografi</td>
-          <td><a href="https://drive.google.com/drive/folders/1UgpO2c4qOoxZc45fXaOmOiG1Iebb1PSC?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td><a href="https://archive.org/details/izzet-hoca-biyografisi_202604" target="_blank" class="indirme-link arc-link"><span>◉</span> Archive.org</a></td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="indirme-tablo-baslik" style="margin-top:28px;">
-      <span class="indirme-tablo-ikon">🎬</span>
-      Ses &amp; Video Arşivi — İndirme Bağlantıları
-    </div>
-
-    <table class="indirme-tablo">
-      <thead>
-        <tr>
-          <th>İçerik</th>
-          <th>Google Drive</th>
-          <th>Archive.org</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Video — Enstrümansız</td>
-          <td><a href="https://drive.google.com/drive/folders/1Cr7_IJtKEnvumFT9AjMP_oZ7CljcYHCL?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td class="indirme-bos">—</td>
-        </tr>
-        <tr>
-          <td>Video — Enstrümanlı</td>
-          <td><a href="https://drive.google.com/drive/folders/1LXp84aeDhu0Y--bwGN8x4PlAP8yNA2xV?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td class="indirme-bos">—</td>
-        </tr>
-        <tr>
-          <td>Ses — Enstrümansız</td>
-          <td><a href="https://drive.google.com/drive/folders/1lSoRLne0AY7uVwxzt_Djg9qH358m-ENt?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td class="indirme-bos">—</td>
-        </tr>
-        <tr>
-          <td>Ses — Enstrümanlı</td>
-          <td><a href="https://drive.google.com/drive/folders/1xDpIYHPxO1caL-rrcS5ZA4nNL2F6XIiN?usp=sharing" target="_blank" class="indirme-link drive-link"><span>▲</span> Google Drive</a></td>
-          <td class="indirme-bos">—</td>
-        </tr>
-      </tbody>
-    </table>
-
-  </div>
-
   <p class="kulliyat-aciklama">
-    Soldan bir belge seçin — sağ panelde doğrudan görüntüleyin veya indirin.
+    Listeden bir eser seçin, sayfalarını yanda görüntüleyin. Her eserin altındaki bağlantılarla dosyaları indirebilirsiniz.
   </p>
 
-  <!-- BELGE GALERİSİ -->
-  <div class="belge-galeri-konteynir">
+  <div class="ust-linkler">
+    <a href="https://drive.google.com/drive/folders/10WsfK4u2H04vmqF5aErofk4ltOJ-SgvB?usp=sharing" target="_blank" rel="noopener" class="indirme-link drive-link"><span>▲</span> Külliyatın tamamı — Google Drive</a>
+    <a href="https://archive.org/details/@do_anhisari_izzet_hoca/uploads" target="_blank" rel="noopener" class="indirme-link arc-link"><span>◉</span> Külliyatın tamamı — Archive.org</a>
+  </div>
 
-    <!-- Sol: Belge Listesi -->
-    <div class="belge-liste">
+  <div class="belge-galeri-konteynir">
+    <div class="belge-liste" id="belgeListe">
       <h4>ESERLER VE BELGELER</h4>
 
-      <div class="belge-oge active" onclick="belgeDegistir('yagmur-duasi', 'Yağmur Duası', this)">
-        <div class="belge-oge-ad">Yağmur Duası</div>
-        <div class="belge-oge-tur">📄 Dua metni</div>
+      <div class="belge-oge active" data-id="muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1p_Oi-33BHXgVkmDEUcxCmzcLOZ6zU1zD?usp=sharing" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Mevlid ve İlahileri — Nota ve Sözler</div>
+        <div class="belge-oge-tur">🎼 Nota ve güfte</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1p_Oi-33BHXgVkmDEUcxCmzcLOZ6zU1zD?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
       </div>
 
-      <div class="belge-oge" onclick="belgeDegistir('rasuliye-kasidesi', 'Resuliye Kasidesi', this)">
+      <div class="belge-oge" data-id="miraciye-kitabi" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1cDvClcGCzyP3ePPcbadZur6xrxnm_TiZ?usp=sharing" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Mi'râciye</div>
+        <div class="belge-oge-tur">📄 Mi'rac mevlidi</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1cDvClcGCzyP3ePPcbadZur6xrxnm_TiZ?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/miraciye-kitabi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
+      </div>
+
+      <div class="belge-oge" data-id="rasuliye-kasidesi" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1BKT_KwIm9npYRL86gCRssA1GDToJJ3Uz?usp=sharing" onclick="belgeDegistir(this)">
         <div class="belge-oge-ad">Resuliye Kasidesi</div>
         <div class="belge-oge-tur">📄 Kaside</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1BKT_KwIm9npYRL86gCRssA1GDToJJ3Uz?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/rasuliye-kasidesi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
       </div>
 
-      <div class="belge-oge" onclick="belgeDegistir('nefsi-miftahil-cinan', 'Nefsi Miftahil Cinan', this)">
-        <div class="belge-oge-ad">Nefsi Miftahil Cinan</div>
-        <div class="belge-oge-tur">📄 Eser</div>
-      </div>
-
-      <div class="belge-oge" onclick="belgeDegistir('miraciye-kitabi', 'Miraciye', this)">
-        <div class="belge-oge-ad">Miraciye</div>
-        <div class="belge-oge-tur">📄 Kaside</div>
-      </div>
-
-      <div class="belge-oge" onclick="belgeDegistir('mezartasi-foto-3', 'Mezar Resimleri', this)">
-        <div class="belge-oge-ad">Mezar Resimleri</div>
-        <div class="belge-oge-tur">🖼 Fotoğraf arşivi</div>
-      </div>
-
-      <div class="belge-oge" onclick="belgeDegistir('muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler', 'Mevlit ve Kasideleri', this)">
-        <div class="belge-oge-ad">Mevlit ve Kasideleri</div>
-        <div class="belge-oge-tur">📜 Derleme</div>
-      </div>
-
-      <div class="belge-oge" onclick="belgeDegistir('mevli-di-efdal-tipki-basim', 'Mevlid-i Efdal', this)">
-        <div class="belge-oge-ad">Mevlid-i Efdal</div>
-        <div class="belge-oge-tur">🎼 Nota ve sözler</div>
-      </div>
-
-      <div class="belge-oge" onclick="belgeDegistir('KunyeKitap', 'Künyeleri Notları', this)">
-        <div class="belge-oge-ad">Künyeleri Notları</div>
-        <div class="belge-oge-tur">📝 El yazması notlar</div>
-      </div>
-
-      <div class="belge-oge" onclick="belgeDegistir('hayriye-i-muhammediye-kasidesi-', 'Hayriye-i Muhammediye Kasidesi', this)">
+      <div class="belge-oge" data-id="hayriye-i-muhammediye-kasidesi-" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1S8rYfRzc-nepv1JdZav6N6jWrzyPmYyL?usp=sharing" onclick="belgeDegistir(this)">
         <div class="belge-oge-ad">Hayriye-i Muhammediye Kasidesi</div>
         <div class="belge-oge-tur">📄 Kaside</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1S8rYfRzc-nepv1JdZav6N6jWrzyPmYyL?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/hayriye-i-muhammediye-kasidesi-" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
       </div>
 
-      <div class="belge-oge" onclick="belgeDegistir('izzet-hoca-biyografisi_202604', 'Biyografi', this)">
+      <div class="belge-oge" data-id="nefsi-miftahil-cinan" data-gosterilir="0" data-drive="https://drive.google.com/drive/folders/1Hj95F4yIlSXsi76xqSTH52iI3fedPt38?usp=sharing" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Nefsi Miftahil Cinan</div>
+        <div class="belge-oge-tur">📄 Eser</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1Hj95F4yIlSXsi76xqSTH52iI3fedPt38?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/nefsi-miftahil-cinan" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
+      </div>
+
+      <div class="belge-oge" data-id="yagmur-duasi" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1FUfwPLuq4ljRGAupfqCl-4iRRNLJtgKV?usp=sharing" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Yağmur Duası</div>
+        <div class="belge-oge-tur">📄 Dua metni</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1FUfwPLuq4ljRGAupfqCl-4iRRNLJtgKV?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/yagmur-duasi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
+      </div>
+
+      <div class="belge-oge" data-id="KunyeKitap" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1MhMvDblFm2s8uyj-drYlwa7Uq3wgv5rq?usp=sharing" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Künyeleri ve Notları</div>
+        <div class="belge-oge-tur">📝 Kitap kenarı notları</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1MhMvDblFm2s8uyj-drYlwa7Uq3wgv5rq?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/KunyeKitap" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
+      </div>
+
+      <div class="belge-oge" data-id="mezartasi-foto-3" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1hXFD7Xh291j_T-JeB9BCRM4lKYcE4QQQ?usp=sharing" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Mezar Fotoğrafları</div>
+        <div class="belge-oge-tur">🖼 Fotoğraf arşivi</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1hXFD7Xh291j_T-JeB9BCRM4lKYcE4QQQ?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/mezartasi-foto-3" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
+      </div>
+
+      <div class="belge-oge" data-id="izzet-hoca-biyografisi_202604" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1UgpO2c4qOoxZc45fXaOmOiG1Iebb1PSC?usp=sharing" onclick="belgeDegistir(this)">
         <div class="belge-oge-ad">Biyografi</div>
-        <div class="belge-oge-tur">📖 Biyografi</div>
+        <div class="belge-oge-tur">📖 Hayatı</div>
+        <div class="belge-oge-linkler">
+          <a href="https://drive.google.com/drive/folders/1UgpO2c4qOoxZc45fXaOmOiG1Iebb1PSC?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
+          <a href="https://archive.org/details/izzet-hoca-biyografisi_202604" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
+        </div>
       </div>
 
     </div>
 
-    <!-- Sağ: Görüntüleyici -->
     <div class="belge-gosterici">
       <div class="belge-gosterici-baslik">
-        <span id="belgePencereBaslik">Yağmur Duası</span>
-        <a id="belgeDirekLink" href="https://archive.org/details/yagmur-duasi" target="_blank">↗ Archive.org'da Aç</a>
+        <span id="belgePencereBaslik">Mevlid ve İlahileri — Nota ve Sözler</span>
+        <a id="belgeDirekLink" href="https://archive.org/details/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" target="_blank" rel="noopener">↗ Büyük aç</a>
       </div>
-      <iframe id="belgePencere" src="https://archive.org/embed/yagmur-duasi" allowfullscreen="" allow="autoplay; fullscreen; storage-access" referrerpolicy="no-referrer" loading="lazy"></iframe>
+      <iframe id="belgePencere" data-src="https://archive.org/embed/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" title="Eser görüntüleyici" allowfullscreen allow="fullscreen" loading="lazy"></iframe>
+      <div class="belge-uyari" id="belgeUyari">
+        <p>Bu eserin sayfaları sitede gösterilemiyor (dosyalar TIFF biçiminde). Aşağıdan açıp indirebilirsiniz.</p>
+        <a id="belgeUyariDrive" href="#" target="_blank" rel="noopener">Google Drive'da aç</a>
+      </div>
     </div>
-
   </div>
-
-  <p class="kulliyat-not">
-    Yeni belgeler yüklendikçe liste güncellenecektir. Tüm arşiv <a href="https://archive.org" target="_blank" style="color:var(--altin-ko);">archive.org</a> üzerinden sunulmaktadır.
-  </p>
 </section>
 
 <!-- MEDYA -->
 <section class="bolum" id="medya">
   <div class="bolum-ust">
-    <div class="bolum-sut">Sesli &amp; Görsel Arşiv</div>
-    <h2 class="bolum-baslik">Medya ve Kayıtlar</h2>
+    <div class="bolum-sut">Videolar ve Haberler</div>
+    <h2 class="bolum-baslik">Medya</h2>
     <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
   </div>
-
-  <!-- Enstrümansız -->
-  <div style="max-width:700px;margin:0 auto 0;background:var(--parca);padding:25px;border-radius:8px;border:1px solid var(--parca-ko);box-shadow:0 4px 20px rgba(28,20,16,0.08);">
-    <h3 style="font-family:'Amiri',serif;font-size:19px;color:var(--yesil);text-align:center;margin-bottom:20px;line-height:1.4;">
-      Muhammed İzzeddin Doğanhisari Mevlid ve İlahileri — Enstrümansız
-    </h3>
-    <div style="margin-bottom:20px;background:#fff;border-radius:4px;overflow:hidden;border:1px solid var(--parca-ko);">
-      <iframe src="https://archive.org/embed/mevlid-ve-ilahileri-enstrumansiz&amp;playlist=1" width="100%" height="450" frameborder="0" allowfullscreen=""></iframe>
-    </div>
-    <div style="text-align:center;border-top:1px solid var(--parca-ko);padding-top:15px;">
-      <p style="font-size:13px;color:var(--metin);margin-bottom:15px;">Yukarıdaki listeden istediğiniz parçayı seçip dinleyebilirsiniz.</p>
-      <a href="https://archive.org/details/mevlid-ve-ilahileri-enstrumansiz" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:var(--yesil);color:var(--parca);text-decoration:none;padding:10px 20px;border-radius:5px;font-size:13px;transition:0.3s;border:1px solid var(--yesil-ac);">
-        <span>📥</span> Tüm Listeyi Gör ve Cihazına İndir
-      </a>
-    </div>
-  </div>
-
-  <!-- Enstrümanlı -->
-  <div style="max-width:700px;margin:40px auto 0;background:var(--parca);padding:30px;border-radius:8px;border:1px solid var(--parca-ko);box-shadow:0 4px 20px rgba(28,20,16,0.08);">
-    <h3 style="font-family:'Amiri',serif;font-size:20px;color:var(--yesil);text-align:center;margin-bottom:20px;line-height:1.4;">
-      Muhammed İzzeddin Doğanhisari Mevlid ve İlahileri — Enstrümanlı
-    </h3>
-    <div style="margin-bottom:25px;background:#fff;border-radius:4px;overflow:hidden;border:1px solid var(--parca-ko);">
-      <iframe src="https://archive.org/embed/enstruman-muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri&amp;playlist=1" width="100%" height="450" frameborder="0" allowfullscreen=""></iframe>
-    </div>
-    <div style="text-align:center;border-top:1px solid var(--parca-ko);padding-top:20px;">
-      <p style="font-size:14px;color:var(--metin);margin-bottom:15px;">Enstrüman eşliğinde icra edilen eserlerin yer aldığı özel albüm çalışması.</p>
-      <a href="https://archive.org/details/enstruman-muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:var(--yesil);color:var(--parca);text-decoration:none;padding:12px 24px;border-radius:5px;font-size:14px;font-weight:600;transition:0.3s;border:1px solid var(--yesil-ac);">
-        <span>📥</span> Bu Albümü İndir
-      </a>
-    </div>
-  </div>
-
-  <!-- Video galerisi -->
-  <div class="galeri-konteynir">
-    <div class="video-liste">
-      <h4>VİDEO ARŞİVİ</h4>
-      <div class="video-oge active" onclick="videoDegistir('4V6UeurdRIg', this)">1. ALLAH TEÂLADIR İNAN</div>
-      <div class="video-oge" onclick="videoDegistir('A4VpaVPZce4', this)">2. LÂ İLÂHE İLLALLAH</div>
-      <div class="video-oge" onclick="videoDegistir('5dcg3BJMZaA', this)">3. MEVCUDİYYE-İ İLÂHİYYE</div>
-      <div class="video-oge" onclick="videoDegistir('H0M_m4ANTro', this)">4. MERHABA YÂ ŞEHR-İ RAHMET</div>
-      <div class="video-oge" onclick="videoDegistir('YUuaHZR5XJY', this)">5. MUHAMMED HAK RASÜLÜM</div>
-      <div class="video-oge" onclick="videoDegistir('V4vkn51umv4', this)">6. İÇ MEVLİDİN ŞERBETİNİ</div>
-      <div class="video-oge" onclick="videoDegistir('HCgyjzYF0BE', this)">7. EHL-İ İSLÂM ÇOK GÜZEL</div>
-      <div class="video-oge" onclick="videoDegistir('H-MlKheb9Ao', this)">8. RAMAZAN'A İHTİRAM</div>
-      <div class="video-oge" onclick="videoDegistir('nliPWPteAaI', this)">9. DÎN-İ HAK BU DÎN-İ İSLÂM</div>
-      <div class="video-oge" onclick="videoDegistir('kGR8I14S2A4', this)">10. BU MUHAMMED MUSTAFA</div>
-      <div class="video-oge" onclick="videoDegistir('wYKUy9ppogA', this)">11. SALAVÂT-I ŞERİFE</div>
-      <div class="video-oge" onclick="videoDegistir('xcdb5Yygqvc', this)">12. ELVEDA BİZDEN SANA</div>
-      <div class="video-oge" onclick="videoDegistir('k1qvqZeWAI0', this)">13. MEVLİDE GİRİŞ</div>
-    </div>
-    <div class="ana-oynatici">
-      <iframe id="anaVideoFrame" src="https://www.youtube.com/embed/4V6UeurdRIg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-    </div>
-  </div>
-
-</section>
-
-<!-- İNDİRMELER -->
-<section class="bolum" id="indirmeler">
-  <div class="bolum-ust">
-    <div class="bolum-sut">Dosyalar</div>
-    <h2 class="bolum-baslik">İndirmeler</h2>
-    <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
-  </div>
-
-  <div class="indirme-liste">
-    <a href="https://drive.google.com/file/d/1SO2Rd25Zz0OgpanF7-8GJi6F87w-NuLF/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">🎵</span>
-      <span class="indirme-ad">Hacı İzzet Hoca İlahileri — HTML</span>
-      <span class="indirme-ok">↗</span>
-    </a>
-    <p class="indirme-not">💡 Drive'da aç → sağ üst <strong>⋮</strong> → İndir. Tarayıcıyla aç, internet gerekmez.</p>
-    <a href="https://drive.google.com/file/d/1UzhfGWw3DXv8629mB4T7yZplafVzVC4c/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">📦</span>
-      <span class="indirme-ad">Hacı İzzet Hoca İlahileri — ZIP</span>
-      <span class="indirme-ok">↗</span>
-    </a>
-    <a href="https://drive.google.com/file/d/1rV4AYTRSzq-tyuiswsFIMbKWBjXFsJKV/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">🎼</span>
-      <span class="indirme-ad">Mevlid-i Efdal — HTML</span>
-      <span class="indirme-ok">↗</span>
-    </a>
-    <p class="indirme-not">💡 Drive'da aç → sağ üst <strong>⋮</strong> → İndir. Tarayıcıyla aç, internet gerekmez.</p>
-    <a href="https://drive.google.com/file/d/1L-66sjbFJZZtWqwswyRfPwtidi2hS9OK/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">📦</span>
-      <span class="indirme-ad">Mevlid-i Efdal — ZIP</span>
-      <span class="indirme-ok">↗</span>
-    </a>
-  </div>
+  <p class="mevlid-giris">Hacı İzzed Hoca hakkında hazırlanan belgeseller, söyleşiler, haberler ve mevlid okumaları.</p>
+  <div class="medya-suzgec" id="medyaSuzgec"></div>
+  <div class="medya-izgara" id="medyaIzgara"></div>
 </section>
 
 <!-- YARIŞMA -->
@@ -1788,70 +1932,27 @@ body{
          onclick="resimAc(this.src)">
   </div>
 
-  <div class="indirme-liste">
-    <a href="https://drive.google.com/file/d/1xXgAdUmxAwPy5Rf1n17JA6OyRqGuKRfR/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">🎵</span>
-      <span class="indirme-ad">Yarışma Kaynak Materyali — APK</span>
-      <span class="indirme-ok">↗</span>
+  <div class="indirme-izgara">
+    <a class="indirme-kart" href="https://docs.google.com/document/d/1nasgT11cV86gewZ5cjMg40HhSrnlhGlI/edit?usp=sharing" target="_blank" rel="noopener">
+      <span class="ik">📋</span><span><b>Yarışma Şartnamesi</b><small>Word belgesi (Google Dokümanlar)</small></span>
     </a>
-    <p class="indirme-not">💡 Drive'da aç → sağ üst <strong>⋮</strong> → İndir. Tarayıcıyla aç, internet gerekmez.</p>
-    <a href="https://drive.google.com/file/d/1RSocOkxDMZKdEdSKwi1fkJBK98EcAlrm/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">🎵</span>
-      <span class="indirme-ad">Yarışma Kaynak Materyali — HTML</span>
-      <span class="indirme-ok">↗</span>
+    <a class="indirme-kart" href="https://docs.google.com/document/d/13pAoRBlBKDGndXWM-B1p78lK7H3MYLo4/edit?usp=sharing" target="_blank" rel="noopener">
+      <span class="ik">📝</span><span><b>Başvuru Formu</b><small>Word belgesi (Google Dokümanlar)</small></span>
     </a>
-    <p class="indirme-not">💡 Drive'da aç → sağ üst <strong>⋮</strong> → İndir. Tarayıcıyla aç, internet gerekmez.</p>
-    <a href="https://drive.google.com/file/d/1IOYidyGtAIm-saeroai21pPsTg77Zkz-/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">📦</span>
-      <span class="indirme-ad">Yarışma Kaynak Materyali — ZIP</span>
-      <span class="indirme-ok">↗</span>
+    <a class="indirme-kart" href="https://drive.google.com/file/d/17p1up2trIZs9z-CL81MUrZ4wcZkB2i_K/view?usp=sharing" target="_blank" rel="noopener">
+      <span class="ik">📄</span><span><b>Yarışmadaki okumalar</b><small>PDF</small></span>
     </a>
-    <a href="https://drive.google.com/file/d/17p1up2trIZs9z-CL81MUrZ4wcZkB2i_K/view?usp=sharing" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">📄</span>
-      <span class="indirme-ad">Yarışma Dahilindeki Okumalar — PDF</span>
-      <span class="indirme-ok">↗</span>
+    <a class="indirme-kart" href="https://drive.google.com/file/d/1RSocOkxDMZKdEdSKwi1fkJBK98EcAlrm/view?usp=sharing" target="_blank" rel="noopener">
+      <span class="ik">🎵</span><span><b>Çalışma programı (HTML)</b><small>İndirip tarayıcıda açın; internet gerekmez.</small></span>
     </a>
-    <a href="https://docs.google.com/document/d/1nasgT11cV86gewZ5cjMg40HhSrnlhGlI/edit?usp=sharing&ouid=118101260448718700977&rtpof=true&sd=true" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">📋</span>
-      <span class="indirme-ad">Yarışma Şartnamesi — DOCX</span>
-      <span class="indirme-ok">↗</span>
+    <a class="indirme-kart" href="https://drive.google.com/file/d/1IOYidyGtAIm-saeroai21pPsTg77Zkz-/view?usp=sharing" target="_blank" rel="noopener">
+      <span class="ik">📦</span><span><b>Çalışma programı (ZIP)</b><small>Aynı programın sıkıştırılmış hâli.</small></span>
     </a>
-       <a href="https://docs.google.com/document/d/13pAoRBlBKDGndXWM-B1p78lK7H3MYLo4/edit?usp=sharing&ouid=118101260448718700977&rtpof=true&sd=true" target="_blank" class="indirme-satir">
-      <span class="indirme-ikon">📝</span>
-      <span class="indirme-ad">Başvuru Formu</span>
-      <span class="indirme-ok">↗</span>
+    <a class="indirme-kart" href="https://drive.google.com/file/d/1xXgAdUmxAwPy5Rf1n17JA6OyRqGuKRfR/view?usp=sharing" target="_blank" rel="noopener">
+      <span class="ik">📱</span><span><b>Çalışma programı (Android APK)</b><small>Android telefona kurulur.</small></span>
     </a>
   </div>
-</section>
-
-<!-- HABERLER -->
-<section class="bolum" id="haberler">
-  <div class="bolum-ust">
-    <div class="bolum-sut">Çalışmalar ve Duyurular</div>
-    <h2 class="bolum-baslik">Haberler</h2>
-    <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
-  </div>
-
-  <div class="haber-listesi">
-    <div class="haber-kart">
-      <div class="haber-tarih">Örnek · 2025</div>
-      <div class="haber-baslik">Mevlid-i Efdal Notaları Arşive Kazandırıldı</div>
-      <div class="haber-metin">
-        Hacı İzzet Hoca'nın el yazısıyla kaleme aldığı Mevlid-i Efdal notaları, dijital ortama aktarılarak arşive kazandırıldı. Söz konusu notalar yakında külliyat bölümünden indirilebilecektir.
-      </div>
-    </div>
-    <div class="haber-kart">
-      <div class="haber-tarih">Örnek · 2024</div>
-      <div class="haber-baslik">Doğanhisar'da Anma Töreni Düzenlendi</div>
-      <div class="haber-metin">
-        Doğanhisar Kaymakamlığı öncülüğünde düzenlenen anma töreninde Mevlid-i Efdal okundu; Hacı İzzet Hoca'nın ilmî ve manevi mirası bir kez daha gündeme taşındı.
-      </div>
-    </div>
-  </div>
-
-  <p class="haberler-not">
-    Bu bölümdeki içerikler güncellenebilir yapıdadır.
-  </p>
+  <p class="kutu-not">Drive'da dosyayı açın → sağ üstteki <strong>⋮</strong> menüsünden <strong>İndir</strong>'e basın.</p>
 </section>
 
 <!-- ALT BİLGİ -->
@@ -1861,53 +1962,220 @@ body{
   <div class="alt-bilgi-kucuk">Bu site Hacı İzzet Hoca'nın ilmî ve manevi mirasını yaşatmak amacıyla hazırlanmıştır.</div>
 </footer>
 
+<!-- Resim büyütme -->
+<div class="resim-pencere" id="resimPencere" onclick="resimKapat()">
+  <button aria-label="Kapat">×</button>
+  <img id="resimPencereImg" alt="">
+</div>
+
 <script>
 // Hamburger menü
 function menuToggle(){
-  var menu = document.getElementById('menuBaglantilar');
-  var btn = document.getElementById('hamburger');
-  menu.classList.toggle('acik');
-  btn.classList.toggle('aktif');
+  document.getElementById('menuBaglantilar').classList.toggle('acik');
+  document.getElementById('hamburger').classList.toggle('aktif');
 }
 function menuKapat(){
   document.getElementById('menuBaglantilar').classList.remove('acik');
   document.getElementById('hamburger').classList.remove('aktif');
 }
-// Dışarı tıklayınca kapat
 document.addEventListener('click', function(e){
-  var nav = document.querySelector('.menu-ust');
-  if(!nav.contains(e.target)){
-    menuKapat();
-  }
+  if(!document.querySelector('.menu-ust').contains(e.target)) menuKapat();
 });
 
-// Video galerisi
-function videoDegistir(videoId, element) {
-  document.getElementById('anaVideoFrame').src = "https://www.youtube.com/embed/" + videoId + "?autoplay=1";
-  document.querySelectorAll('.video-oge').forEach(oge => oge.classList.remove('active'));
+// İframe'leri ilk görüldüklerinde yükle (sayfa hızlı açılsın)
+function yukle(iframe){
+  if(iframe && !iframe.getAttribute('src') && iframe.dataset.src) iframe.src = iframe.dataset.src;
+}
+
+// Mevlid-i Efdal sekmeleri
+function sekmeAc(ad){
+  document.querySelectorAll('.sekme').forEach(function(s){ s.classList.toggle('aktif', s.dataset.sekme === ad); });
+  document.querySelectorAll('.sekme-panel').forEach(function(p){ p.classList.toggle('aktif', p.id === 'panel-' + ad); });
+  var panel = document.getElementById('panel-' + ad);
+  panel.querySelectorAll('iframe').forEach(yukle);
+  if(ad === 'oku' && !document.getElementById('kitapCercevesi').getAttribute('src')) kitapDegistir(0);
+}
+
+// Ses albümü
+function sesDegistir(id, btn){
+  document.getElementById('sesCercevesi').src = 'https://archive.org/embed/' + id + '?playlist=1';
+  btn.parentNode.querySelectorAll('.secim').forEach(function(b){ b.classList.remove('aktif'); });
+  btn.classList.add('aktif');
+}
+
+// Mevlid-i Efdal kitapları (archive.org: mevli-di-efdal-tipki-basim)
+var KITAPLAR = [
+  { yol: 'Mevlid-i%20Efdal/Mevlidi%20Efdal%2020200907_260409_205305',
+    not: 'Prof. Dr. Hüseyin Akpınar, <em>Mevlid-i Efdal — Muhammed İzzeddin Doğanhisarî\'nin Besteli Mevlid ve İlâhîleri</em> (Konya, 2020).' },
+  { yol: 'Mevlid-i%20Efdal/Mevlid%20Efdal%20Orijinal',
+    not: 'Mevlid-i Efdal\'in orijinal nüshası (17 sayfa).' },
+  { yol: 'Mevlid-i%20Efdal/MEVL%C4%B0D%C4%B0%20EFDAL%20TIPKI%20BASIM',
+    not: 'Tıpkı basım. Dosya büyük olduğu için açılması biraz sürebilir.' }
+];
+function kitapDegistir(i, btn){
+  var k = KITAPLAR[i];
+  document.getElementById('kitapCercevesi').src = 'https://archive.org/details/mevli-di-efdal-tipki-basim/' + k.yol + '?view=theater&ui=embed&wrapper=false';
+  document.getElementById('kitapNot').innerHTML = k.not +
+    '<br><a href="https://archive.org/details/mevli-di-efdal-tipki-basim/' + k.yol + '" target="_blank" rel="noopener">Büyük ekranda açın ↗</a>';
+  if(btn){
+    btn.parentNode.querySelectorAll('.secim').forEach(function(b){ b.classList.remove('aktif'); });
+    btn.classList.add('aktif');
+  }
+}
+
+// Video galerisi — İzle sekmesi
+var VIDEOLAR = {
+  enstrumansiz: [
+    ['k1qvqZeWAI0','MEVLİDE GİRİŞ (Mevlid-i Efdal)'], ['4V6UeurdRIg','ALLAH TEÂLÂ’DIR İNAN'], ['A4VpaVPZce4','LÂ İLÂHE İLLALLAH'],
+    ['5dcg3BJMZaA','MEVCUDİYYE-İ İLÂHİYYE'], ['H0M_m4ANTro','MERHABA YÂ ŞEHR-İ RAHMET'], ['YUuaHZR5XJY','MUHAMMED HAK RASÛLÜM'],
+    ['V4vkn51umv4','İÇ MEVLİDİN ŞERBETİNİ'], ['HCgyjzYF0BE','EHL-İ İSLÂM ÇOK GÜZEL'], ['H-MlKheb9Ao','RAMAZAN’A İHTİRAM'],
+    ['nliPWPteAaI','DÎN-İ HAK BU DÎN-İ İSLÂM'], ['kGR8I14S2A4','BU MUHAMMED MUSTAFA'], ['wYKUy9ppogA','SALAVÂT-I ŞERÎFE'],
+    ['xcdb5Yygqvc','ELVEDA BİZDEN SANA']
+  ],
+  enstrumanli: [
+    ['9HQs0r4n61U','MEVLİDE GİRİŞ (Mevlid-i Efdal)'], ['xWo1be251hY','ALLAH TEÂLÂ’DIR İNAN'], ['f6t17xJdu08','LÂ İLÂHE İLLALLAH'],
+    ['9R9eUGAUgYw','MEVCUDİYYE-İ İLÂHİYYE'], ['spNigWZ4adc','MERHABA YÂ ŞEHR-İ RAHMET'], ['JVygZvW51J0','MUHAMMED HAK RASÛLÜM'],
+    ['7Wrgemx0Mqo','İÇ MEVLİDİN ŞERBETİNİ'], ['IR37Wq7np2I','EHL-İ İSLÂM ÇOK GÜZEL'], ['Kb1M6qIkV6A','RAMAZAN’A İHTİRAM'],
+    ['oBGjUCMmToM','DÎN-İ HAK BU DÎN-İ İSLÂM'], ['Ao1MKUw8acY','BU MUHAMMED MUSTAFA'], ['aaa0f-5HIQA','SALAVÂT-I ŞERÎFE'],
+    ['DgDS2u_9Ot8','ELVEDA BİZDEN SANA']
+  ]
+};
+function videoListesi(tur, btn){
+  var liste = document.getElementById('videoListe');
+  liste.innerHTML = '<h4>VİDEOLAR</h4>' + VIDEOLAR[tur].map(function(v, i){
+    return '<div class="video-oge' + (i === 0 ? ' active' : '') + '" onclick="videoDegistir(\'' + v[0] + '\', this)">' +
+      (i === 0 ? '' : i + '. ') + v[1] + '</div>';
+  }).join('');
+  if(btn){
+    btn.parentNode.querySelectorAll('.secim').forEach(function(b){ b.classList.remove('aktif'); });
+    btn.classList.add('aktif');
+    document.getElementById('anaVideoFrame').src = 'https://www.youtube.com/embed/' + VIDEOLAR[tur][0][0];
+  }
+}
+videoListesi('enstrumansiz');
+
+function videoDegistir(videoId, element){
+  document.getElementById('anaVideoFrame').src = 'https://www.youtube.com/embed/' + videoId + '?autoplay=1';
+  document.querySelectorAll('.video-oge').forEach(function(o){ o.classList.remove('active'); });
   element.classList.add('active');
 }
 
-// Belge galerisi
-function belgeDegistir(archiveId, baslik, element) {
-  if (element.classList.contains('beklemede')) return;
-
+// Külliyat görüntüleyici
+function belgeDegistir(el){
+  var id = el.dataset.id;
   var iframe = document.getElementById('belgePencere');
-  var yeniSrc = "https://archive.org/embed/" + archiveId;
-
-  // Önce boşalt, sonra yükle (Firefox cache sorununu çözer)
-  iframe.src = "about:blank";
-  setTimeout(function() { iframe.src = yeniSrc; }, 50);
-
-  document.getElementById('belgePencereBaslik').textContent = baslik;
-  document.getElementById('belgeDirekLink').href = "https://archive.org/details/" + archiveId;
-
-  document.querySelectorAll('.belge-oge:not(.beklemede)').forEach(function(oge) {
-    oge.classList.remove('active');
-  });
-  element.classList.add('active');
+  var uyari = document.getElementById('belgeUyari');
+  document.getElementById('belgePencereBaslik').textContent = el.querySelector('.belge-oge-ad').textContent;
+  document.getElementById('belgeDirekLink').href = 'https://archive.org/details/' + id;
+  if(el.dataset.gosterilir === '1'){
+    uyari.style.display = 'none';
+    iframe.style.display = 'block';
+    iframe.src = 'about:blank';
+    setTimeout(function(){ iframe.src = 'https://archive.org/embed/' + id; }, 50);
+  } else {
+    iframe.src = 'about:blank';
+    iframe.style.display = 'none';
+    uyari.style.display = 'flex';
+    document.getElementById('belgeUyariDrive').href = el.dataset.drive;
+  }
+  document.querySelectorAll('.belge-oge').forEach(function(o){ o.classList.remove('active'); });
+  el.classList.add('active');
 }
+
+// Resim büyütme
+function resimAc(src){
+  document.getElementById('resimPencereImg').src = src;
+  document.getElementById('resimPencere').classList.add('acik');
+}
+function resimKapat(){
+  document.getElementById('resimPencere').classList.remove('acik');
+}
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') resimKapat(); });
+
+// ═══ MEDYA ═══
+// Yeni video eklemek için bu listeye bir satır ekleyin. "adres" YouTube bağlantısı ya da
+// herhangi bir sayfa olabilir (YouTube dışındakiler yeni sekmede açılır).
+// tur: "Belgesel", "Söyleşi", "Haber", "Mevlid okuması", "Sohbet" gibi; süzgeç düğmeleri buradan oluşur.
+var MEDYA = [
+  { baslik: "Doğanhisar Mevlidi Gerede'de Okundu", adres: 'https://youtu.be/FvH8kIs3t3k', tur: 'Mevlid okuması',
+    aciklama: "Geredeli Aziz Şeyh Hacı Halil Efendi (k.s.) anma programı ve paneli · Aşağı Tekke, Gerede · 60 dk" },
+  { baslik: "Doğanhisar Mevlidi Şanlıurfa'da", adres: 'https://youtu.be/4Gz0So2QUbU', tur: 'Mevlid okuması',
+    aciklama: "Prof. Dr. Hüseyin Akpınar ve öğrencileri · Muharrem Çelik'in sunduğu \"Şanlıurfa'da Kültür ve Sanat\", GAP Gündemi · 6 dk" },
+  { baslik: "Hacı İzzed Hoca'yı Prof. Dr. Hüseyin Akpınar Anlatıyor", adres: 'https://youtu.be/ZAkwGEpNGlE', tur: 'Söyleşi',
+    aciklama: 'Adnan Zeki Bıyık ile canlı yayından kesitler · 12 Şubat 2021 · 5 dk' },
+
+  // Haberler (tıklayınca haberin kendi sayfası yeni sekmede açılır)
+  { baslik: "Doğanhisar'da 5. Geleneksel Gölcük Mevlid Akşamları düzenlendi", adres: 'https://www.konyahaber.tr/tr-tr/doganhisarda-5-geleneksel-golcuk-mevlid-aksamlari-duzenlendi/46528/', tur: 'Haber',
+    aciklama: "Muhammed İzzeddin Doğanhisârî Hoca Efendi rahmetle anıldı · Konya Haber · 28 Temmuz 2026" },
+  { baslik: "Doğanhisar'da Geleneksel Gölcük Mevlid Akşamları düzenlenecek", adres: 'https://www.konyahaber.tr/tr-tr/doganhisarda-geleneksel-golcuk-mevlid-aksamlari-duzenlenecek/46124/', tur: 'Haber',
+    aciklama: "Program duyurusu: Hacı İzzet Hoca'nın mevlidini Prof. Dr. Hüseyin Akpınar okuyacak, Doğanhisar Mevlidi Güzel Okuma Yarışması ödül töreni yapılacak · Konya Haber · 23 Temmuz 2026" },
+  { baslik: 'Muhammed İzzeddin Doğanhisari Anıldı', adres: 'https://www.konya.bel.tr/haber/muhammed-izzeddin-doganhisari-anildi', tur: 'Haber',
+    aciklama: 'Konya Büyükşehir Belediyesi ve İl Müftülüğü anma programı, Doğanhisar Kültür Merkezi · Konya Büyükşehir Belediyesi · 19 Ağustos 2014' },
+  { baslik: 'Muhammed İzzeddin Doğanhisari anıldı', adres: 'https://www.memleket.com.tr/muhammed-izzeddin-doganhisari-anildi-453426h.htm', tur: 'Haber',
+    aciklama: 'Aynı anma programından: İl Müftüsü Prof. Dr. Ali Akpınar, Orhan Gündüz ve Hamit Turanalp konuştu · Memleket · 19 Ağustos 2014' },
+
+  // Makaleler
+  { baslik: 'Besteli Mevlid-i Efdal', adres: 'https://dergipark.org.tr/tr/pub/istem/article/759571', tur: 'Makale',
+    aciklama: 'Prof. Dr. Hüseyin Akpınar · İSTEM dergisi (DergiPark) · 30 Haziran 2020' },
+  { baslik: 'Muhammedî Aşkın Tezâhürü: Mevlid-i Efdal', adres: 'https://www.dergi.ilahiaskinsesi.com/muhammedi-askin-tezahurumevlid-i-efdal/', tur: 'Makale',
+    aciklama: 'Öğr. Gör. Mustafa Said Dilek · İlahi Aşkın Sesi Dergisi, Sayı 2 · 7 Aralık 2022' },
+  // { baslik: 'Video başlığı', adres: 'https://www.youtube.com/watch?v=XXXXXXXXXXX', tur: 'Belgesel', aciklama: 'Kısa açıklama · kanal adı · yıl' },
+];
+
+function youtubeKimlik(adres){
+  var m = /(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/.exec(adres || '');
+  return m ? m[1] : null;
+}
+function yaziKacir(x){ return String(x || '').replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function medyaCiz(secili){
+  var izgara = document.getElementById('medyaIzgara');
+  if(!MEDYA.length){
+    document.getElementById('medya').style.display = 'none';
+    document.querySelectorAll('.medya-menu').forEach(function(a){ a.style.display = 'none'; });
+    return;
+  }
+  var turler = [];
+  MEDYA.forEach(function(m){ if(m.tur && turler.indexOf(m.tur) < 0) turler.push(m.tur); });
+  var suzgec = document.getElementById('medyaSuzgec');
+  suzgec.innerHTML = turler.length > 1 ? ['Tümü'].concat(turler).map(function(t){
+    var aktif = (secili || 'Tümü') === t;
+    return '<button class="' + (aktif ? 'aktif' : '') + '" onclick="medyaCiz(\'' + yaziKacir(t) + '\')">' + yaziKacir(t) + '</button>';
+  }).join('') : '';
+  izgara.innerHTML = MEDYA.filter(function(m){ return !secili || secili === 'Tümü' || m.tur === secili; }).map(function(m){
+    var yt = youtubeKimlik(m.adres), gorsel;
+    if(yt){
+      gorsel = '<button class="medya-gorsel" onclick="medyaOynat(this,\'' + yt + '\')" aria-label="Oynat: ' + yaziKacir(m.baslik) + '">' +
+        '<img src="https://i.ytimg.com/vi/' + yt + '/hqdefault.jpg" alt="" loading="lazy"><span class="oynat"></span></button>';
+    } else {
+      gorsel = '<a class="medya-gorsel baglanti" href="' + yaziKacir(m.adres) + '" target="_blank" rel="noopener">' + (m.tur === 'Haber' ? '📰' : m.tur === 'Makale' ? '📖' : '🎬') + '</a>';
+    }
+    return '<div class="medya-kart">' + gorsel + '<div class="medya-bilgi">' +
+      (m.tur ? '<div class="etiket">' + yaziKacir(m.tur) + '</div>' : '') +
+      '<b>' + yaziKacir(m.baslik) + '</b>' +
+      (m.aciklama ? '<small>' + yaziKacir(m.aciklama) + '</small>' : '') +
+      (yt ? '' : '<a href="' + yaziKacir(m.adres) + '" target="_blank" rel="noopener">' + (m.tur === 'Makale' ? 'Makaleyi okuyun ↗' : 'Haberi okuyun ↗') + '</a>') +
+      '</div></div>';
+  }).join('');
+}
+function medyaOynat(btn, yt){
+  btn.onclick = null;
+  btn.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt + '?autoplay=1&rel=0" title="Video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+}
+medyaCiz();
+
+// Sayfa açılınca: dinleme panelini ve külliyat görüntüleyicisini yükle
+window.addEventListener('load', function(){
+  yukle(document.getElementById('sesCercevesi'));
+  if('IntersectionObserver' in window){
+    var g = new IntersectionObserver(function(kayitlar){
+      kayitlar.forEach(function(k){ if(k.isIntersecting){ yukle(k.target); g.unobserve(k.target); } });
+    }, { rootMargin: '300px' });
+    g.observe(document.getElementById('belgePencere'));
+  } else {
+    yukle(document.getElementById('belgePencere'));
+  }
+});
 </script>
 
-
-</body></html>
+</body>
+</html>
