@@ -1,11 +1,11 @@
-/* Mevlid-i Efdal ve İlahiler — sözler ve satır zamanları (saniye).
+/* Doğanhisar Mevlidi ve İlahiler — sözler ve satır zamanları (saniye).
    t: satırın kayıtta başladığı an. t:null olan satırlarda söz takibi yapılmaz.
    Zamanları düzeltmek için: index.html?ayar=1 */
 window.KITAPLAR = [
  {
   "id": "mevlid",
-  "ad": "Mevlid-i Efdal",
-  "aciklama": "Mevlidin tamamı · 32 dakika",
+  "ad": "Doğanhisar Mevlidi",
+  "aciklama": "(Mevlid-i Efdal) · tamamı · 32 dakika",
   "parcalar": [
    {
     "adi": "Mukaddime-i Mevlid",

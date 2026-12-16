@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#1B4A35">
-<meta name="description" content="Doğanhisarlı Hacı İzzet Hoca'nın Mevlid-i Efdal'i ve ilahileri: dinleyin, sözleri takip edin. İnternetsiz de çalışır.">
+<meta name="description" content="Doğanhisarlı Hacı İzzet Hoca'nın Doğanhisar Mevlidi (Mevlid-i Efdal) ve ilahileri: dinleyin, sözleri takip edin. İnternetsiz de çalışır.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mevlid">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="ikon-192.png">
 <link rel="apple-touch-icon" href="ikon-192.png">
-<title>Mevlid-i Efdal — Hacı İzzet Hoca</title>
+<title>Doğanhisar Mevlidi — Hacı İzzet Hoca</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hacı İzzet Hoca">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Mevlid-i Efdal artık telefonunuzda">
-<meta property="og:description" content="Hacı İzzet Hoca'nın Mevlid-i Efdal'i ve 13 ilahisi: sözleriyle dinleyin, bir kere kaydedin, internetsiz de çalışsın.">
+<meta property="og:title" content="Doğanhisar Mevlidi artık telefonunuzda">
+<meta property="og:description" content="Hacı İzzet Hoca'nın Doğanhisar Mevlidi (Mevlid-i Efdal) ve 13 ilahisi: sözleriyle dinleyin, bir kere kaydedin, internetsiz de çalışsın.">
 <meta property="og:url" content="https://doganhisari.com/mevlid/">
 <meta property="og:image" content="https://doganhisari.com/mevlid/paylasim.jpg">
 <meta property="og:image:width" content="1200">
@@ -210,7 +210,8 @@ body.gece .liste h2{color:var(--altin-ac);}
   <div class="ana-ust">
     <div class="dua">رحمة الله عليه</div>
     <h1>Hacı İzzet Hoca</h1>
-    <p>Mevlid-i Efdal ve İlahiler</p>
+    <p>Doğanhisar Mevlidi ve İlahiler</p>
+    <p style="opacity:.75;font-size:.85em;margin-top:2px">(Mevlid-i Efdal)</p>
   </div>
   <div class="ana-icerik">
     <div id="kitapDugmeleri"></div>
@@ -806,7 +807,7 @@ function zaDamga(){
   zaListeCiz();
 }
 function zaIndir(){
-  var metin = '/* Mevlid-i Efdal ve İlahiler — sözler ve satır zamanları (saniye).\n   t: satırın kayıtta başladığı an. t:null olan satırlarda söz takibi yapılmaz.\n   Zamanları düzeltmek için: index.html?ayar=1 */\nwindow.KITAPLAR = ' + JSON.stringify(KITAPLAR, null, 1) + ';\n';
+  var metin = '/* Doğanhisar Mevlidi ve İlahiler — sözler ve satır zamanları (saniye).\n   t: satırın kayıtta başladığı an. t:null olan satırlarda söz takibi yapılmaz.\n   Zamanları düzeltmek için: index.html?ayar=1 */\nwindow.KITAPLAR = ' + JSON.stringify(KITAPLAR, null, 1) + ';\n';
   var a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([metin], { type: 'text/javascript' }));
   a.download = 'veri.js';
