@@ -2099,6 +2099,7 @@ document.addEventListener('keydown', function(e){ if(e.key === 'Escape') resimKa
 // ═══ MEDYA ═══
 // Yeni video eklemek için bu listeye bir satır ekleyin. "adres" YouTube bağlantısı ya da
 // herhangi bir sayfa olabilir (YouTube dışındakiler yeni sekmede açılır).
+// Videonun belli bir yerden başlaması için adresin sonuna ?t=SANİYE ekleyin (ör. 36:31 → ?t=2191).
 // tur: "Belgesel", "Söyleşi", "Haber", "Mevlid okuması", "Sohbet" gibi; süzgeç düğmeleri buradan oluşur.
 var MEDYA = [
   { baslik: "Mevlid-i Efdal'in Tamamı", adres: 'https://youtu.be/IYtsdcyb_bI', tur: 'Mevlid okuması',
@@ -2118,12 +2119,22 @@ var MEDYA = [
     aciklama: "Geredeli Aziz Şeyh Hacı Halil Efendi (k.s.) anma programı ve paneli · Aşağı Tekke, Gerede · 60 dk" },
   { baslik: "Doğanhisar Mevlidi Şanlıurfa'da", adres: 'https://youtu.be/4Gz0So2QUbU', tur: 'Mevlid okuması',
     aciklama: "Prof. Dr. Hüseyin Akpınar ve öğrencileri · Muharrem Çelik'in sunduğu \"Şanlıurfa'da Kültür ve Sanat\", GAP Gündemi · 6 dk" },
+  { baslik: "İftara Doğru: Muhammed İzzeddin Doğanhisârî ve Eserleri", adres: 'https://youtu.be/yT7AMO-WpQg?t=2191', tur: 'Söyleşi',
+    aciklama: "Prof. Dr. Hüseyin Akpınar konuk · Nurullah Gümüştaş'ın sunduğu \"İftara Doğru\" programı · KONTV · 16 Nisan 2023 · Video, Hoca ile ilgili bölümden (36:31) başlar" },
   { baslik: "Hacı İzzet Hoca'yı Prof. Dr. Hüseyin Akpınar Anlatıyor", adres: 'https://youtu.be/ZAkwGEpNGlE', tur: 'Söyleşi',
     aciklama: 'Adnan Zeki Bıyık ile canlı yayından kesitler · 12 Şubat 2021 · 5 dk' },
+  { baslik: "Muhammed İzzeddin Doğanhisârî Belgeseli", adres: 'https://youtu.be/qgs_3_CvWCQ', tur: 'Belgesel',
+    aciklama: "Doğanhisar'dan Tenha Sözler dergisi · 17 Ağustos 2014 anma programı · 11 dk" },
+  { baslik: "Elveda Bizden Sana (Ramazan Elveda Kasidesi)", adres: 'https://youtu.be/XpkK0Qqd_qs', tur: 'İlahi okuması',
+    aciklama: "Okuyan: Ertuğrul Denizer · Doğanhisar Merkez Ulu Cami, 19 Mayıs 2020 · Gönül Esintileri · 5 dk" },
+  { baslik: "Prof. Dr. Hüseyin Akpınar'dan Mevlid ve Kaside Dersleri", adres: 'https://www.facebook.com/reel/262400566411107', tur: 'Eğitim',
+    aciklama: "Doğanhisar Anadolu İmam Hatip Lisesi'nde Hoca'nın mevlid ve kasideleriyle ilgili ses, makam ve mûsikî kursu · Facebook · 19 Temmuz 2023 · 2,5 dk" },
 
   // Haberler (tıklayınca haberin kendi sayfası yeni sekmede açılır)
   { baslik: "Doğanhisar'da 5. Geleneksel Gölcük Mevlid Akşamları düzenlendi", adres: 'https://www.konyahaber.tr/tr-tr/doganhisarda-5-geleneksel-golcuk-mevlid-aksamlari-duzenlendi/46528/', tur: 'Haber',
     aciklama: "Muhammed İzzeddin Doğanhisârî Hoca Efendi rahmetle anıldı · Konya Haber · 28 Temmuz 2026" },
+  { baslik: "Muhammed İzzeddin Doğanhisârî dualarla anıldı", adres: 'https://www.istasyonhaber.net/muhammed-izzeddin-doganhis-r-dualarla-anildi/12669/', tur: 'Haber',
+    aciklama: "5. Geleneksel Gölcük Mevlid Akşamları; mevlidi Prof. Dr. Hüseyin Akpınar okudu · İstasyon Haber · 26 Temmuz 2026" },
   { baslik: "Doğanhisar'da Geleneksel Gölcük Mevlid Akşamları düzenlenecek", adres: 'https://www.konyahaber.tr/tr-tr/doganhisarda-geleneksel-golcuk-mevlid-aksamlari-duzenlenecek/46124/', tur: 'Haber',
     aciklama: "Program duyurusu: Hacı İzzet Hoca'nın mevlidini Prof. Dr. Hüseyin Akpınar okuyacak, Doğanhisar Mevlidi Güzel Okuma Yarışması ödül töreni yapılacak · Konya Haber · 23 Temmuz 2026" },
   { baslik: 'Muhammed İzzeddin Doğanhisari Anıldı', adres: 'https://www.konya.bel.tr/haber/muhammed-izzeddin-doganhisari-anildi', tur: 'Haber',
@@ -2159,9 +2170,9 @@ function medyaCiz(secili){
     return '<button class="' + (aktif ? 'aktif' : '') + '" onclick="medyaCiz(\'' + yaziKacir(t) + '\')">' + yaziKacir(t) + '</button>';
   }).join('') : '';
   izgara.innerHTML = MEDYA.filter(function(m){ return !secili || secili === 'Tümü' || m.tur === secili; }).map(function(m){
-    var yt = youtubeKimlik(m.adres), gorsel;
+    var yt = youtubeKimlik(m.adres), gorsel, bas = (/[?&#](?:t|start)=(\d+)/.exec(m.adres || '') || [])[1] || 0;
     if(yt){
-      gorsel = '<button class="medya-gorsel" onclick="medyaOynat(this,\'' + yt + '\')" aria-label="Oynat: ' + yaziKacir(m.baslik) + '">' +
+      gorsel = '<button class="medya-gorsel" onclick="medyaOynat(this,\'' + yt + '\',' + bas + ')" aria-label="Oynat: ' + yaziKacir(m.baslik) + '">' +
         '<img src="https://i.ytimg.com/vi/' + yt + '/hqdefault.jpg" alt="" loading="lazy"><span class="oynat"></span></button>';
     } else {
       gorsel = '<a class="medya-gorsel baglanti" href="' + yaziKacir(m.adres) + '" target="_blank" rel="noopener">' + (m.tur === 'Haber' ? '📰' : m.tur === 'Makale' ? '📖' : '🎬') + '</a>';
@@ -2170,13 +2181,13 @@ function medyaCiz(secili){
       (m.tur ? '<div class="etiket">' + yaziKacir(m.tur) + '</div>' : '') +
       '<b>' + yaziKacir(m.baslik) + '</b>' +
       (m.aciklama ? '<small>' + yaziKacir(m.aciklama) + '</small>' : '') +
-      (yt ? '' : '<a href="' + yaziKacir(m.adres) + '" target="_blank" rel="noopener">' + (m.tur === 'Makale' ? 'Makaleyi okuyun ↗' : 'Haberi okuyun ↗') + '</a>') +
+      (yt ? '' : '<a href="' + yaziKacir(m.adres) + '" target="_blank" rel="noopener">' + (m.tur === 'Makale' ? 'Makaleyi okuyun ↗' : m.tur === 'Haber' ? 'Haberi okuyun ↗' : 'Videoyu izleyin ↗') + '</a>') +
       '</div></div>';
   }).join('');
 }
-function medyaOynat(btn, yt){
+function medyaOynat(btn, yt, bas){
   btn.onclick = null;
-  btn.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt + '?autoplay=1&rel=0" title="Video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+  btn.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + yt + '?autoplay=1&rel=0' + (bas ? '&start=' + bas : '') + '" title="Video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
 }
 medyaCiz();
 
