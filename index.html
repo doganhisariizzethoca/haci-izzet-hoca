@@ -661,6 +661,22 @@ body{
 .dm-not{font-size:13px;text-align:center;color:#5a4630;line-height:1.6;}
 .dm-not a{color:var(--yesil-ac);}
 @media(max-width:700px){.dm-tablo{grid-template-columns:1fr 1fr;}.dort-mevlid{padding:18px 14px 14px;}}
+.yazilar{max-width:900px;margin:0 auto 40px;}
+.yazilar>h3{font-family:'Amiri',serif;font-size:26px;color:var(--yesil);text-align:center;line-height:1.2;}
+.yazilar>.yz-alt{text-align:center;font-size:14px;color:var(--altin-ko);margin:4px 0 18px;}
+.yz-izgara{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.yz-kart{background:var(--krem);border:1px solid var(--parca-ko);border-left:4px solid var(--altin);border-radius:8px;padding:16px 18px 14px;display:flex;flex-direction:column;}
+.yz-kart.onemli{border-left-color:var(--yesil);background:#fffaf0;}
+.yz-tur{font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--altin-ko);}
+.yz-kart h4{font-size:17px;color:var(--yesil);line-height:1.35;margin:3px 0 4px;}
+.yz-kunye{font-size:12.5px;color:#6a5236;line-height:1.5;margin-bottom:10px;}
+.yz-kart ul{list-style:none;margin:0 0 12px;padding:0;flex:1;}
+.yz-kart li{position:relative;padding-left:18px;font-size:14px;line-height:1.55;color:var(--metin);margin-bottom:5px;}
+.yz-kart li::before{content:'✦';position:absolute;left:0;top:0;color:var(--altin);font-size:11px;}
+.yz-kart li b{color:var(--yesil);}
+.yz-kart a.yz-link{align-self:flex-start;font-size:13px;color:var(--yesil);font-weight:600;text-decoration:none;border:1px solid var(--altin);border-radius:20px;padding:5px 14px;}
+.yz-kart a.yz-link:hover{background:var(--altin);color:var(--yesil);}
+@media(max-width:700px){.yz-izgara{grid-template-columns:1fr;}}
 .kulliyat-aciklama{
   max-width:700px;
   margin:0 auto 28px;
@@ -1903,6 +1919,82 @@ body{
     <a href="https://www.tuba.gov.tr/files/yayinlar/bilim-ve-dusun/TUBA-978-625-8352-50-4_ch07.pdf" target="_blank" rel="noopener">M. Fatih Köksal, "Vesîletü'n-Necât'a Yazılan Nazirelere Dair" (TÜBA) ↗</a></div>
   </div>
 
+  <div class="yazilar" id="hakkindaYazilanlar">
+    <h3>Hakkında Yazılanlar</h3>
+    <div class="yz-alt">Akademik çalışmalar ve öne çıkan bulguları</div>
+    <div class="yz-izgara">
+    <div class="yz-kart onemli">
+      <div class="yz-tur">Kitap bölümü · Kültür ve Turizm Bakanlığı</div>
+      <h4>Sıra Dışı Mevlidler</h4>
+      <div class="yz-kunye">Prof. Dr. M. Fatih Köksal · <em>Süleyman Çelebi ve Mevlid Geleneğimiz</em>, T.C. Kültür ve Turizm Bakanlığı Yayınları, 2022</div>
+      <ul>
+        <li><b>Türk edebiyatında en çok mevlid yazan şair:</b> dört mevlidiyle Hacı İzzet Hoca.</li>
+        <li><b>Edebiyatımızın bilinen en kısa iki mevlidi</b> onundur: Ecmelü'n-Ni'am (50 beyit) ve Efdalü'n-Ni'am (70 beyit).</li>
+        <li>Mevlid-i Efdal'i bizzat bestelediği ve Cumhuriyet'in başından beri okunduğu kaydediliyor.</li>
+      </ul>
+      <a class="yz-link" href="https://isamveri.org/pdfdrg/D312920/2022/2022_KOKSAL.pdf" target="_blank" rel="noopener">PDF'i aç ↗</a>
+    </div>
+    <div class="yz-kart onemli">
+      <div class="yz-tur">Sempozyum bildirisi · Sivas Cumhuriyet Üniversitesi</div>
+      <h4>Birden Fazla Mevlid Kaleme Almış Şairlerimiz ve Eserleri</h4>
+      <div class="yz-kunye">Dr. Mustafa Özkat · <em>Türk Kültüründe Mevlit Geleneği Uluslararası Sempozyumu</em>, 2023</div>
+      <ul>
+        <li>Birden fazla mevlid yazan altı şair arasında <b>dört mevlid yazan tek isim.</b></li>
+        <li>Dört mevlidin adları, beyit sayıları ve nüshalarının durumu tek tek veriliyor.</li>
+        <li>Mevlidlerini <b>meclisin vaktine göre</b> farklı uzunluklarda yazdığı, kendi beyitleriyle gösteriliyor.</li>
+        <li>Mevlid-i Efdal'in bir nüshası Ankara Millî Kütüphane'de bulunuyor.</li>
+      </ul>
+      <a class="yz-link" href="https://isamveri.org/pdfdrg/D310107/2023/2023_OZKATM.pdf" target="_blank" rel="noopener">PDF'i aç ↗</a>
+    </div>
+    <div class="yz-kart">
+      <div class="yz-tur">Kitap bölümü · Türkiye Bilimler Akademisi (TÜBA)</div>
+      <h4>Vesîletü'n-Necât'a Yazılan Nazirelere Dair</h4>
+      <div class="yz-kunye">Prof. Dr. M. Fatih Köksal · <em>Vefatının 600. Yılında Süleyman Çelebi ve Mevlid Kültürü</em>, TÜBA</div>
+      <ul>
+        <li>Türk edebiyatındaki mevlid şairleri yüzyıllara göre sıralanıyor.</li>
+        <li>20. yüzyıl listesinde Hoca <b>dört mevlidiyle</b> anılıyor; listede dört mevlidi olan başka şair yok.</li>
+        <li>Mevlidleri, Süleyman Çelebi'nin <em>Vesîletü'n-Necât</em>'ı yolunda yazılmış eserler arasında sayılıyor.</li>
+      </ul>
+      <a class="yz-link" href="https://www.tuba.gov.tr/files/yayinlar/bilim-ve-dusun/TUBA-978-625-8352-50-4_ch07.pdf" target="_blank" rel="noopener">PDF'i aç ↗</a>
+    </div>
+    <div class="yz-kart">
+      <div class="yz-tur">Hakemli makale · İSTEM dergisi</div>
+      <h4>Besteli Mevlid-i Efdal</h4>
+      <div class="yz-kunye">Prof. Dr. Hüseyin Akpınar · <em>İSTEM</em>, Yıl 18, Sayı 35 (2020), s. 169–197</div>
+      <ul>
+        <li>Mevlidi <b>Hoca kendisi besteledi</b>; tamamı <b>Uşşâk makamında.</b></li>
+        <li>Mukaddime ve fasıllar Aksak Semâî (10/8), dua Oynak (9/8) usûlünde.</li>
+        <li>"Bu Muhammed Mustafa" kasidesi Hüseynî makamında.</li>
+        <li>Alan araştırması ve ses kayıtlarıyla derlenip <b>notaya alındı.</b></li>
+      </ul>
+      <a class="yz-link" href="https://dergipark.org.tr/tr/pub/istem/article/759571" target="_blank" rel="noopener">Makaleyi aç ↗</a>
+    </div>
+    <div class="yz-kart">
+      <div class="yz-tur">Sempozyum bildirisi · Sivas Cumhuriyet Üniversitesi</div>
+      <h4>Konya'nın Doğanhisar İlçesinde İcra Edilen Mevlid-i Efdal</h4>
+      <div class="yz-kunye">Prof. Dr. Hüseyin Akpınar · <em>Türk Kültüründe Mevlit Geleneği Uluslararası Sempozyumu</em>, 2023</div>
+      <ul>
+        <li>Doğanhisar'da kandilde, doğum, sünnet, nişan, düğün, asker ve hac uğurlamasında okunuyor.</li>
+        <li>Okunuşu, Hoca'nın talebelerine öğrettiği şekliyle bugüne ulaştı.</li>
+        <li>26 Haziran 2022'de ilk "Mevlid Akşamları" düzenlendi.</li>
+        <li>Ekinde mevlidin notası yer alıyor.</li>
+      </ul>
+      <a class="yz-link" href="https://isamveri.org/pdfdrg/D310107/2023/2023_AKPINARH.pdf" target="_blank" rel="noopener">PDF'i aç ↗</a>
+    </div>
+    <div class="yz-kart">
+      <div class="yz-tur">Dergi yazısı · İlahi Aşkın Sesi</div>
+      <h4>Muhammedî Aşkın Tezâhürü: Mevlid-i Efdal</h4>
+      <div class="yz-kunye">Öğr. Gör. Mustafa Said Dilek · <em>İlahi Aşkın Sesi Dergisi</em>, Sayı 2, 7 Aralık 2022</div>
+      <ul>
+        <li>Mevlid-i Efdal, Hoca'nın dört mevlidinin üçüncüsü; 70 beyit.</li>
+        <li>Akpınar'ın altı yıllık derleme çalışması ve 2015 albümü anlatılıyor.</li>
+        <li>Hoca mevlidi el yazısıyla çoğaltıp öğrencilerine dağıtmış.</li>
+      </ul>
+      <a class="yz-link" href="https://www.dergi.ilahiaskinsesi.com/muhammedi-askin-tezahurumevlid-i-efdal/" target="_blank" rel="noopener">Yazıyı oku ↗</a>
+    </div>
+    </div>
+  </div>
+
   <p class="kulliyat-aciklama">
     Listeden bir eser seçin, sayfalarını yanda görüntüleyin. Her eserin altındaki bağlantılarla dosyaları indirebilirsiniz.
   </p>
@@ -2020,7 +2112,7 @@ body{
     <h2 class="bolum-baslik">Medya</h2>
     <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
   </div>
-  <p class="mevlid-giris">Hacı İzzet Hoca hakkında hazırlanan belgeseller, söyleşiler, haberler ve mevlid okumaları.</p>
+  <p class="mevlid-giris">Hacı İzzet Hoca hakkında hazırlanan belgeseller, söyleşiler, haberler ve mevlid okumaları. Akademik makaleler için <a href="#hakkindaYazilanlar" style="color:var(--yesil-ac)">Hakkında Yazılanlar ↓</a></p>
   <div class="medya-suzgec" id="medyaSuzgec"></div>
   <div class="medya-izgara" id="medyaIzgara"></div>
 </section>
@@ -2270,19 +2362,7 @@ var MEDYA = [
   { baslik: 'Muhammed İzzeddin Doğanhisari anıldı', adres: 'https://www.memleket.com.tr/muhammed-izzeddin-doganhisari-anildi-453426h.htm', tur: 'Haber',
     aciklama: 'Aynı anma programından: İl Müftüsü Prof. Dr. Ali Akpınar, Orhan Gündüz ve Hamit Turanalp konuştu · Memleket · 19 Ağustos 2014' },
 
-  // Makaleler
-  { baslik: "Sıra Dışı Mevlidler", adres: 'https://isamveri.org/pdfdrg/D312920/2022/2022_KOKSAL.pdf', tur: 'Makale',
-    aciklama: "Prof. Dr. M. Fatih Köksal · \"En çok mevlid yazan şair\" ve \"en kısa mevlidler\" başlıklarında Hacı İzzet Hoca · Süleyman Çelebi ve Mevlid Geleneğimiz, Kültür ve Turizm Bakanlığı · 2022 · PDF" },
-  { baslik: "Vesîletü'n-Necât'a Yazılan Nazirelere Dair", adres: 'https://www.tuba.gov.tr/files/yayinlar/bilim-ve-dusun/TUBA-978-625-8352-50-4_ch07.pdf', tur: 'Makale',
-    aciklama: "Prof. Dr. M. Fatih Köksal · Türk edebiyatındaki mevlid şairlerinin listesinde Hoca, dört mevlidiyle tek isim · Türkiye Bilimler Akademisi (TÜBA), Süleyman Çelebi ve Mevlid Kültürü · PDF" },
-  { baslik: "Birden Fazla Mevlid Kaleme Almış Şairlerimiz ve Eserleri", adres: 'https://isamveri.org/pdfdrg/D310107/2023/2023_OZKATM.pdf', tur: 'Makale',
-    aciklama: "Dr. Mustafa Özkat · Hoca'nın dört mevlidi ve Türk edebiyatındaki yeri · Türk Kültüründe Mevlit Geleneği Sempozyumu, Sivas Cumhuriyet Üniversitesi · 2023 · PDF" },
-  { baslik: "Konya'nın Doğanhisar İlçesinde İcra Edilen Mevlid-i Efdal", adres: 'https://isamveri.org/pdfdrg/D310107/2023/2023_AKPINARH.pdf', tur: 'Makale',
-    aciklama: "Prof. Dr. Hüseyin Akpınar · Mevlidin okunuş geleneği ve notası · Türk Kültüründe Mevlit Geleneği Sempozyumu, Sivas Cumhuriyet Üniversitesi · 2023 · PDF" },
-  { baslik: 'Besteli Mevlid-i Efdal', adres: 'https://dergipark.org.tr/tr/pub/istem/article/759571', tur: 'Makale',
-    aciklama: 'Prof. Dr. Hüseyin Akpınar · İSTEM dergisi (DergiPark) · 30 Haziran 2020' },
-  { baslik: 'Muhammedî Aşkın Tezâhürü: Mevlid-i Efdal', adres: 'https://www.dergi.ilahiaskinsesi.com/muhammedi-askin-tezahurumevlid-i-efdal/', tur: 'Makale',
-    aciklama: 'Öğr. Gör. Mustafa Said Dilek · İlahi Aşkın Sesi Dergisi, Sayı 2 · 7 Aralık 2022' },
+  // Akademik makaleler Külliyatı bölümündeki "Hakkında Yazılanlar" kartlarındadır.
   // { baslik: 'Video başlığı', adres: 'https://www.youtube.com/watch?v=XXXXXXXXXXX', tur: 'Belgesel', aciklama: 'Kısa açıklama · kanal adı · yıl' },
 ];
 
