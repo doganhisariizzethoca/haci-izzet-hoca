@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hacı İzzet Hoca — Doğanhisarlı Hacı İzzet Efendi</title>
+<meta name="description" content="Muhammed İzzeddin Doğanhisârî (1869–1939): Türk edebiyatında dört mevlid yazdığı bilinen tek şair, El-Ezher icazetli muhaddis ve bestekâr. Besteli Doğanhisar Mevlidi'ni (Mevlid-i Efdal) dinleyin, okuyun.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
 <style>
@@ -200,6 +201,19 @@ body{
   border-bottom:1px solid rgba(201,162,74,0.35);
   padding:7px 24px;
   margin-bottom:22px;
+}
+
+.hero-ozellik{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:820px;margin:4px auto 26px;}
+.hero-ozellik div{background:rgba(0,0,0,0.18);border:1px solid rgba(201,162,74,0.4);border-radius:10px;padding:14px 10px 12px;}
+.hero-ozellik b{display:block;font-family:'Amiri',serif;font-size:30px;line-height:1.1;color:var(--altin-ac);}
+.hero-ozellik span{display:block;font-size:13.5px;font-weight:600;color:var(--parca);margin-top:4px;line-height:1.35;}
+.hero-ozellik small{display:block;font-size:11.5px;color:rgba(232,217,181,0.78);margin-top:4px;line-height:1.4;}
+.hero-ozellik div.tek{border-color:var(--altin);background:rgba(201,162,74,0.16);}
+@media(max-width:700px){
+  .hero-ozellik{grid-template-columns:1fr 1fr;gap:8px;}
+  .hero-ozellik b{font-size:24px;}
+  .hero-ozellik span{font-size:12.5px;}
+  .hero-ozellik small{font-size:11px;}
 }
 
 .hero-unvanlar{
@@ -634,6 +648,19 @@ body{
 }
 
 /* ── KÜLLİYATI ── */
+.dort-mevlid{max-width:760px;margin:0 auto 34px;background:var(--parca);border:1px solid var(--parca-ko);border-top:4px solid var(--altin);border-radius:10px;padding:22px 24px 18px;}
+.dort-mevlid h3{font-family:'Amiri',serif;font-size:26px;color:var(--yesil);text-align:center;line-height:1.2;}
+.dort-mevlid .dm-alt{text-align:center;font-size:14px;color:var(--altin-ko);margin:4px 0 16px;}
+.dm-tablo{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.dm-tablo div{background:var(--krem);border:1px solid var(--parca-ko);border-radius:8px;padding:12px 8px;text-align:center;}
+.dm-tablo div.efdal{border:2px solid var(--altin);background:#fff8e6;}
+.dm-tablo b{display:block;font-size:15px;color:var(--yesil);}
+.dm-tablo em{display:block;font-style:normal;font-family:'Amiri',serif;font-size:24px;color:var(--altin-ko);line-height:1.2;}
+.dm-tablo small{display:block;font-size:12px;color:#5a4630;line-height:1.4;}
+.dm-beyit{font-family:'Amiri',serif;font-style:italic;font-size:19px;text-align:center;color:var(--yesil);margin:16px 0 6px;line-height:1.6;}
+.dm-not{font-size:13px;text-align:center;color:#5a4630;line-height:1.6;}
+.dm-not a{color:var(--yesil-ac);}
+@media(max-width:700px){.dm-tablo{grid-template-columns:1fr 1fr;}.dort-mevlid{padding:18px 14px 14px;}}
 .kulliyat-aciklama{
   max-width:700px;
   margin:0 auto 28px;
@@ -1143,6 +1170,7 @@ body{
 @media(max-width:620px){
   .bolum{padding:56px 16px 44px;}
   .bilgi-kutu{grid-template-columns:1fr 1fr;}
+  .bilgi-kart.genis-mobil{grid-column:span 2;}
   .hero{padding:90px 16px 56px;}
   .hero-tam-ad{font-size:15px;letter-spacing:0.3px;}
   .zaman-cetveli::before{left:60px;}
@@ -1482,6 +1510,12 @@ body{
     yasaklandığı yıllarda yazıp bestelediği mevlid ve kasidelerle halka ulaştı.
     Besteli mevlidi <strong>Doğanhisar Mevlidi</strong> (Mevlid-i Efdal), yaklaşık bir asırdır Doğanhisar'da okunmaktadır.
   </p>
+  <div class="hero-ozellik">
+    <div class="tek"><b>4 Mevlid</b><span>Türk edebiyatında bir ilk</span><small>Dört mevlid yazdığı bilinen tek şair</small></div>
+    <div><b>40+</b><span>Kaside</span><small>Türkçe ve Arapça; çoğunu kendisi besteledi</small></div>
+    <div><b>El-Ezher</b><span>İcazet, 1913</span><small>Şam ve Kahire'de 16 yıl ilim</small></div>
+    <div><b>~100 Yıl</b><span>Okunan bir beste</span><small>Mevlidi kendi bestesiyle bugün de okunuyor</small></div>
+  </div>
   <div class="hero-butonlar">
     <a href="#mevlid" class="buton-ana" onclick="sekmeAc('dinle')">▶ Doğanhisar Mevlidi'ni Dinle</a>
     <a href="#mevlid" class="buton-ikincil" onclick="sekmeAc('oku')">📖 Doğanhisar Mevlidi'ni Oku</a>
@@ -1508,6 +1542,12 @@ body{
   <p class="mevlid-giris">
     <strong>Doğanhisar Mevlidi</strong> (Mevlid-i Efdal), Muhammed İzzeddin Doğanhisarî'nin yazıp bestelediği Türkçe mevlid manzumesidir.
     Hocanın talebelerine okuyup öğrettiği şekliyle günümüze ulaşmış; Doğanhisar'da yaklaşık bir asırdır okunmaktadır.
+  </p>
+  <p class="mevlid-giris" style="font-size:15px;margin-top:-14px">
+    Hacı İzzet Hoca, Türk edebiyatında <strong>dört mevlid</strong> kaleme aldığı bilinen <strong>tek şairdir</strong>.
+    Mevlidlerini meclisin vaktine göre okunsun diye farklı uzunluklarda yazmıştır; Doğanhisar Mevlidi bunların üçüncüsü olan
+    <em>Efdalü'n-Ni'am</em>'dır. Kendi sözüyle: <em>"Orta hâlde oku Efdal."</em>
+    <a href="#dortMevlid" style="color:var(--yesil-ac);white-space:nowrap">Dört mevlidi ↓</a>
   </p>
 
   <a class="uygulama-serit" href="mevlid/">
@@ -1638,6 +1678,18 @@ body{
     <div class="bilgi-kart">
       <div class="bilgi-etiket">Medfeni</div>
       <div class="bilgi-deger">Üçler Mezarlığı, Konya</div>
+    </div>
+    <div class="bilgi-kart">
+      <div class="bilgi-etiket">Eserleri</div>
+      <div class="bilgi-deger">4 mevlid · 40+ kaside</div>
+    </div>
+    <div class="bilgi-kart">
+      <div class="bilgi-etiket">Hac</div>
+      <div class="bilgi-deger">Sekiz kez hacca gitti</div>
+    </div>
+    <div class="bilgi-kart genis-mobil">
+      <div class="bilgi-etiket">Edebiyattaki Yeri</div>
+      <div class="bilgi-deger">Dört mevlid yazan tek şair</div>
     </div>
   </div>
 
@@ -1833,6 +1885,21 @@ body{
     <div class="bolum-sut">Eserler ve Belgeler</div>
     <h2 class="bolum-baslik">Külliyatı</h2>
     <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
+  </div>
+
+  <div class="dort-mevlid" id="dortMevlid">
+    <h3>Dört Mevlid</h3>
+    <div class="dm-alt">Türk edebiyatında dört mevlid kaleme aldığı bilinen tek şair</div>
+    <div class="dm-tablo">
+      <div><b>A'zamü'n-Ni'am</b><em>172 beyit</em><small>En uzunu · 1919–20<br>Nüshası mevcut</small></div>
+      <div><b>Ekmelü'n-Ni'am</b><em>140 beyit</em><small>Orta uzunlukta<br>Nüshası bulunamadı</small></div>
+      <div class="efdal"><b>Efdalü'n-Ni'am</b><em>78 beyit</em><small>Doğanhisar Mevlidi<br>17 Kasım 1929 · besteli</small></div>
+      <div><b>Ecmelü'n-Ni'am</b><em>50 beyit</em><small>En kısası<br>Nüshası bulunamadı</small></div>
+    </div>
+    <div class="dm-beyit">"Bul vakit A'zam yâ Ekmel · Orta hâlde oku Efdal · Vakt-i zıykta oku Ecmel"</div>
+    <div class="dm-not">Vakit bolsa uzun, darsa kısa olanı okunsun diye yazdı. Bunlardan başka Mi'râciye, iki mevlidiyye ve kırkı aşkın kaside kaleme aldı.<br>
+    Kaynaklar: <a href="https://isamveri.org/pdfdrg/D310107/2023/2023_OZKATM.pdf" target="_blank" rel="noopener">Mustafa Özkat, "Birden Fazla Mevlid Kaleme Almış Şairlerimiz ve Eserleri" (2023) ↗</a> ·
+    <a href="https://www.tuba.gov.tr/files/yayinlar/bilim-ve-dusun/TUBA-978-625-8352-50-4_ch07.pdf" target="_blank" rel="noopener">M. Fatih Köksal, "Vesîletü'n-Necât'a Yazılan Nazirelere Dair" (TÜBA) ↗</a></div>
   </div>
 
   <p class="kulliyat-aciklama">
@@ -2203,6 +2270,12 @@ var MEDYA = [
     aciklama: 'Aynı anma programından: İl Müftüsü Prof. Dr. Ali Akpınar, Orhan Gündüz ve Hamit Turanalp konuştu · Memleket · 19 Ağustos 2014' },
 
   // Makaleler
+  { baslik: "Vesîletü'n-Necât'a Yazılan Nazirelere Dair", adres: 'https://www.tuba.gov.tr/files/yayinlar/bilim-ve-dusun/TUBA-978-625-8352-50-4_ch07.pdf', tur: 'Makale',
+    aciklama: "Prof. Dr. M. Fatih Köksal · Türk edebiyatındaki mevlid şairlerinin listesinde Hoca, dört mevlidiyle tek isim · Türkiye Bilimler Akademisi (TÜBA), Süleyman Çelebi ve Mevlid Kültürü · PDF" },
+  { baslik: "Birden Fazla Mevlid Kaleme Almış Şairlerimiz ve Eserleri", adres: 'https://isamveri.org/pdfdrg/D310107/2023/2023_OZKATM.pdf', tur: 'Makale',
+    aciklama: "Dr. Mustafa Özkat · Hoca'nın dört mevlidi ve Türk edebiyatındaki yeri · Türk Kültüründe Mevlit Geleneği Sempozyumu, Sivas Cumhuriyet Üniversitesi · 2023 · PDF" },
+  { baslik: "Konya'nın Doğanhisar İlçesinde İcra Edilen Mevlid-i Efdal", adres: 'https://isamveri.org/pdfdrg/D310107/2023/2023_AKPINARH.pdf', tur: 'Makale',
+    aciklama: "Prof. Dr. Hüseyin Akpınar · Mevlidin okunuş geleneği ve notası · Türk Kültüründe Mevlit Geleneği Sempozyumu, Sivas Cumhuriyet Üniversitesi · 2023 · PDF" },
   { baslik: 'Besteli Mevlid-i Efdal', adres: 'https://dergipark.org.tr/tr/pub/istem/article/759571', tur: 'Makale',
     aciklama: 'Prof. Dr. Hüseyin Akpınar · İSTEM dergisi (DergiPark) · 30 Haziran 2020' },
   { baslik: 'Muhammedî Aşkın Tezâhürü: Mevlid-i Efdal', adres: 'https://www.dergi.ilahiaskinsesi.com/muhammedi-askin-tezahurumevlid-i-efdal/', tur: 'Makale',
