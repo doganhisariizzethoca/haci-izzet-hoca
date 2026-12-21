@@ -1266,6 +1266,32 @@ body{
 }
 .hero-alt-link:hover{color:var(--altin-ac);}
 
+/* Yarışma 2027 */
+.yr-slogan{text-align:center;font-family:'Amiri',serif;font-size:27px;line-height:1.35;color:var(--yesil);margin:0 auto 24px;}
+.yr-takvim{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 auto 26px;}
+.yr-takvim div{background:var(--parca);border:1px solid var(--altin);border-radius:12px;padding:16px 10px;text-align:center;}
+.yr-takvim small,.yr-takvim span{display:block;font-size:15px;color:#5a4020;}
+.yr-takvim b{display:block;font-size:21px;color:var(--yesil);margin:4px 0;}
+.yr-takvim .tek{background:var(--yesil);}
+.yr-takvim .tek b{color:#fff;}.yr-takvim .tek small,.yr-takvim .tek span{color:var(--altin-ac);}
+.yr-ust{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:start;margin-bottom:20px;}
+.yr-ust img{width:100%;display:block;border-radius:12px;border:2px solid var(--altin-ko);cursor:pointer;}
+.yr-iki{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.yr-program{display:flex;align-items:center;gap:18px;background:var(--yesil);border:2px solid var(--altin);border-radius:14px;padding:18px 22px;margin-bottom:20px;text-decoration:none;color:#fff;}
+.yr-program img{border-radius:16px;border:1px solid var(--altin);flex-shrink:0;}
+.yr-program span{flex:1;}
+.yr-program b{display:block;font-size:21px;color:var(--altin-ac);margin-bottom:4px;}
+.yr-program small{display:block;font-size:16px;line-height:1.5;}
+.yr-program em{font-style:normal;font-weight:700;font-size:16px;background:var(--altin);color:var(--koyu);border-radius:30px;padding:11px 20px;white-space:nowrap;}
+.yr-kutu{background:#fff;border:1px solid var(--parca-ko);border-radius:12px;padding:18px 22px;font-size:16px;line-height:1.65;}
+.yr-ust .yr-kutu + .yr-kutu{margin-top:16px;}
+.yr-kutu h3{font-size:20px;color:var(--yesil);margin-bottom:8px;}
+.yr-kutu ul,.yr-kutu ol{padding-left:22px;margin:6px 0;}
+.yr-kutu li{margin-bottom:5px;}
+.yr-kutu a{color:var(--yesil);font-weight:600;overflow-wrap:anywhere;}
+.yr-uyari{background:var(--parca);border-left:4px solid var(--altin);border-radius:8px;padding:14px 18px;margin:20px 0 26px;font-size:16px;line-height:1.6;}
+@media(max-width:700px){.yr-takvim,.yr-ust,.yr-iki{grid-template-columns:1fr;}.yr-slogan{font-size:23px;}.yr-program{flex-wrap:wrap;gap:14px;padding:16px;}.yr-program img{width:64px;height:64px;}.yr-program span{flex:1 1 200px;}.yr-program em{width:100%;text-align:center;}}
+
 /* Doğanhisar Mevlidi bölümü */
 .mevlid-giris{
   max-width:720px;
@@ -2119,49 +2145,97 @@ body{
 <!-- YARIŞMA -->
 <section class="bolum" id="yarisma">
   <div class="bolum-ust">
-    <div class="bolum-sut">Mevlid Okuma Yarışması</div>
-    <h2 class="bolum-baslik">Yarışma</h2>
+    <div class="bolum-sut">Yarışma 2027</div>
+    <h2 class="bolum-baslik">Doğanhisar Mevlidi Güzel Okuma Yarışması</h2>
     <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
   </div>
 
-  <!-- Afiş -->
- <div style="max-width:500px;margin:0 auto 36px;border-radius:10px;overflow:hidden;box-shadow:0 6px 30px rgba(28,20,16,0.18);border:2px solid var(--altin-ko);">
-    
-    <img src="https://lh3.googleusercontent.com/d/1bHPQHnZy1S0EJhfovgJWxX7g52LV878x" 
-         alt="Hacı İzzet Hoca Afiş" 
-         style="width:100%; display:block; cursor:pointer;"
-         onclick="resimAc(this.src)">
+  <p class="yr-slogan">Gönlümüzün Sesi, Her Yaştan Sesle Yankılansın!</p>
 
-</div>
-
-<div style="max-width:500px; margin:0 auto 36px; border-radius:10px; overflow:hidden; box-shadow:0 6px 30px rgba(28,20,16,0.18); border:2px solid var(--altin-ko);">
-    <img src="https://lh3.googleusercontent.com/d/1EqNUduHK_SBRNq-qxnNiLxbPcOTnWRYs" 
-         alt="Yarışma Rehberi" 
-         style="width:100%; display:block; cursor:pointer;"
-         onclick="resimAc(this.src)">
+  <div class="yr-takvim">
+    <div><small>Mevlid eğitimi</small><b>26–30 Temmuz 2027</b><span>Prof. Dr. Hüseyin Akpınar</span></div>
+    <div><small>Son başvuru</small><b>30 Temmuz 2027</b><span>Cuma</span></div>
+    <div class="tek"><small>Sonuçlar, ödül töreni ve mevlid</small><b>31 Temmuz 2027</b><span>Cumartesi (planlanan)</span></div>
   </div>
+
+  <div class="yr-ust">
+    <img src="yarisma/yarisma-afis-2027.jpg" alt="Doğanhisar Mevlidi Güzel Okuma Yarışması 2027 afişi" loading="lazy" onclick="resimAc(this.src)">
+    <div>
+      <div class="yr-kutu">
+        <h3>Kimler katılabilir?</h3>
+        <p><strong>Her yaştan erkekler.</strong> Yaş sınırı yoktur. Şu üç şarttan biri yeterlidir:</p>
+        <ul>
+          <li>Doğanhisar merkez veya mahallelerinde ikamet etmek</li>
+          <li>İkametgâhı Doğanhisar'da olup dışarıda yaşamak</li>
+          <li>Aile büyüklerinden birinin Doğanhisar doğumlu olması</li>
+        </ul>
+      </div>
+      <div class="yr-kutu">
+        <h3>Ödüller</h3>
+        <ul>
+          <li><strong>Birinci:</strong> Cumhuriyet Altını</li>
+          <li><strong>İkinci:</strong> Yarım Altın</li>
+          <li><strong>Üçüncü:</strong> Çeyrek Altın</li>
+          <li>Katılımcılara sürpriz hediyeler</li>
+        </ul>
+      </div>
+      <div class="yr-kutu">
+        <h3>Mevlid eğitimi</h3>
+        <p>İsteyenler, programdan önceki hafta Prof. Dr. Hüseyin Akpınar'ın vereceği eğitime (26–30 Temmuz) katılabilir.</p>
+      </div>
+    </div>
+  </div>
+
+  <a class="yr-program" href="yarisma/program/">
+    <img src="yarisma/program/ikon-192.png" alt="" width="84" height="84" loading="lazy">
+    <span><b>Yarışma Çalışma Programı</b><small>Okunacak bölümleri sözleriyle dinleyin, istediğiniz bölümü tekrar edin. Telefona kaydedince internetsiz de çalışır.</small></span>
+    <em>Programı aç</em>
+  </a>
+
+  <div class="yr-iki">
+    <div class="yr-kutu">
+      <h3>Nasıl katılınır?</h3>
+      <ol>
+        <li><a href="#mevlid">Örnek videoyu</a> izleyin, <a href="yarisma/program/">çalışma programıyla</a> bölümlere çalışın.</li>
+        <li>Okuyuşunuzu görüntülü kaydedin. Ses doğal olmalı; efekt ve montaj yarışma dışı bırakır.</li>
+        <li><a href="yarisma/Basvuru-Formu-2027.pdf" target="_blank" rel="noopener">Başvuru formunu</a> doldurun. 18 yaşından küçüklerin formunu velisi de imzalar.</li>
+        <li>Formu ve videoyu <a href="mailto:doganhisariizzethoca@gmail.com">doganhisariizzethoca@gmail.com</a> adresine gönderin. Herkes bir kez başvurabilir.</li>
+      </ol>
+    </div>
+    <div class="yr-kutu">
+      <h3>Okunacak bölümler</h3>
+      <ol>
+        <li>Mukaddime: 6 beyit, ardından salavat</li>
+        <li>Birinci Fasıl: 6 beyit</li>
+        <li>İkinci Fasıl: 6 beyit</li>
+        <li>Hârikâtiyye Kasidesi: 2 kıta</li>
+        <li>Mevlidin sonundaki dua</li>
+      </ol>
+      <p><strong>Puanlama:</strong> Diksiyon ve telaffuz 30, ses ve nefes 25, mevlid üslubuna uygunluk 25, ahenk ve duygu 20.</p>
+    </div>
+  </div>
+  <p class="yr-uyari">Dereceye girenler ödül töreninde bulunup mevlid icrasına katılmak zorundadır; katılmayan ödülden feragat etmiş sayılır.</p>
 
   <div class="indirme-izgara">
-    <a class="indirme-kart" href="https://docs.google.com/document/d/1nasgT11cV86gewZ5cjMg40HhSrnlhGlI/edit?usp=sharing" target="_blank" rel="noopener">
-      <span class="ik">📋</span><span><b>Yarışma Şartnamesi</b><small>Word belgesi (Google Dokümanlar)</small></span>
+    <a class="indirme-kart" href="yarisma/Yarisma-Sartnamesi-2027.pdf" target="_blank" rel="noopener">
+      <span class="ik">📋</span><span><b>Yarışma Şartnamesi 2027</b><small>Bütün kurallar, PDF</small></span>
     </a>
-    <a class="indirme-kart" href="https://docs.google.com/document/d/13pAoRBlBKDGndXWM-B1p78lK7H3MYLo4/edit?usp=sharing" target="_blank" rel="noopener">
-      <span class="ik">📝</span><span><b>Başvuru Formu</b><small>Word belgesi (Google Dokümanlar)</small></span>
+    <a class="indirme-kart" href="yarisma/Basvuru-Formu-2027.docx" download>
+      <span class="ik">📝</span><span><b>Başvuru Formu 2027 (Word)</b><small>Bilgisayarda doldurmak için</small></span>
     </a>
-    <a class="indirme-kart" href="https://drive.google.com/file/d/17p1up2trIZs9z-CL81MUrZ4wcZkB2i_K/view?usp=sharing" target="_blank" rel="noopener">
-      <span class="ik">📄</span><span><b>Yarışmadaki okumalar</b><small>PDF</small></span>
+    <a class="indirme-kart" href="yarisma/Basvuru-Formu-2027.pdf" target="_blank" rel="noopener">
+      <span class="ik">🖨️</span><span><b>Başvuru Formu 2027 (PDF)</b><small>Yazdırıp elle doldurmak için</small></span>
     </a>
-    <a class="indirme-kart" href="https://drive.google.com/file/d/1RSocOkxDMZKdEdSKwi1fkJBK98EcAlrm/view?usp=sharing" target="_blank" rel="noopener">
-      <span class="ik">🎵</span><span><b>Çalışma programı (HTML)</b><small>İndirip tarayıcıda açın; internet gerekmez.</small></span>
+    <a class="indirme-kart" href="yarisma/Yarisma-Okuma-Metinleri.pdf" target="_blank" rel="noopener">
+      <span class="ik">📄</span><span><b>Okuma Metinleri</b><small>Okunacak bölümlerin sözleri, PDF</small></span>
     </a>
-    <a class="indirme-kart" href="https://drive.google.com/file/d/1IOYidyGtAIm-saeroai21pPsTg77Zkz-/view?usp=sharing" target="_blank" rel="noopener">
-      <span class="ik">📦</span><span><b>Çalışma programı (ZIP)</b><small>Aynı programın sıkıştırılmış hâli.</small></span>
+    <a class="indirme-kart" href="yarisma/yarisma-rehber-2027.jpg" target="_blank" rel="noopener">
+      <span class="ik">🧭</span><span><b>Katılım Rehberi</b><small>4 adımda başvuru, paylaşmak için görsel</small></span>
     </a>
-    <a class="indirme-kart" href="https://drive.google.com/file/d/1xXgAdUmxAwPy5Rf1n17JA6OyRqGuKRfR/view?usp=sharing" target="_blank" rel="noopener">
-      <span class="ik">📱</span><span><b>Çalışma programı (Android APK)</b><small>Android telefona kurulur.</small></span>
+    <a class="indirme-kart" href="yarisma/yarisma-afis-2027-baski.jpg" target="_blank" rel="noopener">
+      <span class="ik">🖼️</span><span><b>Yarışma Afişi</b><small>A4 baskıya uygun büyük boy</small></span>
     </a>
   </div>
-  <p class="kutu-not">Drive'da dosyayı açın → sağ üstteki <strong>⋮</strong> menüsünden <strong>İndir</strong>'e basın.</p>
 </section>
 
 <!-- ALT BİLGİ -->

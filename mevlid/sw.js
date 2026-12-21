@@ -2,7 +2,7 @@
    Sayfa dosyaları ilk açılışta saklanır. Ses dosyaları yalnızca kullanıcı
    "telefona kaydet" dediğinde saklanır (mevlid-ses-v1); burada onlar
    kısmi istek (Range) desteğiyle sunulur, çünkü telefonlar sesi parça parça ister. */
-var SURUM = 'mevlid-sayfa-v3';
+var SURUM = 'mevlid-sayfa-v4';
 var SES_ONBELLEK = 'mevlid-ses-v1';
 var SAYFA = ['./', 'index.html', 'veri.js', 'manifest.webmanifest', 'ikon-192.png', 'ikon-512.png'];
 
@@ -12,7 +12,7 @@ self.addEventListener('install', function (e) {
 
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (adlar) {
-    return Promise.all(adlar.filter(function (a) { return a !== SURUM && a !== SES_ONBELLEK; }).map(function (a) { return caches.delete(a); }));
+    return Promise.all(adlar.filter(function (a) { return a.indexOf('mevlid-') === 0 && a !== SURUM && a !== SES_ONBELLEK; }).map(function (a) { return caches.delete(a); }));
   }).then(function () { return self.clients.claim(); }));
 });
 

@@ -1,0 +1,25 @@
+{
+  "name": "Doğanhisar Mevlidi Yarışma Programı",
+  "short_name": "Yarışma",
+  "description": "Yarışmada okunacak bölümler, sözleriyle. İnternetsiz de çalışır.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F7F0DE",
+  "theme_color": "#1B4A35",
+  "icons": [
+    {
+      "src": "ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

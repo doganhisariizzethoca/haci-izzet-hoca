@@ -45,14 +45,14 @@ window.KITAPLAR = [
      },
      {
       "t": 89.1,
-      "s": "Birliğine dâl nizâmü'l-kâinât"
+      "s": "Birliğine dâl nizâmu'l-kâinât"
      },
      {
       "ayrac": 1
      },
      {
       "t": 104.9,
-      "s": "Şu nukûş hasnâ ve ef'âl mütkane"
+      "s": "Şu nukûş hesnâ ve ef'âl mutkane"
      },
      {
       "t": 119.2,
@@ -107,7 +107,7 @@ window.KITAPLAR = [
      },
      {
       "t": 254.9,
-      "s": "Çok ve efdal ümmeti, çok âlimi"
+      "s": "Çok ve efdal ümmeti çok âlimi"
      },
      {
       "t": 268.7,
@@ -118,11 +118,11 @@ window.KITAPLAR = [
      },
      {
       "t": 284.4,
-      "s": "Zâhiri ecmel, fezâil mecmâ'ı"
+      "s": "Zâhiri ecmel, fezâil mecmâı"
      },
      {
       "t": 298.1,
-      "s": "Bâtını ekmel, kemâlât menba'ı"
+      "s": "Bâtını ekmel, kemâlât menbaı"
      },
      {
       "ayrac": 1
@@ -133,7 +133,7 @@ window.KITAPLAR = [
      },
      {
       "t": 327.5,
-      "s": "Çok sever Allah, Muhammed'de onu"
+      "s": "Çok sever Allah, Muhammed de onu"
      },
      {
       "ayrac": 1
@@ -150,12 +150,23 @@ window.KITAPLAR = [
       "ayrac": 1
      },
      {
+      "t": 372.9,
+      "s": "Kim severse mevlidi mü'min tamam"
+     },
+     {
+      "t": 386.9,
+      "s": "Sevmeyen mevlid münâfık vesselâm"
+     },
+     {
+      "ayrac": 1
+     },
+     {
       "t": 403.0,
       "s": "İster isen bulasın âlî makâm"
      },
      {
       "t": 417.0,
-      "s": "Aşk ile de es-salâtü ve's-selâm"
+      "s": "Aşk ile de essalâtu ve's-selâm"
      }
     ]
    },
@@ -167,15 +178,15 @@ window.KITAPLAR = [
     "satirlar": [
      {
       "t": 435.2,
-      "s": "Allâhümme salli ale'l-Mustafa"
+      "s": "Allâhumme salli ale'l-Mustafa"
      },
      {
       "t": 456.8,
-      "s": "Bedî'i'l-cemâli ve bahri'l-vefâ"
+      "s": "Bedîi'l-cemâli ve bahri'l-vefâ"
      },
      {
       "t": 478.7,
-      "s": "Ve salli aleyhi kemâ yenbeğî"
+      "s": "Ve salli aleyhi kemâ yenbeği"
      },
      {
       "t": 489.4,
@@ -224,11 +235,11 @@ window.KITAPLAR = [
      },
      {
       "t": 590.0,
-      "s": "Âl-i İmrân'da o mîsâk âyesi"
+      "s": "Âl-i İmrân'da o mîsâk âyesî"
      },
      {
       "t": 603.9,
-      "s": "Dâlle hem sağda mübeşşir âyesi"
+      "s": "Dâlle hem Saf'ta mübeşşir âyesî"
      },
      {
       "ayrac": 1
@@ -250,14 +261,14 @@ window.KITAPLAR = [
      },
      {
       "t": 663.1,
-      "s": "Geldi Havva'ya ve Şit, Nûh zahrine"
+      "s": "Geldi Havva'ya ve Şît, Nûh zahrine"
      },
      {
       "ayrac": 1
      },
      {
       "t": 679.8,
-      "s": "Geldi İbrâhîm'e, İsmâîl'e nûr"
+      "s": "Geldi İbrâhîm'e, İsmâil'e nûr"
      },
      {
       "t": 694.0,
@@ -323,7 +334,7 @@ window.KITAPLAR = [
      },
      {
       "t": 860.2,
-      "s": "Cümle zi rûh iftihârlar ettiler"
+      "s": "Cümle zî rûh iftihârlar ettiler"
      },
      {
       "t": 874.3,
@@ -360,7 +371,7 @@ window.KITAPLAR = [
      },
      {
       "t": 964.8,
-      "s": "Aşk ile de essalâtü ve's-selâm"
+      "s": "Aşk ile de essalâtu ve's-selâm"
      }
     ]
    },
@@ -372,15 +383,15 @@ window.KITAPLAR = [
     "satirlar": [
      {
       "t": 980.6,
-      "s": "Allâhümme salli ale'l-Mustafa"
+      "s": "Allâhumme salli ale'l-Mustafa"
      },
      {
       "t": 991.4,
-      "s": "Bedî'i'l-cemâli ve bahri'l-vefâ"
+      "s": "Bedîi'l-cemâli ve bahri'l-vefâ"
      },
      {
       "t": 1002.2,
-      "s": "Ve salli aleyhi kemâ yenbeğî"
+      "s": "Ve salli aleyhi kemâ yenbeği"
      },
      {
       "t": 1024.1,
@@ -396,7 +407,7 @@ window.KITAPLAR = [
     "satirlar": [
      {
       "t": 1047.6,
-      "s": "Fil senesinde Muhammed Mekke'de"
+      "s": "Fîl senesinde Muhammed Mekke'de"
      },
      {
       "t": 1061.5,
@@ -407,7 +418,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1077.4,
-      "s": "O Rabî' evvel ayında doğması"
+      "s": "O Rabi' evvel ayında doğması"
      },
      {
       "t": 1091.2,
@@ -583,15 +594,15 @@ window.KITAPLAR = [
      },
      {
       "t": 1521.6,
-      "s": "Esselâtü vesselâmü aleyke yâ Rasûlallâh"
+      "s": "Essalâtü ve's-selâmu aleyke yâ Rasûlallah"
      },
      {
       "t": 1531.3,
-      "s": "Esselâtü vesselâmü aleyke yâ Habîballâh"
+      "s": "Essalâtü ve's-selâmu aleyke yâ Habîballah"
      },
      {
       "t": 1541.7,
-      "s": "Esselâtü vesselâmü aleyke yâ Seyyide'l-evvelîne ve'l-âhirîn"
+      "s": "Essalâtü ve's-selâmu aleyke yâ Seyyide'l-evvelîne ve'l-âhirîn"
      },
      {
       "t": 1548.2,
@@ -599,7 +610,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1554.5,
-      "s": "Velhamdü lillâhi Rabbi'l-âlemîn"
+      "s": "Ve'l-hamdü lillâhi Rabbi'l-âlemîn"
      }
     ]
    },
@@ -630,7 +641,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1586.3,
-      "s": "Ah bu irhâsât delîl"
+      "s": "Ah bu irhasât delil"
      },
      {
       "t": 1592.0,
@@ -653,7 +664,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1615.4,
-      "s": "Bu Nebî âhir zaman"
+      "s": "Bu Nebi âhir zaman"
      },
      {
       "t": 1621.3,
@@ -687,15 +698,15 @@ window.KITAPLAR = [
      },
      {
       "t": 1656.8,
-      "s": "Mu'cizâtın a'zamî"
+      "s": "Mu'cizâtın a'zami"
      },
      {
       "t": 1662.9,
-      "s": "Oldu Kur'ân dâimî"
+      "s": "Oldu Kur'ân dâimi"
      },
      {
       "t": 1668.9,
-      "s": "Enbiyânın hâtemi"
+      "s": "Enbiyanın hâtemi"
      },
      {
       "t": 1674.8,
@@ -706,7 +717,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1680.8,
-      "s": "Enbiyânın dediği"
+      "s": "Enbiyanın dediği"
      },
      {
       "t": 1686.8,
@@ -752,7 +763,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1740.5,
-      "s": "Ol şefî' hep Müslime"
+      "s": "Ol şefi' hep Müslime"
      },
      {
       "t": 1746.6,
@@ -779,7 +790,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1770.8,
-      "s": "Eyle ikrâm ver bize tevfik, felâh"
+      "s": "Eyle ikrâm ver bize tevfîk, felâh"
      },
      {
       "t": 1779.0,
@@ -790,7 +801,7 @@ window.KITAPLAR = [
      },
      {
       "t": 1787.3,
-      "s": "Her zünûbu eyle mağfur yâ Gafûr"
+      "s": "Her zünûbu eyle mağfûr yâ Gafûr"
      },
      {
       "t": 1795.9,
@@ -801,11 +812,11 @@ window.KITAPLAR = [
      },
      {
       "t": 1804.6,
-      "s": "Şeyh-i İz Doğanhisarlı nâzıma"
+      "s": "Şeyh-i İz Doğanhisârî nâzıma"
      },
      {
       "t": 1812.8,
-      "s": "Eyle rahmet ver necât hep Müslime"
+      "s": "Eyle rahmet ver necât hep müslime"
      },
      {
       "ayrac": 1
@@ -816,18 +827,18 @@ window.KITAPLAR = [
      },
      {
       "t": 1830.2,
-      "s": "Et bize şefî Muhammed Ahmed'i"
+      "s": "Et bize şâfi' Muhammed Ahmed'i"
      },
      {
       "ayrac": 1
      },
      {
       "t": 1838.5,
-      "s": "Dinleyeni okutanı okuyanı"
+      "s": "Dinleyeni okudan okuyanı"
      },
      {
       "t": 1846.5,
-      "s": "Cennet'ine eyle idhâl yâ Ganî"
+      "s": "Cennetine eyle idhâl yâ Ganî"
      },
      {
       "ayrac": 1
@@ -838,14 +849,14 @@ window.KITAPLAR = [
      },
      {
       "t": 1863.3,
-      "s": "Beyli ma'mûr eyle mağfûr zenbini"
+      "s": "Beyti ma'mûr eyle mağfûr zenbini"
      },
      {
       "ayrac": 1
      },
      {
       "t": 1872.1,
-      "s": "Hâtimede ver bize ahsen hitâm"
+      "s": "Hâtime de ver bize ahsen hitâm"
      },
      {
       "t": 1880.7,
@@ -855,12 +866,8 @@ window.KITAPLAR = [
       "ayrac": 1
      },
      {
-      "t": 1887.4,
-      "s": "Sübhâne Rabbike Rabbi'l-izzeti"
-     },
-     {
-      "t": 1892.3,
-      "s": "ammâ yesıfûn"
+      "t": 1892.5,
+      "s": "Sübhâne Rabbike Rabbi'l-izzeti ammâ yasıfûn"
      },
      {
       "t": 1902.5,
@@ -1014,6 +1021,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Allah Teâlâ'dır inan"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Doğanhisarî hak dedi"
+     },
+     {
+      "t": null,
+      "s": "Kur'ân hadisten söyledi"
+     },
+     {
+      "t": null,
+      "s": "Veren muradı maksadı"
+     },
+     {
+      "t": null,
+      "s": "Allah Teâlâ'dır inan"
      }
     ]
    },
@@ -1152,6 +1178,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Bu Muhammed Mustafa"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Eyle himmet Nâzime"
+     },
+     {
+      "t": null,
+      "s": "Kendini red eyleme"
+     },
+     {
+      "t": null,
+      "s": "Ol şefi' hep Müslime"
+     },
+     {
+      "t": null,
+      "s": "Yâ Muhammed Mustafa"
      }
     ]
    },
@@ -1214,6 +1259,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Dîn-i hak bu dîn-i İslâm"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Hak dedi Doğanhisarî"
+     },
+     {
+      "t": null,
+      "s": "Bu muhaddis sözü doğru"
+     },
+     {
+      "t": null,
+      "s": "Dedi Kur'ân'ında Bari"
+     },
+     {
+      "t": null,
+      "s": "Dîn-i hak bu dîn-i İslâm"
      }
     ]
    },
@@ -1272,6 +1336,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Çok bu Kur'ân'da hikem"
+     },
+     {
+      "t": null,
+      "s": "Ehl-i İslâm çok güzel"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Der bu İz Doğanhisar"
+     },
+     {
+      "t": null,
+      "s": "Her fezâil bizde var"
+     },
+     {
+      "t": null,
+      "s": "Et teşekkür iftihar"
      },
      {
       "t": null,
@@ -1414,6 +1497,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Ulu tanrım elveda"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Yâ İlâhî eyleme bizden"
+     },
+     {
+      "t": null,
+      "s": "Sen şikâyetçi anı"
+     },
+     {
+      "t": null,
+      "s": "Eylesün bize şefâat"
+     },
+     {
+      "t": null,
+      "s": "Ta kıyâmet elveda"
      }
     ]
    },
@@ -1510,6 +1612,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Âb u Kevser niyetine"
+     },
+     {
+      "t": null,
+      "s": "İç mevlidin şerbetini"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Ede nasip biz düşküne"
+     },
+     {
+      "t": null,
+      "s": "Çıkalım Cennet köşküne"
+     },
+     {
+      "t": null,
+      "s": "Ol Muhammed'in aşkına"
      },
      {
       "t": null,
@@ -1652,6 +1773,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Lâ ilâhe illallah"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Yâ İlâhî yâ Mucîb"
+     },
+     {
+      "t": null,
+      "s": "Et bize lütfun karîb"
+     },
+     {
+      "t": null,
+      "s": "Son nefeste et nasib"
+     },
+     {
+      "t": null,
+      "s": "Lâ ilâhe illallah"
      }
     ]
    },
@@ -1752,6 +1892,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Zâtına ta'zim eden âlî olur"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Der bu İz Doğanhisarî son kelâm"
+     },
+     {
+      "t": null,
+      "s": "Et bu ayda çokça ta'zim, ihtirâm"
+     },
+     {
+      "t": null,
+      "s": "İstikâmet eyle bul âlî makâm"
+     },
+     {
+      "t": null,
+      "s": "Eyle tevhid Cennet'e gir vesselâm"
      }
     ]
    },
@@ -1820,7 +1979,7 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "Câhil ne bilir ulema aranır ispat edilir"
+      "s": "Cahil ne bilir ulema aranır ispat edilir"
      },
      {
       "t": null,
@@ -1873,7 +2032,7 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "İslâm dinim Kur'ân kitabım Muhammediyim"
+      "s": "İslâm dinim Kur'ân kitabım ve Muhammediyim"
      },
      {
       "t": null,
@@ -1886,6 +2045,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "rabbim Allah rabbim Allah"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Bu İzzeddin'e, hep Ehl-i İslâm'a"
+     },
+     {
+      "t": null,
+      "s": "rahmet yâ Allah"
+     },
+     {
+      "t": null,
+      "s": "Yâ Rab, yâ Allah, yâ Allah"
+     },
+     {
+      "t": null,
+      "s": "yâ Rab, yâ Allah, yâ Allah"
      }
     ]
    },
@@ -1897,7 +2075,7 @@ window.KITAPLAR = [
     "satirlar": [
      {
       "t": null,
-      "s": "Var ve bir Allah teâla zü'l-Celâl"
+      "s": "Var ve bir Allah Teâlâ zü'l-Celâl"
      },
      {
       "t": null,
@@ -1919,7 +2097,7 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "Şu nukûş hesnâ ve ef'âl mütkane"
+      "s": "Şu nukûş hesnâ ve ef'âl mutkane"
      },
      {
       "t": null,
@@ -1945,7 +2123,7 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "Hem fetânet, hem emânet, sıdku tam"
+      "s": "Hem fetâne, hem emâne, sıdku tam"
      },
      {
       "ayrac": 1
@@ -1956,7 +2134,7 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "Hâtemi hem halka Hakkın mürseli"
+      "s": "Hâtemi hem halka Hakk'ın mürseli"
      },
      {
       "ayrac": 1
@@ -1974,11 +2152,11 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "Çok ve efdal ümmeti, çok âlimi"
+      "s": "Çok ve efdal ümmeti çok âlimi"
      },
      {
       "t": null,
-      "s": "Hem de Kur'ân mu'cizâtın a'zami"
+      "s": "Hem de Kur'ân mu'cizâtın a'zamı"
      },
      {
       "ayrac": 1
@@ -2012,6 +2190,28 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Cennet'e evvel girerler cümleden"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Kim severse mevlidi mü'min tamam"
+     },
+     {
+      "t": null,
+      "s": "Sevmeyen mevlid münâfık vesselâm"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "İster isen bulasın âlî makâm"
+     },
+     {
+      "t": null,
+      "s": "Aşk ile de essalâtu ve's-selâm"
      }
     ]
    },
@@ -2027,7 +2227,7 @@ window.KITAPLAR = [
      },
      {
       "t": null,
-      "s": "Muhammed dini, hak din dedi Allah"
+      "s": "Muhammed dini hak din dedi Allah"
      },
      {
       "t": null,
@@ -2055,6 +2255,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Muhammed hakka uyun dedi vallah"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Muhammed'i seveni sevdi Allah"
+     },
+     {
+      "t": null,
+      "s": "Muhammed'i yereni yerdi Allah"
+     },
+     {
+      "t": null,
+      "s": "Muhammed sevdireni sevdi Allah"
+     },
+     {
+      "t": null,
+      "s": "Muhammed sevdiren Şeyh-i İz vallah"
      }
     ]
    },
@@ -2155,6 +2374,25 @@ window.KITAPLAR = [
      {
       "t": null,
       "s": "Komşular davetlenir"
+     },
+     {
+      "ayrac": 1
+     },
+     {
+      "t": null,
+      "s": "Der bu İz Doğanhisar"
+     },
+     {
+      "t": null,
+      "s": "Çok fezâil bunda var"
+     },
+     {
+      "t": null,
+      "s": "Tut oruç et itibar"
+     },
+     {
+      "t": null,
+      "s": "Çokça ek biçtirilir"
      }
     ]
    },
@@ -2166,19 +2404,19 @@ window.KITAPLAR = [
     "satirlar": [
      {
       "t": null,
-      "s": "Allahumme salli 'ale'l-Mustafa"
+      "s": "Allâhumme salli ale'l-Mustafa"
      },
      {
       "t": null,
-      "s": "Bedi'i-l cemâli ve bahri'l-vefa"
+      "s": "Bedîi'l-cemâli ve bahri'l-vefâ"
      },
      {
       "t": null,
-      "s": "Ve salli 'aleyhi kemâ yenbeği"
+      "s": "Ve salli aleyhi kemâ yenbeği"
      },
      {
       "t": null,
-      "s": "Es-sâdık Muhammed 'aleyhi's-selâm"
+      "s": "Es-sâdık Muhammed aleyhi's-selâm"
      }
     ]
    }
