@@ -697,10 +697,18 @@ body{
 .es-kat summary{cursor:pointer;padding:13px 16px;border-top:1px solid var(--parca-ko);font-size:15px;font-weight:600;color:var(--yesil);}
 .es-kat summary em{font-style:normal;font-weight:400;font-size:13px;color:#5a4630;}
 .es-kat .es-satir{padding-left:30px;}
+.es-dinle{font:600 13.5px 'Lora',serif;color:var(--yesil);background:#fff;border:1px solid var(--yesil);border-radius:5px;padding:6px 12px;white-space:nowrap;cursor:pointer;min-width:92px;}
+.es-dinle:hover,.es-dinle.caliyor{background:var(--altin);border-color:var(--altin);color:var(--koyu);}
+a.es-indir{text-decoration:none;}
+.es-calar{padding:4px 16px 12px 30px;}
+.es-calar audio{display:block;width:100%;height:40px;}
+.es-calar p{font-size:13.5px;color:#8a2b1a;margin-top:6px;}
+.es-not{font-size:14px;line-height:1.6;color:#5a4630;padding:11px 16px;}
+.es-sv{margin-bottom:0;}#panel-indir .es-bak{margin-top:34px;}
 .es-tumu{text-align:center;font-size:13.5px;color:#5a4630;}
 .es-tumu a{color:var(--yesil-ac);}
 .es-bak{margin-bottom:4px;}
-@media(max-width:560px){.es-satir{flex-wrap:wrap;gap:4px 10px;padding:11px 12px;}.es-ad{flex:1 1 100%;}.es-tur{flex:1;}.es-kat .es-satir{padding-left:20px;}}
+@media(max-width:560px){.es-calar{padding-left:20px;padding-right:12px;}.es-satir{flex-wrap:wrap;gap:4px 10px;padding:11px 12px;}.es-ad{flex:1 1 100%;}.es-tur{flex:1;}.es-kat .es-satir{padding-left:20px;}}
 .kulliyat-aciklama{
   max-width:700px;
   margin:0 auto 28px;
@@ -1736,22 +1744,78 @@ body{
       </a>
     </div>
 
-    <h3 class="ara-baslik">Ses ve video dosyaları</h3>
-    <div class="indirme-izgara">
-      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1lSoRLne0AY7uVwxzt_Djg9qH358m-ENt?usp=sharing" target="_blank" rel="noopener">
-        <span class="ik">🔊</span><span><b>Ses — enstrümansız</b><small>MP3 klasörü, Google Drive</small></span>
-      </a>
-      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1xDpIYHPxO1caL-rrcS5ZA4nNL2F6XIiN?usp=sharing" target="_blank" rel="noopener">
-        <span class="ik">🔊</span><span><b>Ses — enstrüman eşliğinde</b><small>MP3 klasörü, Google Drive</small></span>
-      </a>
-      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1Cr7_IJtKEnvumFT9AjMP_oZ7CljcYHCL?usp=sharing" target="_blank" rel="noopener">
-        <span class="ik">🎬</span><span><b>Video — enstrümansız</b><small>MP4 klasörü, Google Drive</small></span>
-      </a>
-      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1LXp84aeDhu0Y--bwGN8x4PlAP8yNA2xV?usp=sharing" target="_blank" rel="noopener">
-        <span class="ik">🎬</span><span><b>Video — enstrüman eşliğinde</b><small>MP4 klasörü, Google Drive</small></span>
-      </a>
+    <h3 class="es-bak">Hacı İzzet Hoca İlahileri</h3>
+    <div class="eserler es-sv" id="sesVideo">
+    <div class="es-alt">Konya Büyükşehir Belediyesi'nin "Muhammed İzzeddin Doğanhisarî – Mevlid ve İlâhîleri" albümünden.<br>Başlığa dokunup listeyi açın.</div>
+    <div class="es-grup">
+      <h4>Dinle ve İndir (MP3)</h4>
+      <details class="es-kat"><summary>Enstrümansız <em>13 dosya</em></summary>
+      <div class="es-satir"><span class="es-ad">Mevlide Giriş (Doğanhisar Mevlidi)</span><span class="es-tur">MP3 · 8,0 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-10.mp3" onclick="sesCal(this)" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1khvaDCPyTrdtXfhRhsqr8hXM3OT3c4ka&amp;export=download&amp;confirm=t" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Allah Teâlâ'dır İnan</span><span class="es-tur">MP3 · 2,3 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-01.mp3" onclick="sesCal(this)" aria-label="Allah Teâlâ'dır İnan: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1_LJIoYMKK1GErAe_8BWR7uMyfLARRwod&amp;export=download&amp;confirm=t" aria-label="Allah Teâlâ'dır İnan: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Lâ İlâhe İllallah</span><span class="es-tur">MP3 · 2,5 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-07.mp3" onclick="sesCal(this)" aria-label="Lâ İlâhe İllallah: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1srSQJx2d3z-wVUM5llu0zpZiha3MKVYM&amp;export=download&amp;confirm=t" aria-label="Lâ İlâhe İllallah: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Mevcudiyye-i İlâhiyye Kasidesi</span><span class="es-tur">MP3 · 2,5 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-09.mp3" onclick="sesCal(this)" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1i42UOYJ11N79TexG2fnoLGVEGPjGzHxG&amp;export=download&amp;confirm=t" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Merhaba Yâ Şehr-i Rahmet</span><span class="es-tur">MP3 · 4,7 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-08.mp3" onclick="sesCal(this)" aria-label="Merhaba Yâ Şehr-i Rahmet: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1oKachyPG32nZQVa22RoKdsXkKA4KFzlf&amp;export=download&amp;confirm=t" aria-label="Merhaba Yâ Şehr-i Rahmet: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Muhammed Hak Rasûlüm</span><span class="es-tur">MP3 · 1,9 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-11.mp3" onclick="sesCal(this)" aria-label="Muhammed Hak Rasûlüm: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1-n87irLTImSXnJbnzL35rDiqiFNts0vr&amp;export=download&amp;confirm=t" aria-label="Muhammed Hak Rasûlüm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">İç Mevlidin Şerbetini</span><span class="es-tur">MP3 · 2,3 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-06.mp3" onclick="sesCal(this)" aria-label="İç Mevlidin Şerbetini: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=112-PtunbecXCUWo4LhaVcQIAu0HR4A9C&amp;export=download&amp;confirm=t" aria-label="İç Mevlidin Şerbetini: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ehl-i İslâm Çok Güzel</span><span class="es-tur">MP3 · 1,9 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-04.mp3" onclick="sesCal(this)" aria-label="Ehl-i İslâm Çok Güzel: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1ZeQC0P1GOWmloLkhhtDLvFAmVY5Z9n02&amp;export=download&amp;confirm=t" aria-label="Ehl-i İslâm Çok Güzel: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ramazan'a İhtiram</span><span class="es-tur">MP3 · 3,4 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-12.mp3" onclick="sesCal(this)" aria-label="Ramazan'a İhtiram: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=11m79ioOIaigKg--xppjKLdamzBAlhePO&amp;export=download&amp;confirm=t" aria-label="Ramazan'a İhtiram: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Dîn-i Hak Bu Dîn-i İslâm</span><span class="es-tur">MP3 · 1,7 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-03.mp3" onclick="sesCal(this)" aria-label="Dîn-i Hak Bu Dîn-i İslâm: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1wU09aVqIVVchRzdJzr26r2hcQsOTSZ9o&amp;export=download&amp;confirm=t" aria-label="Dîn-i Hak Bu Dîn-i İslâm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Bu Muhammed Mustafa</span><span class="es-tur">MP3 · 2,5 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-02.mp3" onclick="sesCal(this)" aria-label="Bu Muhammed Mustafa: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1GypGd0MwBphIx9nL3nupuz0Kjs5C0fGw&amp;export=download&amp;confirm=t" aria-label="Bu Muhammed Mustafa: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Salavât-ı Şerîfe</span><span class="es-tur">MP3 · 1,9 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-13.mp3" onclick="sesCal(this)" aria-label="Salavât-ı Şerîfe: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1EgazBRAQ7vHlAnT8Kg-kaiNq6lae4etg&amp;export=download&amp;confirm=t" aria-label="Salavât-ı Şerîfe: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Elveda Bizden Sana</span><span class="es-tur">MP3 · 3,0 MB</span><button type="button" class="es-dinle" data-ses="mevlid/ses/ilahi-05.mp3" onclick="sesCal(this)" aria-label="Elveda Bizden Sana: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=19_WqlTHVnJAad8wDUTzcSGotwsfmukao&amp;export=download&amp;confirm=t" aria-label="Elveda Bizden Sana: indir">İndir ↓</a></div>
+      </details>
+      <details class="es-kat"><summary>Enstrüman eşliğinde <em>13 dosya</em></summary>
+      <div class="es-satir"><span class="es-ad">Mevlide Giriş (Doğanhisar Mevlidi)</span><span class="es-tur">MP3 · 8,0 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-01.mp3" onclick="sesCal(this)" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1NdVSK2TXBis3NdBB7I1AAREL8P1O9M5V&amp;export=download&amp;confirm=t" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Allah Teâlâ'dır İnan</span><span class="es-tur">MP3 · 2,3 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-02.mp3" onclick="sesCal(this)" aria-label="Allah Teâlâ'dır İnan: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=18SkE1Cet_prrgT3LlQfBA1NIqjgZIdzg&amp;export=download&amp;confirm=t" aria-label="Allah Teâlâ'dır İnan: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Lâ İlâhe İllallah</span><span class="es-tur">MP3 · 2,9 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-03.mp3" onclick="sesCal(this)" aria-label="Lâ İlâhe İllallah: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=15Z8KxL1rEjbJ92pRSRc3uy-ZqG63fTw_&amp;export=download&amp;confirm=t" aria-label="Lâ İlâhe İllallah: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Mevcudiyye-i İlâhiyye Kasidesi</span><span class="es-tur">MP3 · 2,6 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-04.mp3" onclick="sesCal(this)" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1t-Az1CNKMZdU_WfSWaRPlH-M_aahvAQ7&amp;export=download&amp;confirm=t" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Merhaba Yâ Şehr-i Rahmet</span><span class="es-tur">MP3 · 4,7 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-05.mp3" onclick="sesCal(this)" aria-label="Merhaba Yâ Şehr-i Rahmet: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1dOiGmnPrnFMXdx1lfd7M5N_MVsJgIv1B&amp;export=download&amp;confirm=t" aria-label="Merhaba Yâ Şehr-i Rahmet: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Muhammed Hak Rasûlüm</span><span class="es-tur">MP3 · 3,2 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-06.mp3" onclick="sesCal(this)" aria-label="Muhammed Hak Rasûlüm: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1WTw43coLYnQKPm-1ZyIb27cG-I7qHK86&amp;export=download&amp;confirm=t" aria-label="Muhammed Hak Rasûlüm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">İç Mevlidin Şerbetini</span><span class="es-tur">MP3 · 3,4 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-07.mp3" onclick="sesCal(this)" aria-label="İç Mevlidin Şerbetini: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1Tl4y7aE83Y-IUpmFPqAgKXAr6vRiWq_s&amp;export=download&amp;confirm=t" aria-label="İç Mevlidin Şerbetini: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ehl-i İslâm Çok Güzel</span><span class="es-tur">MP3 · 1,9 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-08.mp3" onclick="sesCal(this)" aria-label="Ehl-i İslâm Çok Güzel: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1WWPKWoVK7VwjRkDhey28eG8Py98NdFJi&amp;export=download&amp;confirm=t" aria-label="Ehl-i İslâm Çok Güzel: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ramazan'a İhtiram</span><span class="es-tur">MP3 · 4,5 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-09.mp3" onclick="sesCal(this)" aria-label="Ramazan'a İhtiram: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1PtYNMTahjQfldIAGJFqOCnHDL79m2UE2&amp;export=download&amp;confirm=t" aria-label="Ramazan'a İhtiram: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Dîn-i Hak Bu Dîn-i İslâm</span><span class="es-tur">MP3 · 2,3 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-10.mp3" onclick="sesCal(this)" aria-label="Dîn-i Hak Bu Dîn-i İslâm: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1Ua16bqaSy5a7BK38AT-o5WxSlSS3xakm&amp;export=download&amp;confirm=t" aria-label="Dîn-i Hak Bu Dîn-i İslâm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Bu Muhammed Mustafa</span><span class="es-tur">MP3 · 3,2 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-11.mp3" onclick="sesCal(this)" aria-label="Bu Muhammed Mustafa: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1C9C45TmNuIMWpxYUFbeZWvw6T5tgi86K&amp;export=download&amp;confirm=t" aria-label="Bu Muhammed Mustafa: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Salavât-ı Şerîfe</span><span class="es-tur">MP3 · 2,0 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-12.mp3" onclick="sesCal(this)" aria-label="Salavât-ı Şerîfe: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=13RS65Y78GQ8_z_IZzCfAC0AzxUZXVmwJ&amp;export=download&amp;confirm=t" aria-label="Salavât-ı Şerîfe: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Elveda Bizden Sana</span><span class="es-tur">MP3 · 3,0 MB</span><button type="button" class="es-dinle" data-ses="eserler/ses/enstrumanli-13.mp3" onclick="sesCal(this)" aria-label="Elveda Bizden Sana: dinle">▶ Dinle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1HJbvCQd7-hKZSmUwWGZIr2kMwEM3ARbd&amp;export=download&amp;confirm=t" aria-label="Elveda Bizden Sana: indir">İndir ↓</a></div>
+      </details>
     </div>
-    <p class="kutu-not">Drive'da dosyayı açın → sağ üstteki <strong>⋮</strong> menüsünden <strong>İndir</strong>'e basın.</p>
+    <div class="es-grup">
+      <h4>İzle ve İndir (MP4)</h4>
+      <p class="es-not">Video dosyaları büyüktür, Wi-Fi ile indirmeniz iyi olur. <b>İzle</b> düğmesi videoyu indirmeden açar.</p>
+      <details class="es-kat"><summary>Enstrümansız <em>13 dosya</em></summary>
+      <div class="es-satir"><span class="es-ad">Mevlide Giriş (Doğanhisar Mevlidi)</span><span class="es-tur">MP4 · 50 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',0)" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1FwWv3a_Fz-TqwV_Ly1rGhWKWFxgj1254&amp;export=download&amp;confirm=t" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Allah Teâlâ'dır İnan</span><span class="es-tur">MP4 · 168 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',1)" aria-label="Allah Teâlâ'dır İnan: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1HcihIVsxq0W09hSom_-VhR0CNjBLG_Jk&amp;export=download&amp;confirm=t" aria-label="Allah Teâlâ'dır İnan: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Lâ İlâhe İllallah</span><span class="es-tur">MP4 · 184 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',2)" aria-label="Lâ İlâhe İllallah: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1Rfq5bdOc2prcGRKEbUABuHZuQarbB61s&amp;export=download&amp;confirm=t" aria-label="Lâ İlâhe İllallah: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Mevcudiyye-i İlâhiyye Kasidesi</span><span class="es-tur">MP4 · 189 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',3)" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1vvBg7iy_dUmOXxbIVYYbCXeDEVAIRCXG&amp;export=download&amp;confirm=t" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Merhaba Yâ Şehr-i Rahmet</span><span class="es-tur">MP4 · 93 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',4)" aria-label="Merhaba Yâ Şehr-i Rahmet: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=13arqsjGxc9bjlE67d8rruhUJmyzJHe__&amp;export=download&amp;confirm=t" aria-label="Merhaba Yâ Şehr-i Rahmet: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Muhammed Hak Rasûlüm</span><span class="es-tur">MP4 · 12 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',5)" aria-label="Muhammed Hak Rasûlüm: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1bUMnZ5b-y0U5cTPNnlP--Zl9_OzhU-VE&amp;export=download&amp;confirm=t" aria-label="Muhammed Hak Rasûlüm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">İç Mevlidin Şerbetini</span><span class="es-tur">MP4 · 173 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',6)" aria-label="İç Mevlidin Şerbetini: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1Du8aKa24eQ6DToOYZBiggZ5B771cAW6I&amp;export=download&amp;confirm=t" aria-label="İç Mevlidin Şerbetini: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ehl-i İslâm Çok Güzel</span><span class="es-tur">MP4 · 12 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',7)" aria-label="Ehl-i İslâm Çok Güzel: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1lagGbcFZRsuDfB2iUfjp-RhG_oPLrHH8&amp;export=download&amp;confirm=t" aria-label="Ehl-i İslâm Çok Güzel: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ramazan'a İhtiram</span><span class="es-tur">MP4 · 256 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',8)" aria-label="Ramazan'a İhtiram: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1BnCvOM7mxu5ccNl1Z_nvJ75SS71dKdIq&amp;export=download&amp;confirm=t" aria-label="Ramazan'a İhtiram: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Dîn-i Hak Bu Dîn-i İslâm</span><span class="es-tur">MP4 · 9,0 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',9)" aria-label="Dîn-i Hak Bu Dîn-i İslâm: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1cDfPEKWbJ44UfC2FhkxSAEdoOG5lYGUM&amp;export=download&amp;confirm=t" aria-label="Dîn-i Hak Bu Dîn-i İslâm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Bu Muhammed Mustafa</span><span class="es-tur">MP4 · 189 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',10)" aria-label="Bu Muhammed Mustafa: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1gbVORUvGqqIpXMBI8MaMg2iYU3vPPLmY&amp;export=download&amp;confirm=t" aria-label="Bu Muhammed Mustafa: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Salavât-ı Şerîfe</span><span class="es-tur">MP4 · 7,2 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',11)" aria-label="Salavât-ı Şerîfe: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1_875m9xBOfGbjM6lL5fsxJuUTlVbzdZY&amp;export=download&amp;confirm=t" aria-label="Salavât-ı Şerîfe: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Elveda Bizden Sana</span><span class="es-tur">MP4 · 217 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumansiz',12)" aria-label="Elveda Bizden Sana: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1S0E_0ruhGuRJ-lGdaC1-OnsRAIGS2lAZ&amp;export=download&amp;confirm=t" aria-label="Elveda Bizden Sana: indir">İndir ↓</a></div>
+      </details>
+      <details class="es-kat"><summary>Enstrüman eşliğinde <em>13 dosya</em></summary>
+      <div class="es-satir"><span class="es-ad">Mevlide Giriş (Doğanhisar Mevlidi)</span><span class="es-tur">MP4 · 609 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',0)" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1SifZCHqM7A1YYHvCbPg5TOIdgYEwqquP&amp;export=download&amp;confirm=t" aria-label="Mevlide Giriş (Doğanhisar Mevlidi): indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Allah Teâlâ'dır İnan</span><span class="es-tur">MP4 · 173 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',1)" aria-label="Allah Teâlâ'dır İnan: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1LsCFJ2U1DBM_CMPCCofGPCY1ZzCNEYfF&amp;export=download&amp;confirm=t" aria-label="Allah Teâlâ'dır İnan: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Lâ İlâhe İllallah</span><span class="es-tur">MP4 · 204 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',2)" aria-label="Lâ İlâhe İllallah: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1Emyxj8fPhzp9R821aR6eC_epCteEsV14&amp;export=download&amp;confirm=t" aria-label="Lâ İlâhe İllallah: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Mevcudiyye-i İlâhiyye Kasidesi</span><span class="es-tur">MP4 · 189 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',3)" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1grkN8Te8lH1EJfz9ELHDHAmN63sJcd9E&amp;export=download&amp;confirm=t" aria-label="Mevcudiyye-i İlâhiyye Kasidesi: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Merhaba Yâ Şehr-i Rahmet</span><span class="es-tur">MP4 · 346 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',4)" aria-label="Merhaba Yâ Şehr-i Rahmet: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1OR3az5qXWvBQ6RS4YDU-vP0yVJxpNOWd&amp;export=download&amp;confirm=t" aria-label="Merhaba Yâ Şehr-i Rahmet: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Muhammed Hak Rasûlüm</span><span class="es-tur">MP4 · 37 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',5)" aria-label="Muhammed Hak Rasûlüm: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1aaeo6lUaxelpvLCz3Dfb3mXV5rV4VWix&amp;export=download&amp;confirm=t" aria-label="Muhammed Hak Rasûlüm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">İç Mevlidin Şerbetini</span><span class="es-tur">MP4 · 249 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',6)" aria-label="İç Mevlidin Şerbetini: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1NLSjPIIDjHzGF0ameC-LkTpjBFxcYFoR&amp;export=download&amp;confirm=t" aria-label="İç Mevlidin Şerbetini: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ehl-i İslâm Çok Güzel</span><span class="es-tur">MP4 · 20 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',7)" aria-label="Ehl-i İslâm Çok Güzel: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1f-YF_tu7CrOagcJD-mY-OC1KtP7HKWQv&amp;export=download&amp;confirm=t" aria-label="Ehl-i İslâm Çok Güzel: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Ramazan'a İhtiram</span><span class="es-tur">MP4 · 340 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',8)" aria-label="Ramazan'a İhtiram: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1glTQPzBMGu1XAbF6GxzRgt8lOiw4Hi75&amp;export=download&amp;confirm=t" aria-label="Ramazan'a İhtiram: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Dîn-i Hak Bu Dîn-i İslâm</span><span class="es-tur">MP4 · 24 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',9)" aria-label="Dîn-i Hak Bu Dîn-i İslâm: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1R2M88I-7qyWQOPkuHRPcegt1Dy57t6rz&amp;export=download&amp;confirm=t" aria-label="Dîn-i Hak Bu Dîn-i İslâm: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Bu Muhammed Mustafa</span><span class="es-tur">MP4 · 232 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',10)" aria-label="Bu Muhammed Mustafa: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=191PaaoIGD0K9w2ledglGadd-jqYlhmMR&amp;export=download&amp;confirm=t" aria-label="Bu Muhammed Mustafa: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Salavât-ı Şerîfe</span><span class="es-tur">MP4 · 15 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',11)" aria-label="Salavât-ı Şerîfe: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1xGp2H_K15QhEK6rJxTkNhHNX8CkYCz_n&amp;export=download&amp;confirm=t" aria-label="Salavât-ı Şerîfe: indir">İndir ↓</a></div>
+      <div class="es-satir"><span class="es-ad">Elveda Bizden Sana</span><span class="es-tur">MP4 · 223 MB</span><button type="button" class="es-dinle" onclick="videoAc('enstrumanli',12)" aria-label="Elveda Bizden Sana: izle">▶ İzle</button><a class="es-indir" href="https://drive.usercontent.google.com/download?id=1EP7PjEWrSFPnmvy2i7d2IGWIjKoJzgsd&amp;export=download&amp;confirm=t" aria-label="Elveda Bizden Sana: indir">İndir ↓</a></div>
+      </details>
+    </div>
+    <p class="es-tumu">Google Drive klasörleri: <a href="https://drive.google.com/drive/folders/1lSoRLne0AY7uVwxzt_Djg9qH358m-ENt?usp=sharing" target="_blank" rel="noopener">Ses, enstrümansız ↗</a> · <a href="https://drive.google.com/drive/folders/1xDpIYHPxO1caL-rrcS5ZA4nNL2F6XIiN?usp=sharing" target="_blank" rel="noopener">Ses, enstrümanlı ↗</a> · <a href="https://drive.google.com/drive/folders/1Cr7_IJtKEnvumFT9AjMP_oZ7CljcYHCL?usp=sharing" target="_blank" rel="noopener">Video, enstrümansız ↗</a> · <a href="https://drive.google.com/drive/folders/1LXp84aeDhu0Y--bwGN8x4PlAP8yNA2xV?usp=sharing" target="_blank" rel="noopener">Video, enstrümanlı ↗</a></p>
+    </div>
   </div>
 </section>
 
@@ -2391,6 +2455,7 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape') infoKapat(
 
 // Doğanhisar Mevlidi sekmeleri
 function sekmeAc(ad){
+  if(ad !== 'indir' && calar) calar.pause();
   document.querySelectorAll('.sekme').forEach(function(s){ s.classList.toggle('aktif', s.dataset.sekme === ad); });
   document.querySelectorAll('.sekme-panel').forEach(function(p){ p.classList.toggle('aktif', p.id === 'panel-' + ad); });
   var panel = document.getElementById('panel-' + ad);
@@ -2403,6 +2468,50 @@ function sesDegistir(id, btn){
   document.getElementById('sesCercevesi').src = 'https://archive.org/embed/' + id + '?playlist=1';
   btn.parentNode.querySelectorAll('.secim').forEach(function(b){ b.classList.remove('aktif'); });
   btn.classList.add('aktif');
+}
+
+// İndir sekmesi: ses kaydını satırın altında çal
+var calar = null, calanDugme = null;
+function calarYazi(){
+  if(!calanDugme) return;
+  var c = !calar.paused && !calar.ended;
+  calanDugme.textContent = c ? '❚❚ Durdur' : '▶ Dinle';
+  calanDugme.classList.toggle('caliyor', c);
+}
+function sesCal(btn){
+  if(!calar){
+    calar = document.createElement('audio');
+    calar.controls = true;
+    ['play','pause','ended'].forEach(function(o){ calar.addEventListener(o, calarYazi); });
+    calar.addEventListener('error', function(){
+      calarYazi();
+      calar.nextSibling.textContent = 'Ses açılamadı. İnternet bağlantınızı kontrol edip yeniden deneyin.';
+    });
+    var kutu = document.createElement('div');
+    kutu.className = 'es-calar';
+    kutu.appendChild(calar);
+    kutu.appendChild(document.createElement('p'));
+  }
+  if(calanDugme === btn && !calar.error){
+    if(calar.paused) calar.play().catch(function(){}); else calar.pause();
+    return;
+  }
+  calar.pause();
+  if(calanDugme){ calanDugme.textContent = '▶ Dinle'; calanDugme.classList.remove('caliyor'); }
+  calanDugme = btn;
+  btn.closest('.es-satir').after(calar.parentNode);
+  calar.nextSibling.textContent = '';
+  calar.src = btn.dataset.ses;
+  calar.play().catch(function(){});
+}
+
+// İndir sekmesi: videoyu İzle sekmesinde aç
+function videoAc(tur, i){
+  sekmeAc('izle');
+  videoListesi(tur, document.querySelector('#panel-izle .secim[onclick*="' + tur + '"]'));
+  videoDegistir(VIDEOLAR[tur][i][0], document.querySelectorAll('#videoListe .video-oge')[i]);
+  var c = document.getElementById('panel-izle');
+  window.scrollTo({ top: c.getBoundingClientRect().top + window.pageYOffset - 80 });
 }
 
 // Doğanhisar Mevlidi kitapları (archive.org: mevli-di-efdal-tipki-basim)
