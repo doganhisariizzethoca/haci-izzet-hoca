@@ -2779,5 +2779,18 @@ window.addEventListener('load', function(){
 });
 </script>
 
+<!-- Ziyaret sayacı (GoatCounter, çerezsiz). Sayılar: https://doganhisari.goatcounter.com -->
+<script>
+window.goatcounter = { path: function(){ return location.pathname; } };
+// Sitedeki dosyaların (şartname, form, el yazmaları) kaç kez açıldığını sayar
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href^="yarisma/"], a[href^="eserler/"]');
+  if(!a || !window.goatcounter || !window.goatcounter.count) return;
+  var dosya = a.getAttribute('href').split('/').pop();
+  window.goatcounter.count({ path: 'dosya: ' + dosya, title: dosya, event: true });
+});
+</script>
+<script data-goatcounter="https://doganhisari.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+
 </body>
 </html>
