@@ -1106,6 +1106,17 @@ a.es-indir{text-decoration:none;}
   letter-spacing:1px;
 }
 
+/* İletişim */
+.iletisim{max-width:860px;margin:0 auto 30px;scroll-margin-top:90px;}
+.iletisim h2{font-family:'Amiri',serif;font-size:26px;font-weight:700;color:var(--altin-ac);margin:0 0 16px;}
+.iletisim-izgara{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;}
+.iletisim-izgara a{display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 18px;border:1px solid rgba(201,162,74,.45);border-radius:8px;color:var(--parca);text-decoration:none;text-align:left;transition:background .2s,border-color .2s;}
+.iletisim-izgara a:hover,.iletisim-izgara a:focus-visible{background:rgba(201,162,74,.14);border-color:var(--altin-ac);}
+.iletisim-izgara svg{width:26px;height:26px;flex:none;fill:var(--altin-ac);}
+.iletisim-izgara b{display:block;font-size:15px;}
+.iletisim-izgara small{display:block;font-size:13px;color:var(--parca-ko);overflow-wrap:anywhere;}
+@media(max-width:700px){.iletisim-izgara{flex-direction:column;}}
+
 /* ── AYIRICI ── */
 .bolum-ici-ayrac{
   max-width:700px;
@@ -1591,6 +1602,7 @@ a.es-indir{text-decoration:none;}
     <a href="#kulliyati" onclick="menuKapat()">Külliyatı</a>
     <a href="#medya" onclick="menuKapat()" class="medya-menu">Medya</a>
     <a href="#yarisma" onclick="menuKapat()">Yarışma</a>
+    <a href="#iletisim" onclick="menuKapat()">İletişim</a>
   </div>
   <button class="hamburger" id="hamburger" onclick="menuToggle()" aria-label="Menü">
     <span></span><span></span><span></span>
@@ -2428,6 +2440,14 @@ a.es-indir{text-decoration:none;}
 
 <!-- ALT BİLGİ -->
 <footer class="alt-bilgi">
+  <div class="iletisim" id="iletisim">
+    <h2>İletişim</h2>
+    <div class="iletisim-izgara">
+      <a href="mailto:doganhisariizzethoca@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.6l-10 6.2L2 6.600V6a1 1 0 0 1 1-1zm-1 3.900V18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8.900l-10 6.200z"/></svg><span><b>E-posta</b><small>doganhisariizzethoca@gmail.com</small></span></a>
+      <a href="https://www.facebook.com/profile.php?id=61560307515043" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-8h2.800l.5-3.300H14V8.600c0-1 .4-1.700 1.800-1.700h1.700V4a20 20 0 0 0-2.500-.2c-2.600 0-4.300 1.600-4.300 4.400v2.500H8V14h2.700v8z"/></svg><span><b>Facebook</b><small>Sayfamızı takip edin</small></span></a>
+      <a href="https://www.youtube.com/channel/UCLS1SWXedWDcU-ORb87n5bQ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4.500 5h15A2.500 2.500 0 0 1 22 7.500v9a2.500 2.500 0 0 1-2.500 2.500h-15A2.500 2.500 0 0 1 2 16.500v-9A2.500 2.500 0 0 1 4.500 5zM10 8.700v6.600l5.700-3.300z"/></svg><span><b>YouTube</b><small>Kanalımıza abone olun</small></span></a>
+    </div>
+  </div>
   <div class="alt-bilgi-ayet">رحمه الله رحمةً واسعةً</div>
   <div class="alt-bilgi-ad">Doğanhisarlı Muhammed İzzeddin Efendi · 1869 – 1939</div>
   <div class="alt-bilgi-kucuk">Bu site Hacı İzzet Hoca'nın ilmî ve manevi mirasını yaşatmak amacıyla hazırlanmıştır.</div>
