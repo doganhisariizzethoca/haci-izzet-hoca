@@ -681,6 +681,26 @@ body{
 .yz-kart a.yz-link{align-self:flex-start;font-size:13px;color:var(--yesil);font-weight:600;text-decoration:none;border:1px solid var(--altin);border-radius:20px;padding:5px 14px;}
 .yz-kart a.yz-link:hover{background:var(--altin);color:var(--yesil);}
 @media(max-width:700px){.yz-izgara{grid-template-columns:1fr;}}
+/* Eserler: tek tek indirme listesi */
+.eserler{max-width:760px;margin:0 auto 40px;}
+.eserler>h3,.es-bak{font-family:'Amiri',serif;font-size:26px;color:var(--yesil);text-align:center;line-height:1.2;}
+.es-alt{text-align:center;font-size:15px;color:var(--altin-ko);margin:4px 0 18px;}
+.es-grup{background:var(--parca);border:1px solid var(--parca-ko);border-radius:10px;margin-bottom:16px;overflow:hidden;}
+.es-grup h4{font-family:'Amiri',serif;font-size:20px;line-height:1.3;color:#fff;background:var(--yesil);padding:9px 16px 7px;}
+.es-satir{display:flex;align-items:center;gap:14px;padding:11px 16px;border-top:1px solid var(--parca-ko);text-decoration:none;color:var(--metin);}
+.es-grup h4+.es-satir{border-top:0;}
+.es-satir:hover,.es-satir:focus-visible{background:#fff8e6;}
+.es-ad{flex:1;min-width:0;font-size:15.5px;font-weight:600;line-height:1.35;}
+.es-ad small{display:block;font-size:13px;font-weight:400;color:#5a4630;}
+.es-tur{font-size:13px;color:#5a4630;white-space:nowrap;}
+.es-indir{font-size:13.5px;font-weight:600;color:#fff;background:var(--yesil);border-radius:5px;padding:7px 13px;white-space:nowrap;}
+.es-kat summary{cursor:pointer;padding:13px 16px;border-top:1px solid var(--parca-ko);font-size:15px;font-weight:600;color:var(--yesil);}
+.es-kat summary em{font-style:normal;font-weight:400;font-size:13px;color:#5a4630;}
+.es-kat .es-satir{padding-left:30px;}
+.es-tumu{text-align:center;font-size:13.5px;color:#5a4630;}
+.es-tumu a{color:var(--yesil-ac);}
+.es-bak{margin-bottom:4px;}
+@media(max-width:560px){.es-satir{flex-wrap:wrap;gap:4px 10px;padding:11px 12px;}.es-ad{flex:1 1 100%;}.es-tur{flex:1;}.es-kat .es-satir{padding-left:20px;}}
 .kulliyat-aciklama{
   max-width:700px;
   margin:0 auto 28px;
@@ -1711,8 +1731,8 @@ body{
       <a class="indirme-kart" href="mevlid/">
         <span class="ik">📱</span><span><b>Doğanhisar Mevlidi ve İlahiler uygulaması</b><small>Telefonda açın, "telefona kaydet"e basın; sonra internetsiz çalışır.</small></span>
       </a>
-      <a class="indirme-kart" href="https://drive.google.com/drive/folders/1yORva1urqPbZ2AvnDM-ToNLDhSqiBhWr?usp=sharing" target="_blank" rel="noopener">
-        <span class="ik">📕</span><span><b>Doğanhisar Mevlidi (Mevlid-i Efdal) kitapları (PDF)</b><small>Kitap, orijinal nüsha ve tıpkı basım — Google Drive.</small></span>
+      <a class="indirme-kart" href="#eserler">
+        <span class="ik">📕</span><span><b>Doğanhisar Mevlidi (Mevlid-i Efdal) kitapları (PDF)</b><small>Kitap, orijinal nüsha ve tıpkı basım: listeden tek tek indirin.</small></span>
       </a>
     </div>
 
@@ -1976,6 +1996,152 @@ body{
     <div class="bolum-ayrac"><span></span><em>✦</em><span></span></div>
   </div>
 
+  <div class="eserler" id="eserler">
+    <h3>Eserleri</h3>
+    <div class="es-alt">İstediğiniz satıra dokunun, yalnız o dosya iner.</div>
+    <div class="es-grup">
+      <h4>Doğanhisar Mevlidi (Mevlid-i Efdal)</h4>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1jGh-QG5NZJ5vdVJ3kB8cF7AzomNjJdQW&amp;export=download&amp;confirm=t"><span class="es-ad">Mevlid-i Efdal kitabı<small>Prof. Dr. Hüseyin Akpınar, Konya 2020</small></span><span class="es-tur">PDF · 18 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1TKzf9kTkTAVqTxKPOLx7N4N8Eeadnyvw&amp;export=download&amp;confirm=t"><span class="es-ad">Orijinal nüsha<small>17 sayfa</small></span><span class="es-tur">PDF · 9,9 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1HYU6Gb7zZ8pJAdrva_1eRFZ50m3sLrfm&amp;export=download&amp;confirm=t"><span class="es-ad">Tıpkı basım<small>Büyük dosya; inmesi uzun sürebilir</small></span><span class="es-tur">PDF · 195 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1yobfj6yuDP0bpzYZrM37zKFW12QSGZDh&amp;export=download&amp;confirm=t"><span class="es-ad">Mevlidin metni<small>Yeni harflerle</small></span><span class="es-tur">Word · 27 KB</span><span class="es-indir">İndir ↓</span></a>
+    </div>
+    <div class="es-grup">
+      <h4>Mi'râciye (Mi'râcü'n-Nebî)</h4>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1BcJCi_kjuO5osJ2b8GLNYh1VStfgs8H4&amp;export=download&amp;confirm=t"><span class="es-ad">Mi'râciye kitabı<small>Mi'rac mevlidi</small></span><span class="es-tur">PDF · 41 MB</span><span class="es-indir">İndir ↓</span></a>
+    </div>
+    <div class="es-grup">
+      <h4>Kasideleri ve Duası</h4>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1rRoEA99BJxTkN3gX_JgXQfO_gVF9Vtow&amp;export=download&amp;confirm=t"><span class="es-ad">Resuliye Kasidesi<small>El yazması</small></span><span class="es-tur">Resim · 6,2 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1ipM3q1DGcXCxtWDSO48Xej9k7xxNyASD&amp;export=download&amp;confirm=t"><span class="es-ad">Resuliye Kasidesi<small>Yeni harflerle</small></span><span class="es-tur">Word · 12 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="eserler/Hayriye-i-Muhammediye-El-Yazmasi.pdf" download><span class="es-ad">Hayriye-i Muhammediye Kasidesi<small>El yazması · 4 sayfa</small></span><span class="es-tur">PDF · 1,9 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1AZ29ILeztLJTfp5Bh0gMQGdmXPdjC9mB&amp;export=download&amp;confirm=t"><span class="es-ad">Hayriye-i Muhammediye Kasidesi<small>Yeni harflerle</small></span><span class="es-tur">Word · 13 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="eserler/Miftahiye-i-Tevhidiyye-El-Yazmasi.pdf" download><span class="es-ad">Miftahiye-i Tevhidiyye (Nefsi Miftahil Cinan)<small>El yazması · 3 sayfa</small></span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1DeKJipe3Eg3Xt3112LCnn1i921CKBGiw&amp;export=download&amp;confirm=t"><span class="es-ad">Miftahiye-i Tevhidiyye (Nefsi Miftahil Cinan)<small>Yeni harflerle</small></span><span class="es-tur">Word · 16 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1cd_9yNnBcOb9vwYsZaIv0Eh5KmYFFmki&amp;export=download&amp;confirm=t"><span class="es-ad">Evveliye-i İlâhiye Kasidesi<small>Yeni harflerle</small></span><span class="es-tur">Word · 14 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=14yZu3NEHcj5E5IktGGg5toVecnJyLPpk&amp;export=download&amp;confirm=t"><span class="es-ad">Mevcudiyye Kasidesi<small>Yeni harflerle</small></span><span class="es-tur">Word · 14 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="eserler/Yagmur-Duasi-El-Yazmasi.pdf" download><span class="es-ad">Yağmur Duası<small>El yazması · 12 sayfa</small></span><span class="es-tur">PDF · 1,8 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1VXmltSDvfvCETT9H9GURFuXU1lY-6IJ8&amp;export=download&amp;confirm=t"><span class="es-ad">Yağmur Duası<small>Yeni harflerle</small></span><span class="es-tur">Word · 13 KB</span><span class="es-indir">İndir ↓</span></a>
+    </div>
+    <div class="es-grup">
+      <h4>Notalar ve Sözler</h4>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1qMxmfsdMolnN9Yem8-OluviLMNHcQsKk&amp;export=download&amp;confirm=t"><span class="es-ad">Albüm kitapçığı<small>Mevlid ve ilahilerin nota ve sözleri</small></span><span class="es-tur">PDF · 5,0 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1LOl3iMNaglXWZrrLErFZIuY1u0n4qR4c&amp;export=download&amp;confirm=t"><span class="es-ad">Albüm kapağı</span><span class="es-tur">Resim · 507 KB</span><span class="es-indir">İndir ↓</span></a>
+      <details class="es-kat"><summary>Notaları tek tek indir <em>14 dosya</em></summary>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1gwmOcrnnctpLUH-FrSJgcrElHcK3o7Wx&amp;export=download&amp;confirm=t"><span class="es-ad">Mevlide Giriş (Mukaddimetü'l-Mevlid)</span><span class="es-tur">PDF · 1,2 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1uXtFlcph7Ep_CranaRWLqVsv0I1NqtJQ&amp;export=download&amp;confirm=t"><span class="es-ad">Allah Teâlâ'dır İnan</span><span class="es-tur">PDF · 2,3 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=18nNjwxfrq3kEdNXlu_HvOlW8dgrtwawW&amp;export=download&amp;confirm=t"><span class="es-ad">Lâ İlâhe İllallah</span><span class="es-tur">PDF · 1,0 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1ngxb3sbZ9KUq-JfLYWIyaUZ-Xu_ex5EE&amp;export=download&amp;confirm=t"><span class="es-ad">Mevcudiyye-i İlâhiyye Kasidesi</span><span class="es-tur">PDF · 1,0 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=18gR-zg8toxel1hTqWpuqvL3Xnz-KPA5L&amp;export=download&amp;confirm=t"><span class="es-ad">Merhaba Yâ Şehr-i Rahmet</span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=12MZURkOfW4DgQkeAJgLCbpNbEq32Pvj4&amp;export=download&amp;confirm=t"><span class="es-ad">Muhammed Hak Rasûlüm (Resuliye Kasidesi)</span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1E8nkr6SgyJcqDbYOi0fr4vQsOws5RVQK&amp;export=download&amp;confirm=t"><span class="es-ad">İç Mevlidin Şerbetini</span><span class="es-tur">PDF · 1,0 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=16eRSvGhHxeC9nMKZFooVa5zUItrrzbo2&amp;export=download&amp;confirm=t"><span class="es-ad">Ehl-i İslâm Çok Güzel</span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1CBzfDnl32GJXBPFUtBrMHbfMQGxcSBJj&amp;export=download&amp;confirm=t"><span class="es-ad">Ramazan'a İhtiram</span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1zuGfmJkscv0Tx7QU3v30H4op4GfLWUtw&amp;export=download&amp;confirm=t"><span class="es-ad">Dîn-i Hak Bu Dîn-i İslâm</span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=15cB-TIDPWd-uoUh9JaJIDUrE5KgW4PyE&amp;export=download&amp;confirm=t"><span class="es-ad">Bu Muhammed Mustafa</span><span class="es-tur">PDF · 2,2 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1nyTrTEdtuDYPLcEsXu6kT5SgsfPCJuKj&amp;export=download&amp;confirm=t"><span class="es-ad">Salavât-ı Şerîfe</span><span class="es-tur">PDF · 1,0 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1lML0IMdI0duHdVDyGOtvuW_KklOY-AkB&amp;export=download&amp;confirm=t"><span class="es-ad">Elveda Bizden Sana</span><span class="es-tur">PDF · 1,1 MB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1jupP6wKuWum3nDcxeZK6M1oubu_X6EVO&amp;export=download&amp;confirm=t"><span class="es-ad">Mevlidin Sonundaki Dua</span><span class="es-tur">PDF · 1,0 MB</span><span class="es-indir">İndir ↓</span></a>
+      </details>
+    </div>
+    <div class="es-grup">
+      <h4>Hayatına Dair Belgeler</h4>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1U5Vcik5IOF0LvF1SgdtxYT7jhi9kKUSL&amp;export=download&amp;confirm=t"><span class="es-ad">Biyografi<small>Hayatı ve eserleri</small></span><span class="es-tur">Word · 15 KB</span><span class="es-indir">İndir ↓</span></a>
+      <details class="es-kat"><summary>Kitaplarındaki künye ve notları <em>7 dosya</em></summary>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1I-tZ9UsSfYRbfQHxHtll5M29MUKsexPL&amp;export=download&amp;confirm=t"><span class="es-ad">Doğanhisarlı İzzet Efendi</span><span class="es-tur">Resim · 285 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1l8GgSn0im5aTHSv5D4KTN3MS_DJw9aFE&amp;export=download&amp;confirm=t"><span class="es-ad">Doğanhisarlı Hatipzade İzzet b. İzzet Efendi<small>Akşehir, H. 1303</small></span><span class="es-tur">Resim · 276 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1w5cYTScdcZ-eYvrDy0jBLdO06HH3aA3v&amp;export=download&amp;confirm=t"><span class="es-ad">Muhammed b. Muhammed İzzeddin ed-Doğanhisarî</span><span class="es-tur">Resim · 170 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1yEKJo4Qp1kieC4xSSRGbmT-xbOl9Cdsg&amp;export=download&amp;confirm=t"><span class="es-ad">"İki satır yazı yazdım şu kitabın başına…"</span><span class="es-tur">Resim · 532 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1gIhDbhggEcc8PCxAPwHUENiYvPo3gQUs&amp;export=download&amp;confirm=t"><span class="es-ad">El-Muhaddis Şeyhu'l-Arab Muhammed İzzeddin</span><span class="es-tur">Resim · 351 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1spK853j0b_2wyJ2CeS84kfYwfcMTfNgJ&amp;export=download&amp;confirm=t"><span class="es-ad">Eş-Şeyh Muhammed İzzeddin el-Ezherî</span><span class="es-tur">Resim · 399 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1x3n9SmBY069OGz3lE4l6ztTM3YhoOcAn&amp;export=download&amp;confirm=t"><span class="es-ad">Mısır'da aldığı kitabın kenarına yazdığı yazı<small>H. 1327</small></span><span class="es-tur">Resim · 465 KB</span><span class="es-indir">İndir ↓</span></a>
+      </details>
+      <details class="es-kat"><summary>Mezar fotoğrafları <em>13 dosya</em></summary>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1bJpHBB6D45OOjhjBKHyPe29wDqY1w_5N&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 1</span><span class="es-tur">Resim · 161 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=19_b_8xAqeDCJUApBKarcK15cnod0OAZx&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 2</span><span class="es-tur">Resim · 448 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1_IZt4Bo6zSdKyMmCEUJZVzqeQ6szCWis&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 3</span><span class="es-tur">Resim · 530 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1kXlW7Gc161L2zge5EOs1NkHvpx_GQR8m&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 4</span><span class="es-tur">Resim · 593 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1f7OCXk8_ua-qadQTRaSdnkLg4E7zWoLx&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 5</span><span class="es-tur">Resim · 521 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=11T-kMdze-l4upLT5TPF8vZTv8ug0RFcM&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 6</span><span class="es-tur">Resim · 397 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1-1BoO0HKwt2YtNGO7j_VjRyCeWw6L3P3&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 7</span><span class="es-tur">Resim · 542 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1Nk0PPrKOUgZm7YKnHERc3WUwGFnD2ecp&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 8</span><span class="es-tur">Resim · 562 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=16E6bkBHfnD0qtXdyawg4KFPeKO-uc_Gs&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 9</span><span class="es-tur">Resim · 486 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1ZDGh3vQe7cG5IcLjy9mvQ113y9Npkt_w&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 10</span><span class="es-tur">Resim · 490 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1UC2RWcMoeaaSXAUJ-U0bVEH5jdfcg_E6&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 11</span><span class="es-tur">Resim · 425 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1Feyw_Lb2lKtxG9DBocLrOmAa6HzL4ivB&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 12</span><span class="es-tur">Resim · 513 KB</span><span class="es-indir">İndir ↓</span></a>
+      <a class="es-satir" href="https://drive.usercontent.google.com/download?id=1TNM05KpPhSYDr7XIsl2BkjgCnSw63d8L&amp;export=download&amp;confirm=t"><span class="es-ad">Mezar fotoğrafı 13</span><span class="es-tur">Resim · 499 KB</span><span class="es-indir">İndir ↓</span></a>
+      </details>
+    </div>
+    <p class="es-tumu">Bütün klasörler: <a href="https://drive.google.com/drive/folders/10WsfK4u2H04vmqF5aErofk4ltOJ-SgvB?usp=sharing" target="_blank" rel="noopener">Google Drive ↗</a> · <a href="https://archive.org/details/@do_anhisari_izzet_hoca/uploads" target="_blank" rel="noopener">Archive.org ↗</a></p>
+  </div>
+
+  <h3 class="es-bak">Sayfalarına Bakın</h3>
+  <p class="kulliyat-aciklama">Listeden bir eser seçin, indirmeden sayfalarını görüntüleyin.</p>
+
+  <div class="belge-galeri-konteynir">
+    <div class="belge-liste" id="belgeListe">
+      <h4>ESERLER VE BELGELER</h4>
+
+      <div class="belge-oge active" data-id="muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Mevlid ve İlahileri — Nota ve Sözler</div>
+        <div class="belge-oge-tur">🎼 Nota ve güfte</div>
+      </div>
+
+      <div class="belge-oge" data-id="miraciye-kitabi" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Mi'râciye (Mi'râcü'n-Nebî)</div>
+        <div class="belge-oge-tur">📄 Mi'rac mevlidi</div>
+      </div>
+
+      <div class="belge-oge" data-id="rasuliye-kasidesi" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Resuliye Kasidesi</div>
+        <div class="belge-oge-tur">📄 Kaside</div>
+      </div>
+
+      <div class="belge-oge" data-id="hayriye-i-muhammediye-kasidesi-" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Hayriye-i Muhammediye Kasidesi</div>
+        <div class="belge-oge-tur">📄 Kaside</div>
+      </div>
+
+      <div class="belge-oge" data-id="nefsi-miftahil-cinan" data-gosterilir="0" data-drive="eserler/Miftahiye-i-Tevhidiyye-El-Yazmasi.pdf" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Miftahiye-i Tevhidiyye (Nefsi Miftahil Cinan)</div>
+        <div class="belge-oge-tur">📄 Kaside</div>
+      </div>
+
+      <div class="belge-oge" data-id="yagmur-duasi" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Yağmur Duası</div>
+        <div class="belge-oge-tur">📄 Dua metni</div>
+      </div>
+
+      <div class="belge-oge" data-id="KunyeKitap" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Künyeleri ve Notları</div>
+        <div class="belge-oge-tur">📝 Kitap kenarı notları</div>
+      </div>
+
+      <div class="belge-oge" data-id="mezartasi-foto-3" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Mezar Fotoğrafları</div>
+        <div class="belge-oge-tur">🖼 Fotoğraf arşivi</div>
+      </div>
+
+      <div class="belge-oge" data-id="izzet-hoca-biyografisi_202604" data-gosterilir="1" onclick="belgeDegistir(this)">
+        <div class="belge-oge-ad">Biyografi</div>
+        <div class="belge-oge-tur">📖 Hayatı</div>
+      </div>
+
+    </div>
+
+    <div class="belge-gosterici">
+      <div class="belge-gosterici-baslik">
+        <span id="belgePencereBaslik">Mevlid ve İlahileri — Nota ve Sözler</span>
+        <a id="belgeDirekLink" href="https://archive.org/details/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" target="_blank" rel="noopener">↗ Büyük aç</a>
+      </div>
+      <iframe id="belgePencere" data-src="https://archive.org/embed/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" title="Eser görüntüleyici" allowfullscreen allow="fullscreen" loading="lazy"></iframe>
+      <div class="belge-uyari" id="belgeUyari">
+        <p>Bu eserin el yazması sayfalarını tek dosyada açabilirsiniz.</p>
+        <a id="belgeUyariDrive" href="#" target="_blank" rel="noopener">Sayfaları aç (PDF)</a>
+      </div>
+    </div>
+  </div>
+
   <div class="dort-mevlid" id="dortMevlid">
     <h3>Dört Mevlid</h3>
     <div class="dm-alt">Türk edebiyatında en çok mevlid yazan şair · Edebiyatımızın en kısa iki mevlidi de onun</div>
@@ -2065,115 +2231,6 @@ body{
       </ul>
       <a class="yz-link" href="https://www.dergi.ilahiaskinsesi.com/muhammedi-askin-tezahurumevlid-i-efdal/" target="_blank" rel="noopener">Yazıyı oku ↗</a>
     </div>
-    </div>
-  </div>
-
-  <p class="kulliyat-aciklama">
-    Listeden bir eser seçin, sayfalarını yanda görüntüleyin. Her eserin altındaki bağlantılarla dosyaları indirebilirsiniz.
-  </p>
-
-  <div class="ust-linkler">
-    <a href="https://drive.google.com/drive/folders/10WsfK4u2H04vmqF5aErofk4ltOJ-SgvB?usp=sharing" target="_blank" rel="noopener" class="indirme-link drive-link"><span>▲</span> Külliyatın tamamı — Google Drive</a>
-    <a href="https://archive.org/details/@do_anhisari_izzet_hoca/uploads" target="_blank" rel="noopener" class="indirme-link arc-link"><span>◉</span> Külliyatın tamamı — Archive.org</a>
-  </div>
-
-  <div class="belge-galeri-konteynir">
-    <div class="belge-liste" id="belgeListe">
-      <h4>ESERLER VE BELGELER</h4>
-
-      <div class="belge-oge active" data-id="muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1p_Oi-33BHXgVkmDEUcxCmzcLOZ6zU1zD?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Mevlid ve İlahileri — Nota ve Sözler</div>
-        <div class="belge-oge-tur">🎼 Nota ve güfte</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1p_Oi-33BHXgVkmDEUcxCmzcLOZ6zU1zD?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="miraciye-kitabi" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1cDvClcGCzyP3ePPcbadZur6xrxnm_TiZ?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Mi'râciye (Mi'râcü'n-Nebî)</div>
-        <div class="belge-oge-tur">📄 Mi'rac mevlidi</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1cDvClcGCzyP3ePPcbadZur6xrxnm_TiZ?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/miraciye-kitabi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="rasuliye-kasidesi" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1BKT_KwIm9npYRL86gCRssA1GDToJJ3Uz?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Resuliye Kasidesi</div>
-        <div class="belge-oge-tur">📄 Kaside</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1BKT_KwIm9npYRL86gCRssA1GDToJJ3Uz?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/rasuliye-kasidesi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="hayriye-i-muhammediye-kasidesi-" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1S8rYfRzc-nepv1JdZav6N6jWrzyPmYyL?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Hayriye-i Muhammediye Kasidesi</div>
-        <div class="belge-oge-tur">📄 Kaside</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1S8rYfRzc-nepv1JdZav6N6jWrzyPmYyL?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/hayriye-i-muhammediye-kasidesi-" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="nefsi-miftahil-cinan" data-gosterilir="0" data-drive="https://drive.google.com/drive/folders/1Hj95F4yIlSXsi76xqSTH52iI3fedPt38?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Nefsi Miftahil Cinan</div>
-        <div class="belge-oge-tur">📄 Eser</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1Hj95F4yIlSXsi76xqSTH52iI3fedPt38?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/nefsi-miftahil-cinan" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="yagmur-duasi" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1FUfwPLuq4ljRGAupfqCl-4iRRNLJtgKV?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Yağmur Duası</div>
-        <div class="belge-oge-tur">📄 Dua metni</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1FUfwPLuq4ljRGAupfqCl-4iRRNLJtgKV?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/yagmur-duasi" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="KunyeKitap" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1MhMvDblFm2s8uyj-drYlwa7Uq3wgv5rq?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Künyeleri ve Notları</div>
-        <div class="belge-oge-tur">📝 Kitap kenarı notları</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1MhMvDblFm2s8uyj-drYlwa7Uq3wgv5rq?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/KunyeKitap" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="mezartasi-foto-3" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1hXFD7Xh291j_T-JeB9BCRM4lKYcE4QQQ?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Mezar Fotoğrafları</div>
-        <div class="belge-oge-tur">🖼 Fotoğraf arşivi</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1hXFD7Xh291j_T-JeB9BCRM4lKYcE4QQQ?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/mezartasi-foto-3" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-      <div class="belge-oge" data-id="izzet-hoca-biyografisi_202604" data-gosterilir="1" data-drive="https://drive.google.com/drive/folders/1UgpO2c4qOoxZc45fXaOmOiG1Iebb1PSC?usp=sharing" onclick="belgeDegistir(this)">
-        <div class="belge-oge-ad">Biyografi</div>
-        <div class="belge-oge-tur">📖 Hayatı</div>
-        <div class="belge-oge-linkler">
-          <a href="https://drive.google.com/drive/folders/1UgpO2c4qOoxZc45fXaOmOiG1Iebb1PSC?usp=sharing" target="_blank" rel="noopener" onclick="event.stopPropagation()">Drive ↗</a>
-          <a href="https://archive.org/details/izzet-hoca-biyografisi_202604" target="_blank" rel="noopener" onclick="event.stopPropagation()">Archive ↗</a>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="belge-gosterici">
-      <div class="belge-gosterici-baslik">
-        <span id="belgePencereBaslik">Mevlid ve İlahileri — Nota ve Sözler</span>
-        <a id="belgeDirekLink" href="https://archive.org/details/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" target="_blank" rel="noopener">↗ Büyük aç</a>
-      </div>
-      <iframe id="belgePencere" data-src="https://archive.org/embed/muhammed-izzeddin-doganhisari-mevlid-ve-ilahileri-nota-ve-sozler" title="Eser görüntüleyici" allowfullscreen allow="fullscreen" loading="lazy"></iframe>
-      <div class="belge-uyari" id="belgeUyari">
-        <p>Bu eserin sayfaları sitede gösterilemiyor (dosyalar TIFF biçiminde). Aşağıdan açıp indirebilirsiniz.</p>
-        <a id="belgeUyariDrive" href="#" target="_blank" rel="noopener">Google Drive'da aç</a>
-      </div>
     </div>
   </div>
 </section>
