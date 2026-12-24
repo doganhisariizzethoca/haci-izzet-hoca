@@ -133,6 +133,20 @@ body{
   .menu-baglantilar a:last-child{border-bottom:none;}
 }
 
+/* Üst çubuktaki sosyal hesap sembolleri */
+.menu-sosyal{display:flex;flex-shrink:0;}
+.menu-sosyal a{display:flex;align-items:center;justify-content:center;width:40px;height:44px;border-radius:6px;transition:background .2s;}
+.menu-sosyal a:hover,.menu-sosyal a:focus-visible{background:rgba(201,162,74,0.22);}
+.menu-sosyal svg{width:24px;height:24px;fill:var(--altin-ac);}
+@media(min-width:901px) and (max-width:1200px){
+  .menu-ust{padding:0 14px;gap:8px;}
+  .menu-baglantilar a{padding:8px 7px;font-size:14px;letter-spacing:0;}
+  .menu-sosyal a{width:34px;}
+}
+@media(max-width:900px){.menu-sosyal{margin-left:auto;}}
+@media(max-width:480px){.menu-ust{padding:0 10px 0 14px;gap:6px;}.menu-logo span{display:none;}}
+@media(max-width:350px){.menu-sosyal a{width:33px;}}
+
 /* ── HERO ── */
 .hero{
   background:linear-gradient(160deg,#1C1410 0%,#2D1F0E 45%,#1B2D20 100%);
@@ -1603,6 +1617,11 @@ a.es-indir{text-decoration:none;}
     <a href="#medya" onclick="menuKapat()" class="medya-menu">Medya</a>
     <a href="#yarisma" onclick="menuKapat()">Yarışma</a>
     <a href="#iletisim" onclick="menuKapat()">İletişim</a>
+  </div>
+  <div class="menu-sosyal">
+    <a href="https://www.youtube.com/channel/UCLS1SWXedWDcU-ORb87n5bQ" target="_blank" rel="noopener" aria-label="YouTube kanalımız" title="YouTube kanalımız"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4.500 5h15A2.500 2.500 0 0 1 22 7.500v9a2.500 2.500 0 0 1-2.500 2.500h-15A2.500 2.500 0 0 1 2 16.500v-9A2.500 2.500 0 0 1 4.500 5zM10 8.700v6.600l5.700-3.300z"/></svg></a>
+    <a href="https://www.instagram.com/doganhisarli.izzethoca/" target="_blank" rel="noopener" aria-label="Instagram sayfamız" title="Instagram sayfamız"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.500 2h9A5.500 5.500 0 0 1 22 7.500v9a5.500 5.500 0 0 1-5.500 5.500h-9A5.500 5.500 0 0 1 2 16.500v-9A5.500 5.500 0 0 1 7.500 2zm0 2A3.500 3.500 0 0 0 4 7.500v9A3.500 3.500 0 0 0 7.500 20h9a3.500 3.500 0 0 0 3.500-3.500v-9A3.500 3.500 0 0 0 16.500 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.300-3.500a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400z"/></svg></a>
+    <a href="https://www.facebook.com/profile.php?id=61560307515043" target="_blank" rel="noopener" aria-label="Facebook sayfamız" title="Facebook sayfamız"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22v-8h2.800l.5-3.300H14V8.600c0-1 .4-1.700 1.800-1.700h1.700V4a20 20 0 0 0-2.500-.2c-2.600 0-4.300 1.600-4.300 4.400v2.500H8V14h2.700v8z"/></svg></a>
   </div>
   <button class="hamburger" id="hamburger" onclick="menuToggle()" aria-label="Menü">
     <span></span><span></span><span></span>
